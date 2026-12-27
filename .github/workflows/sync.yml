@@ -1,7 +1,7 @@
 name: Sync Rules
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "0 20 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -21,7 +21,7 @@ jobs:
       - name: Fetch Microsoft-Proxy from MagicRule
         run: |
           mkdir -p rules
-          url=$(awk '$1=="Microsoft-Proxy"{print $2}' sources.txt)
+          url="https://magicrule.pages.dev/data/_shared/artifacts/MicrosoftProxy_rules_68f5135d06edc324.list"
           code=$(curl -4 --http1.1 -sSL --retry 3 --max-time 60 -A "Quantumult X/1.10.0" -w "%{http_code}" "$url" -o rules/Microsoft-Proxy.list.tmp)
           size=$(stat -c%s rules/Microsoft-Proxy.list.tmp 2>/dev/null || echo 0)
           echo "Microsoft-Proxy http=$code size=$size"
