@@ -98,3 +98,33 @@ jobs:
             gh issue create --title "规则地址不可用 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "以下订阅地址检查失败：$fail"
             exit 1
           fi
+      - name: Check rewrite sources
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          fail=""
+          for url in \
+            https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/RedditAds.conf \
+            https://ddgksf2013.top/scripts/bdpan.unlock.js \
+            https://ddgksf2013.top/rewrite/UmetripAds.conf \
+            https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/YoutubeAds.conf \
+            https://ddgksf2013.top/rewrite/BiliBiliAdsLite.conf \
+            https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/MT.snippet \
+            https://ddgksf2013.top/scripts/bdpan.ads.js \
+            https://ddgksf2013.top/rewrite/StartUpAds.conf; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 -A "Quantumult X/1.10.0" "$url")
+            echo "$url http=$code"
+            [ "$code" != "200" ] && fail="$fail $url($code)"
+          done
+          if [ -n "$fail" ]; then
+            gh issue create --title "复写源站不可用 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "以下复写源站检查失败（仓库缓存仍可正常使用）：$fail"
+          fi
+      - name: Auto-close old sync issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cutoff=$(date -u -d '3 days ago' +%Y-%m-%dT%H:%M:%SZ)
+          gh issue list --state open --limit 100 --json number,title,createdAt --jq ".[] | select(.createdAt < \"$cutoff\") | select(.title | test(\"订阅规则有更新|规则地址不可用|复写源站不可用\")) | .number" | while read -r n; do
+            echo "closing #$n"
+            gh issue close "$n" --comment "超过 3 天，自动关闭。"
+          done
