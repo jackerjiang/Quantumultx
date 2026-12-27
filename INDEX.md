@@ -1,6 +1,6 @@
 # 规则索引
 
-共 1832 个规则，更新于 2026-12-27 21:28 北京时间。
+共 1832 个规则，更新于 2026-12-27 21:36 北京时间。
 
 订阅地址格式：https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/<名字>/<名字>.list
 
