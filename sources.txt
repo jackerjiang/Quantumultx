@@ -14,4 +14,4 @@ Microsoft-Proxy https://magicrule.pages.dev/data/_shared/artifacts/MicrosoftProx
 Microsoft https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_de644bdb97d4d9ff.list
 Apple https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_60fc94eb42cdb5a8.list
 Global https://magicrule.pages.dev/data/_shared/artifacts/Global_rules_fb0549b545a82f3f.list
-China https://magicrule.pages.dev/data/_shared/artifacts/China_rules_25ebfc04af1afb97.list
+China https://raw.githubusercontent.com/SynlenceLab/SynlenceRule/refs/heads/main/Rules/QuantumultX/China/China.list
