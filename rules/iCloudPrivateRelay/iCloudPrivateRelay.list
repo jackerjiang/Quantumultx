@@ -1,0 +1,17 @@
+# NAME: iCloudPrivateRelay
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: iCloud Private Relay
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# HOST: 3
+# HOST-SUFFIX: 3
+# TOTAL: 6
+# SOURCES: dlc, fork
+
+HOST,mask-api.fe.apple-dns.net,iCloudPrivateRelay
+HOST,mask-t.apple-dns.net,iCloudPrivateRelay
+HOST,mask.apple-dns.net,iCloudPrivateRelay
+HOST-SUFFIX,mask-api.icloud.com,iCloudPrivateRelay
+HOST-SUFFIX,mask-h2.icloud.com,iCloudPrivateRelay
+HOST-SUFFIX,mask.icloud.com,iCloudPrivateRelay

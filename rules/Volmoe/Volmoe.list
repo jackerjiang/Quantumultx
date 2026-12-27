@@ -1,0 +1,12 @@
+# NAME: Volmoe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Volmoe 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-04-25
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,mox.moe,Volmoe
+HOST-SUFFIX,vol.moe,Volmoe

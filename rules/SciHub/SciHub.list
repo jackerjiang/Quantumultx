@@ -1,0 +1,17 @@
+# NAME: SciHub
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Sci-Hub学术
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a8/1c/f3/a81cf314-2b10-aac7-3f6a-41d89d6889dc/AppIcon-0-0-1x_U007emarketing-0-3-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-09-26
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+HOST-SUFFIX,sci-hub.ee,SciHub
+HOST-SUFFIX,sci-hub.it.nf,SciHub
+HOST-SUFFIX,sci-hub.mksa.top,SciHub
+HOST-SUFFIX,sci-hub.se,SciHub
+HOST-SUFFIX,sci-hub.st,SciHub
+HOST-SUFFIX,sci.hubg.org,SciHub

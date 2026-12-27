@@ -1,0 +1,12 @@
+# NAME: Keybase
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Keybase加密
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-06-14
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,keybase.io,Keybase
+HOST-SUFFIX,keybaseapi.com,Keybase

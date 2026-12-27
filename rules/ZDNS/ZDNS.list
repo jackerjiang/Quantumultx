@@ -1,0 +1,22 @@
+# NAME: ZDNS
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 国家工程研究中心
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,zcmbc.com.cn,ZDNS
+HOST-SUFFIX,zdns.cn,ZDNS
+HOST-SUFFIX,zdns.net.cn,ZDNS
+HOST-SUFFIX,zdns.org.cn,ZDNS
+HOST-SUFFIX,zdnscloud.biz,ZDNS
+HOST-SUFFIX,zdnscloud.cn,ZDNS
+HOST-SUFFIX,zdnscloud.com,ZDNS
+HOST-SUFFIX,zdnscloud.com.cn,ZDNS
+HOST-SUFFIX,zdnscloud.info,ZDNS
+HOST-SUFFIX,zdnscloud.net,ZDNS
+HOST-SUFFIX,zdnscloud.net.cn,ZDNS
+HOST-SUFFIX,zdnscloud.org.cn,ZDNS

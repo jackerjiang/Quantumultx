@@ -1,0 +1,14 @@
+# NAME: Opensourceinsights
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 开源分析
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-03-25
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,deps.dev,Opensourceinsights
+HOST-SUFFIX,deps.info,Opensourceinsights
+HOST-SUFFIX,opensourceinsight.dev,Opensourceinsights
+HOST-SUFFIX,opensourceinsights.dev,Opensourceinsights

@@ -1,0 +1,30 @@
+# NAME: MeiTuan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 美团
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/b6/f8/e2b6f8a7-f57c-8b0d-77ce-36d1418ab255/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,100.me,MeiTuan
+HOST-SUFFIX,51ping.com,MeiTuan
+HOST-SUFFIX,baobaoaichi.cn,MeiTuan
+HOST-SUFFIX,ddcorp.net,MeiTuan
+HOST-SUFFIX,ddfresh.net,MeiTuan
+HOST-SUFFIX,ddimg.mobi,MeiTuan
+HOST-SUFFIX,ddmaicai.net,MeiTuan
+HOST-SUFFIX,ddmc.mobi,MeiTuan
+HOST-SUFFIX,dduser.mobi,MeiTuan
+HOST-SUFFIX,ddxq.mobi,MeiTuan
+HOST-SUFFIX,dianping.com,MeiTuan
+HOST-SUFFIX,dpfile.com,MeiTuan
+HOST-SUFFIX,imaicai.mobi,MeiTuan
+HOST-SUFFIX,maoyan.com,MeiTuan
+HOST-SUFFIX,meituan.com,MeiTuan
+HOST-SUFFIX,meituan.net,MeiTuan
+HOST-SUFFIX,mtyun.com,MeiTuan
+HOST-SUFFIX,neixin.cn,MeiTuan
+HOST-SUFFIX,sankuai.com,MeiTuan

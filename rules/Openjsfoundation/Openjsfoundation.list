@@ -1,0 +1,23 @@
+# NAME: Openjsfoundation
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: OpenJS基金会
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-23
+# HOST: 1
+# HOST-SUFFIX: 11
+# TOTAL: 12
+# SOURCES: dlc
+
+HOST,amp.akamaized.net,Openjsfoundation
+HOST-SUFFIX,amp.dev,Openjsfoundation
+HOST-SUFFIX,ampproject.com,Openjsfoundation
+HOST-SUFFIX,ampproject.net,Openjsfoundation
+HOST-SUFFIX,ampproject.org,Openjsfoundation
+HOST-SUFFIX,electronjs.org,Openjsfoundation
+HOST-SUFFIX,jquery.com,Openjsfoundation
+HOST-SUFFIX,jquerymobile.com,Openjsfoundation
+HOST-SUFFIX,jqueryui.com,Openjsfoundation
+HOST-SUFFIX,mochajs.org,Openjsfoundation
+HOST-SUFFIX,nodejs.org,Openjsfoundation
+HOST-SUFFIX,openjsf.org,Openjsfoundation

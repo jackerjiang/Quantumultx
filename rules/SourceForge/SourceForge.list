@@ -1,0 +1,14 @@
+# NAME: SourceForge
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: SourceForge 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,fsdn.com,SourceForge
+HOST-SUFFIX,sf.net,SourceForge
+HOST-SUFFIX,sourceforge.com,SourceForge
+HOST-SUFFIX,sourceforge.net,SourceForge

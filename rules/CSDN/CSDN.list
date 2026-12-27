@@ -1,0 +1,34 @@
+# NAME: CSDN
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: CSDN 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9f/e4/a3/9fe4a3d6-a11e-af70-c6f7-ed1eb33014f5/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 23
+# TOTAL: 23
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,atomgit.com,CSDN
+HOST-SUFFIX,codechina.net,CSDN
+HOST-SUFFIX,csdn.com,CSDN
+HOST-SUFFIX,csdn.net,CSDN
+HOST-SUFFIX,csdn.net.cn,CSDN
+HOST-SUFFIX,csdnimg.cn,CSDN
+HOST-SUFFIX,csto.com,CSDN
+HOST-SUFFIX,datasea.cn,CSDN
+HOST-SUFFIX,gitbook.cn,CSDN
+HOST-SUFFIX,gitchat.cn,CSDN
+HOST-SUFFIX,gitcode.com,CSDN
+HOST-SUFFIX,gitcode.net,CSDN
+HOST-SUFFIX,iteye.com,CSDN
+HOST-SUFFIX,kaifayun.com,CSDN
+HOST-SUFFIX,linuxpower.com.cn,CSDN
+HOST-SUFFIX,powerlinux.com.cn,CSDN
+HOST-SUFFIX,programmer.com.cn,CSDN
+HOST-SUFFIX,programmer.net.cn,CSDN
+HOST-SUFFIX,qualcomm-challenge.com,CSDN
+HOST-SUFFIX,tinymind.cn,CSDN
+HOST-SUFFIX,tinymind.com,CSDN
+HOST-SUFFIX,tinymind.com.cn,CSDN
+HOST-SUFFIX,topcto50.com,CSDN

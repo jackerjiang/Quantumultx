@@ -1,0 +1,24 @@
+# NAME: Tesla
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 特斯拉
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/2f/76/4b2f7618-246f-9c50-409b-e59a173ac78e/AppIcon-0-0-1x_U007ephone-0-11-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,solarcity.com,Tesla
+HOST-SUFFIX,tesla-cdn.thron.cn,Tesla
+HOST-SUFFIX,tesla-cdn.thron.com,Tesla
+HOST-SUFFIX,tesla.cn,Tesla
+HOST-SUFFIX,tesla.com,Tesla
+HOST-SUFFIX,tesla.com.cn,Tesla
+HOST-SUFFIX,tesla.services,Tesla
+HOST-SUFFIX,teslaenergy.services,Tesla
+HOST-SUFFIX,teslamotors.cn,Tesla
+HOST-SUFFIX,teslamotors.com,Tesla
+HOST-SUFFIX,teslamotors.com.cn,Tesla
+HOST-SUFFIX,teslazta.net,Tesla
+HOST-SUFFIX,ts.la,Tesla

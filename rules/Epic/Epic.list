@@ -1,0 +1,26 @@
+# NAME: Epic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Epic Games
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/62/c3/7b62c305-b417-aa9f-459c-93ce47a39e65/AppIcon-Companion-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: acl4ssr, fork
+
+HOST-SUFFIX,battlebreakers.com,Epic
+HOST-SUFFIX,eac-cdn.com,Epic
+HOST-SUFFIX,easy.ac,Epic
+HOST-SUFFIX,easyanticheat.net,Epic
+HOST-SUFFIX,epicgames.com,Epic
+HOST-SUFFIX,epicgames.dev,Epic
+HOST-SUFFIX,fortnite.com,Epic
+HOST-SUFFIX,helpshift.com,Epic
+HOST-SUFFIX,paragon.com,Epic
+HOST-SUFFIX,playparagon.com,Epic
+HOST-SUFFIX,roborecall.com,Epic
+HOST-SUFFIX,shadowcomplex.com,Epic
+HOST-SUFFIX,spyjinx.com,Epic
+HOST-SUFFIX,unrealengine.com,Epic
+HOST-SUFFIX,unrealtournament.com,Epic

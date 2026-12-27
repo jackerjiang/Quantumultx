@@ -1,0 +1,66 @@
+# NAME: Captcha
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Captcha 相关域名规则
+# UPDATED: 2026-12-26
+# UPSTREAM: 2026-12-26
+# HOST: 5
+# HOST-SUFFIX: 50
+# TOTAL: 55
+# SOURCES: dlc
+
+HOST,captcha.px-cdn.net,Captcha
+HOST,captcha.px-cloud.net,Captcha
+HOST,cstaticdun.126.net,Captcha
+HOST,geetest.datasink.sensorsdata.cn,Captcha
+HOST,necaptcha.nosdn.127.net,Captcha
+HOST-SUFFIX,altcha.org,Captcha
+HOST-SUFFIX,arkoselabs.com,Captcha
+HOST-SUFFIX,awswaf.com,Captcha
+HOST-SUFFIX,botstop.com,Captcha
+HOST-SUFFIX,captcha-delivery.com,Captcha
+HOST-SUFFIX,captcha-open-southeast.aliyuncs.com,Captcha
+HOST-SUFFIX,captcha-open.aliyuncs.com,Captcha
+HOST-SUFFIX,captcha.at,Captcha
+HOST-SUFFIX,captcha.eu,Captcha
+HOST-SUFFIX,captcha.gtimg.com,Captcha
+HOST-SUFFIX,captcha.luosimao.com,Captcha
+HOST-SUFFIX,captcha.qcloud.com,Captcha
+HOST-SUFFIX,captcha.qq.com,Captcha
+HOST-SUFFIX,captcha.yunpian.com,Captcha
+HOST-SUFFIX,captchafox.com,Captcha
+HOST-SUFFIX,captchas.net,Captcha
+HOST-SUFFIX,capy.me,Captcha
+HOST-SUFFIX,challenges.cloudflare-cn.com,Captcha
+HOST-SUFFIX,challenges.cloudflare.com,Captcha
+HOST-SUFFIX,cybersiara.com,Captcha
+HOST-SUFFIX,dingxiang-inc.com,Captcha
+HOST-SUFFIX,dun.163.com,Captcha
+HOST-SUFFIX,dun.163yun.com,Captcha
+HOST-SUFFIX,eu-captcha.eu,Captcha
+HOST-SUFFIX,fengkongcloud.cn,Captcha
+HOST-SUFFIX,fengkongcloud.com,Captcha
+HOST-SUFFIX,frcapi.com,Captcha
+HOST-SUFFIX,friendlycaptcha.com,Captcha
+HOST-SUFFIX,friendlycaptcha.eu,Captcha
+HOST-SUFFIX,funcaptcha.com,Captcha
+HOST-SUFFIX,geetest.com,Captcha
+HOST-SUFFIX,geevisit.com,Captcha
+HOST-SUFFIX,gsensebot.com,Captcha
+HOST-SUFFIX,hcaptcha.com,Captcha
+HOST-SUFFIX,hcaptchastatus.com,Captcha
+HOST-SUFFIX,leminnow.com,Captcha
+HOST-SUFFIX,mtcaptcha.com,Captcha
+HOST-SUFFIX,mycybersiara.com,Captcha
+HOST-SUFFIX,nucaptcha.com,Captcha
+HOST-SUFFIX,privatecaptcha.com,Captcha
+HOST-SUFFIX,prosopo.io,Captcha
+HOST-SUFFIX,recaptcha-cn.net,Captcha
+HOST-SUFFIX,recaptcha.google.com,Captcha
+HOST-SUFFIX,recaptcha.net,Captcha
+HOST-SUFFIX,recaptchaenterprise.googleapis.com,Captcha
+HOST-SUFFIX,trustcaptcha.com,Captcha
+HOST-SUFFIX,trustcomponent.com,Captcha
+HOST-SUFFIX,tycaptcha.com,Captcha
+HOST-SUFFIX,vaptcha.com,Captcha
+HOST-SUFFIX,vaptcha.net,Captcha

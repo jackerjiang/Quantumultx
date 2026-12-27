@@ -1,0 +1,45 @@
+# NAME: Synology
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 群晖
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/bd/09/a2bd0923-7bdf-58ff-dcff-d7c7169c3a63/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# HOST: 1
+# HOST-KEYWORD: 1
+# HOST-SUFFIX: 30
+# TOTAL: 32
+# SOURCES: dlc, fork, lmfirefly
+
+HOST,d2f0395ykn6hxb.cloudfront.net,Synology
+HOST-SUFFIX,diskstation.me,Synology
+HOST-SUFFIX,dscloud.biz,Synology
+HOST-SUFFIX,dscloud.me,Synology
+HOST-SUFFIX,dscloud.mobi,Synology
+HOST-SUFFIX,dsmunas.com,Synology
+HOST-SUFFIX,dsmunas.net,Synology
+HOST-SUFFIX,dsmunas.org,Synology
+HOST-SUFFIX,dsmynas.com,Synology
+HOST-SUFFIX,dsmynas.net,Synology
+HOST-SUFFIX,dsmynas.org,Synology
+HOST-SUFFIX,familyds.com,Synology
+HOST-SUFFIX,familyds.net,Synology
+HOST-SUFFIX,familyds.org,Synology
+HOST-SUFFIX,gofile.me,Synology
+HOST-SUFFIX,i234.me,Synology
+HOST-SUFFIX,myds.com,Synology
+HOST-SUFFIX,myds.me,Synology
+HOST-SUFFIX,quickconnect.cn,Synology
+HOST-SUFFIX,quickconnect.to,Synology
+HOST-SUFFIX,synodns.com,Synology
+HOST-SUFFIX,synology.cn,Synology
+HOST-SUFFIX,synology.com,Synology
+HOST-SUFFIX,synology.me,Synology
+HOST-SUFFIX,synologycare.cn,Synology
+HOST-SUFFIX,synologydownload.com,Synology
+HOST-SUFFIX,synologyssb.cn,Synology
+HOST-SUFFIX,synologyssb.com,Synology
+HOST-SUFFIX,synologyupdate.com,Synology
+HOST-SUFFIX,synosh.cn,Synology
+HOST-SUFFIX,synozh.cn,Synology
+HOST-KEYWORD,synology,Synology

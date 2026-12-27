@@ -1,0 +1,42 @@
+# NAME: SuNing
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 苏宁
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/27/7a/14277a1a-5665-d9f8-37a9-c7820cdb285d/AppIcon-1-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 31
+# TOTAL: 31
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,10035.com.cn,SuNing
+HOST-SUFFIX,chinadzfp.com,SuNing
+HOST-SUFFIX,cloudytrace.cn,SuNing
+HOST-SUFFIX,cloudytrace.com,SuNing
+HOST-SUFFIX,cloudytrace.org,SuNing
+HOST-SUFFIX,cnsuning.com,SuNing
+HOST-SUFFIX,laox.cn,SuNing
+HOST-SUFFIX,pinjiago.cn,SuNing
+HOST-SUFFIX,pinjiago.com,SuNing
+HOST-SUFFIX,redbaby.com.cn,SuNing
+HOST-SUFFIX,sndlj.cn,SuNing
+HOST-SUFFIX,snqrc.cn,SuNing
+HOST-SUFFIX,suning.cn,SuNing
+HOST-SUFFIX,suning.com,SuNing
+HOST-SUFFIX,suningcdn.cn,SuNing
+HOST-SUFFIX,suningcdn.com,SuNing
+HOST-SUFFIX,suningcdn.net,SuNing
+HOST-SUFFIX,suningcloud.com,SuNing
+HOST-SUFFIX,suningdns.cn,SuNing
+HOST-SUFFIX,suningdns.com,SuNing
+HOST-SUFFIX,suningdns.net,SuNing
+HOST-SUFFIX,suningestate.com,SuNing
+HOST-SUFFIX,suninggslb.cn,SuNing
+HOST-SUFFIX,suninggslb.net,SuNing
+HOST-SUFFIX,suningholdings.com,SuNing
+HOST-SUFFIX,suninghotel.com,SuNing
+HOST-SUFFIX,suningmail.com,SuNing
+HOST-SUFFIX,suningyunyou.cn,SuNing
+HOST-SUFFIX,suningyunyou.com,SuNing
+HOST-SUFFIX,wuliuyun.com,SuNing
+HOST-SUFFIX,yifubao.com,SuNing

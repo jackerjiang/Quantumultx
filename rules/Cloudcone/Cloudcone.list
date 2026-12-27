@@ -1,0 +1,14 @@
+# NAME: Cloudcone
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: CloudCone VPS
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-04
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,clco.cc,Cloudcone
+HOST-SUFFIX,cloudc.one,Cloudcone
+HOST-SUFFIX,cloudcone.com,Cloudcone
+HOST-SUFFIX,cloudcone.net,Cloudcone

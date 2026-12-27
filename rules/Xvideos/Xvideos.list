@@ -1,0 +1,15 @@
+# NAME: Xvideos
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Xvideos 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-01-15
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+HOST-SUFFIX,xv-ru.com,Xvideos
+HOST-SUFFIX,xvideos-ar.com,Xvideos
+HOST-SUFFIX,xvideos-cdn.com,Xvideos
+HOST-SUFFIX,xvideos-india.com,Xvideos
+HOST-SUFFIX,xvideos.com,Xvideos

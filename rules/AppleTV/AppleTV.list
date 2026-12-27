@@ -1,0 +1,23 @@
+# NAME: AppleTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Apple TV
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/5d/14/d45d14e2-fc19-f37b-fc44-e4204f66ab13/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST: 7
+# HOST-SUFFIX: 1
+# USER-AGENT: 2
+# TOTAL: 10
+# SOURCES: acl4ssr, dlc, fork
+
+HOST,apple-tv-plus-press.apple.com,AppleTV
+HOST,hls-amt.itunes.apple.com,AppleTV
+HOST,hls.itunes.apple.com,AppleTV
+HOST,np-edge.itunes.apple.com,AppleTV
+HOST,play-edge.itunes.apple.com,AppleTV
+HOST,tv.applemusic.com,AppleTV
+HOST,uts-api.itunes.apple.com,AppleTV
+HOST-SUFFIX,tv.apple.com,AppleTV
+USER-AGENT,AppleTV*,AppleTV
+USER-AGENT,com.apple.tv*,AppleTV

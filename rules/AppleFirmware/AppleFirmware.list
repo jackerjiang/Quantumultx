@@ -1,0 +1,31 @@
+# NAME: AppleFirmware
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 AppleUpdate（内容相同，仅保留 AppleFirmware）
+# UPDATED: 2026-12-02
+# UPSTREAM: 2025-06-05
+# HOST-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc
+
+HOST-SUFFIX,appldnld.apple.com,AppleFirmware
+HOST-SUFFIX,configuration.apple.com,AppleFirmware
+HOST-SUFFIX,fcs-keys-pub-prod.cdn-apple.com,AppleFirmware
+HOST-SUFFIX,gdmf-ados.apple.com,AppleFirmware
+HOST-SUFFIX,gdmf.apple.com,AppleFirmware
+HOST-SUFFIX,gg.apple.com,AppleFirmware
+HOST-SUFFIX,gs.apple.com,AppleFirmware
+HOST-SUFFIX,gsra.apple.com,AppleFirmware
+HOST-SUFFIX,ig.apple.com,AppleFirmware
+HOST-SUFFIX,mesu.apple.com,AppleFirmware
+HOST-SUFFIX,oscdn.apple.com,AppleFirmware
+HOST-SUFFIX,osrecovery.apple.com,AppleFirmware
+HOST-SUFFIX,skl.apple.com,AppleFirmware
+HOST-SUFFIX,swcdn.apple.com,AppleFirmware
+HOST-SUFFIX,swdist.apple.com,AppleFirmware
+HOST-SUFFIX,swdownload.apple.com,AppleFirmware
+HOST-SUFFIX,swscan.apple.com,AppleFirmware
+HOST-SUFFIX,updates-http.cdn-apple.com,AppleFirmware
+HOST-SUFFIX,updates.cdn-apple.com,AppleFirmware
+HOST-SUFFIX,wkms-public.apple.com,AppleFirmware
+HOST-SUFFIX,xp.apple.com,AppleFirmware

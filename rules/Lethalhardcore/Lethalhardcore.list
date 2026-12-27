@@ -1,0 +1,12 @@
+# NAME: Lethalhardcore
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Lethalhardcore 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-10-14
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,lethalhardcore.com,Lethalhardcore
+HOST-SUFFIX,lethalhardcorevr.com,Lethalhardcore

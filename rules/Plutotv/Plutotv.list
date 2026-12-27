@@ -1,0 +1,12 @@
+# NAME: Plutotv
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Pluto TV
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-02-20
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,pluto.tv,Plutotv
+HOST-SUFFIX,plutotv.net,Plutotv

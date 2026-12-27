@@ -1,0 +1,19 @@
+# NAME: Rutracker
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Rutracker 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-08-15
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+HOST-SUFFIX,maintracker.org,Rutracker
+HOST-SUFFIX,rutracker.cc,Rutracker
+HOST-SUFFIX,rutracker.cr,Rutracker
+HOST-SUFFIX,rutracker.me,Rutracker
+HOST-SUFFIX,rutracker.net,Rutracker
+HOST-SUFFIX,rutracker.nl,Rutracker
+HOST-SUFFIX,rutracker.org,Rutracker
+HOST-SUFFIX,rutracker.wiki,Rutracker
+HOST-SUFFIX,rutrk.org,Rutracker

@@ -1,0 +1,33 @@
+# NAME: Ft
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 金融时报
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/82/0d/79820d6c-9313-1572-2b15-1297981b932f/AppIcon-0-0-1x_U007emarketing-0-5-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# HOST-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc
+
+HOST-SUFFIX,agendaweek.com,Ft
+HOST-SUFFIX,excedo.com,Ft
+HOST-SUFFIX,exec-appointments.com,Ft
+HOST-SUFFIX,fdiintelligence.com,Ft
+HOST-SUFFIX,financialadvisoriq.com,Ft
+HOST-SUFFIX,ft.com,Ft
+HOST-SUFFIX,ftadviser.com,Ft
+HOST-SUFFIX,ftchinese.com,Ft
+HOST-SUFFIX,ftiecla.com,Ft
+HOST-SUFFIX,fundfire.com,Ft
+HOST-SUFFIX,gisplanning.com,Ft
+HOST-SUFFIX,globalriskregulator.com,Ft
+HOST-SUFFIX,ignites.com,Ft
+HOST-SUFFIX,ignitesasia.com,Ft
+HOST-SUFFIX,igniteseurope.com,Ft
+HOST-SUFFIX,investorschronicle.co.uk,Ft
+HOST-SUFFIX,mandatewire.com,Ft
+HOST-SUFFIX,pensions-expert.com,Ft
+HOST-SUFFIX,pwmnet.com,Ft
+HOST-SUFFIX,thebanker.com,Ft
+HOST-SUFFIX,thebankerdatabase.com,Ft
+HOST-SUFFIX,thenextweb.com,Ft

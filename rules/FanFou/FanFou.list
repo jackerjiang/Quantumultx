@@ -1,0 +1,14 @@
+# NAME: FanFou
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 饭否科技
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: fork, lmfirefly
+
+HOST-SUFFIX,comox.cn,FanFou
+HOST-SUFFIX,comum.cn,FanFou
+HOST-SUFFIX,ifanfou.cn,FanFou
+HOST-SUFFIX,mlj130.cn,FanFou

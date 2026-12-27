@@ -1,0 +1,16 @@
+# NAME: Perplexity
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Perplexity AI
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-27
+# HOST: 2
+# HOST-SUFFIX: 3
+# TOTAL: 5
+# SOURCES: dlc
+
+HOST,ppl-ai-file-upload.s3.amazonaws.com,Perplexity
+HOST,pplx-res.cloudinary.com,Perplexity
+HOST-SUFFIX,perplexity.ai,Perplexity
+HOST-SUFFIX,perplexity.com,Perplexity
+HOST-SUFFIX,pplx.ai,Perplexity

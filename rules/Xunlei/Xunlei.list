@@ -1,0 +1,46 @@
+# NAME: Xunlei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 迅雷
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/9a/df/279adf7a-b880-66f8-b4d2-992498644eff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 35
+# TOTAL: 35
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+HOST-SUFFIX,00cdn.com,Xunlei
+HOST-SUFFIX,155.com,Xunlei
+HOST-SUFFIX,2sonar.com,Xunlei
+HOST-SUFFIX,88cdn.com,Xunlei
+HOST-SUFFIX,8uri.cn,Xunlei
+HOST-SUFFIX,falconalliance.cn,Xunlei
+HOST-SUFFIX,fontong.com,Xunlei
+HOST-SUFFIX,geilijiasu.com,Xunlei
+HOST-SUFFIX,geilijiasu.net,Xunlei
+HOST-SUFFIX,gigaget.com,Xunlei
+HOST-SUFFIX,guangyacdn.com,Xunlei
+HOST-SUFFIX,guangyapan.com,Xunlei
+HOST-SUFFIX,kanimg.com,Xunlei
+HOST-SUFFIX,kankan.com,Xunlei
+HOST-SUFFIX,kuaipan.cn,Xunlei
+HOST-SUFFIX,n0808.com,Xunlei
+HOST-SUFFIX,neoimaging.cn,Xunlei
+HOST-SUFFIX,newvr.com,Xunlei
+HOST-SUFFIX,p2cdn.com,Xunlei
+HOST-SUFFIX,sandai.net,Xunlei
+HOST-SUFFIX,sjzhushou.com,Xunlei
+HOST-SUFFIX,szxlxzb.com,Xunlei
+HOST-SUFFIX,thundercdn.com,Xunlei
+HOST-SUFFIX,thunderurl.com,Xunlei
+HOST-SUFFIX,xbase.cloud,Xunlei
+HOST-SUFFIX,xbase.xyz,Xunlei
+HOST-SUFFIX,xcloudbase.com,Xunlei
+HOST-SUFFIX,xlisp.net,Xunlei
+HOST-SUFFIX,xlpan.com,Xunlei
+HOST-SUFFIX,xlyouxi.net,Xunlei
+HOST-SUFFIX,xunlei.cn,Xunlei
+HOST-SUFFIX,xunlei.com,Xunlei
+HOST-SUFFIX,xunlei.net,Xunlei
+HOST-SUFFIX,xycdn.com,Xunlei
+HOST-SUFFIX,xycloud.com,Xunlei

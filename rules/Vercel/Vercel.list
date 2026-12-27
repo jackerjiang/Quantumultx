@@ -1,0 +1,45 @@
+# NAME: Vercel
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Vercel 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fa/c4/d1/fac4d1ad-117b-29bc-cba5-9c4de5f6d507/icon-ios-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-20
+# UPSTREAM: 2026-12-20
+# HOST-SUFFIX: 34
+# TOTAL: 34
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,ai-sdk.dev,Vercel
+HOST-SUFFIX,err.sh,Vercel
+HOST-SUFFIX,hyper.is,Vercel
+HOST-SUFFIX,nextjs.org,Vercel
+HOST-SUFFIX,now.sh,Vercel
+HOST-SUFFIX,skills.sh,Vercel
+HOST-SUFFIX,static.fun,Vercel
+HOST-SUFFIX,title.sh,Vercel
+HOST-SUFFIX,turborepo.dev,Vercel
+HOST-SUFFIX,turborepo.org,Vercel
+HOST-SUFFIX,v0.app,Vercel
+HOST-SUFFIX,v0.com,Vercel
+HOST-SUFFIX,vercel-analytics.com,Vercel
+HOST-SUFFIX,vercel-dns.com,Vercel
+HOST-SUFFIX,vercel-insights.com,Vercel
+HOST-SUFFIX,vercel-status.com,Vercel
+HOST-SUFFIX,vercel-storage.com,Vercel
+HOST-SUFFIX,vercel.app,Vercel
+HOST-SUFFIX,vercel.blog,Vercel
+HOST-SUFFIX,vercel.com,Vercel
+HOST-SUFFIX,vercel.dev,Vercel
+HOST-SUFFIX,vercel.events,Vercel
+HOST-SUFFIX,vercel.link,Vercel
+HOST-SUFFIX,vercel.live,Vercel
+HOST-SUFFIX,vercel.pub,Vercel
+HOST-SUFFIX,vercel.sh,Vercel
+HOST-SUFFIX,vercel.store,Vercel
+HOST-SUFFIX,zeit-world.co.uk,Vercel
+HOST-SUFFIX,zeit-world.com,Vercel
+HOST-SUFFIX,zeit-world.net,Vercel
+HOST-SUFFIX,zeit-world.org,Vercel
+HOST-SUFFIX,zeit.co,Vercel
+HOST-SUFFIX,zeit.sh,Vercel
+HOST-SUFFIX,zeitworld.com,Vercel

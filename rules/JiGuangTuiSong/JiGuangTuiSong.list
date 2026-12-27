@@ -1,0 +1,28 @@
+# NAME: JiGuangTuiSong
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 Jiguang（内容相同，仅保留 JiGuangTuiSong）
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-01-09
+# HOST-SUFFIX: 18
+# TOTAL: 18
+# SOURCES: dlc
+
+HOST-SUFFIX,42r.cn,JiGuangTuiSong
+HOST-SUFFIX,5566ua.com,JiGuangTuiSong
+HOST-SUFFIX,aurorapush.cn,JiGuangTuiSong
+HOST-SUFFIX,e0n.cn,JiGuangTuiSong
+HOST-SUFFIX,easytomessage.com,JiGuangTuiSong
+HOST-SUFFIX,japps.cn,JiGuangTuiSong
+HOST-SUFFIX,jchat.io,JiGuangTuiSong
+HOST-SUFFIX,jiguang.cn,JiGuangTuiSong
+HOST-SUFFIX,jmlk.co,JiGuangTuiSong
+HOST-SUFFIX,jpush.cn,JiGuangTuiSong
+HOST-SUFFIX,jpush.io,JiGuangTuiSong
+HOST-SUFFIX,jpushoa.com,JiGuangTuiSong
+HOST-SUFFIX,jsurvey.cn,JiGuangTuiSong
+HOST-SUFFIX,jvoice.cn,JiGuangTuiSong
+HOST-SUFFIX,kc9.cn,JiGuangTuiSong
+HOST-SUFFIX,n0q.cn,JiGuangTuiSong
+HOST-SUFFIX,pushcfg.com,JiGuangTuiSong
+HOST-SUFFIX,s0n.cn,JiGuangTuiSong

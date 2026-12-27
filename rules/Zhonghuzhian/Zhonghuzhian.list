@@ -1,0 +1,15 @@
+# NAME: Zhonghuzhian
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Zhonghuzhian 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-10
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: lmfirefly
+
+HOST-SUFFIX,lapsn.com.cn,Zhonghuzhian
+HOST-SUFFIX,mobileservice.cn,Zhonghuzhian
+HOST-SUFFIX,zhdatasec.com,Zhonghuzhian
+HOST-SUFFIX,zjjh.org.cn,Zhonghuzhian
+HOST-SUFFIX,zxbigdata.cn,Zhonghuzhian

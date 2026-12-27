@@ -1,0 +1,22 @@
+# NAME: PChome
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: PChome 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,ecapi-pchome.cdn.hinet.net,PChome
+HOST-SUFFIX,ecimg.tw,PChome
+HOST-SUFFIX,pchome.com.tw,PChome
+HOST-SUFFIX,pchomeec.tw,PChome
+HOST-SUFFIX,pchomeonline.com.tw,PChome
+HOST-SUFFIX,pchomepay.com.tw,PChome
+HOST-SUFFIX,pcloud.tw,PChome
+HOST-SUFFIX,pcstore.com.tw,PChome
+HOST-SUFFIX,piapp.com.tw,PChome
+HOST-SUFFIX,rakuya.com.tw,PChome
+HOST-SUFFIX,tagapie.com.tw,PChome
+HOST-SUFFIX,toget.com.tw,PChome

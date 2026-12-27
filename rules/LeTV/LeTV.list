@@ -1,0 +1,27 @@
+# NAME: LeTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 乐视
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/3e/78/a63e7830-ce7b-4a3e-06f9-64b0613b9660/AppIcon-iPhone-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# HOST-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: acl4ssr, fork, lmfirefly
+
+HOST-SUFFIX,le.com,LeTV
+HOST-SUFFIX,leautolink.com,LeTV
+HOST-SUFFIX,lecloud.com,LeTV
+HOST-SUFFIX,lecloudapi.com,LeTV
+HOST-SUFFIX,lelecdn.com,LeTV
+HOST-SUFFIX,lemall.com,LeTV
+HOST-SUFFIX,leso.cn,LeTV
+HOST-SUFFIX,letv.com,LeTV
+HOST-SUFFIX,letv8.com,LeTV
+HOST-SUFFIX,letvcdn.com,LeTV
+HOST-SUFFIX,letvcloud.com,LeTV
+HOST-SUFFIX,letvimg.com,LeTV
+HOST-SUFFIX,letvlive.com,LeTV
+HOST-SUFFIX,letvstore.com,LeTV
+HOST-SUFFIX,sanguowudi.com,LeTV
+HOST-SUFFIX,videougc.com,LeTV

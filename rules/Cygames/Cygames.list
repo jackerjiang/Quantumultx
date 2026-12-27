@@ -1,0 +1,16 @@
+# NAME: Cygames
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Cygames游戏
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-16
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc
+
+HOST-SUFFIX,cygames.co.jp,Cygames
+HOST-SUFFIX,cygames.com,Cygames
+HOST-SUFFIX,cygames.jp,Cygames
+HOST-SUFFIX,umamusume.akamaized.net,Cygames
+HOST-SUFFIX,worldflipper.akamaized.net,Cygames
+HOST-SUFFIX,worldflipper.jp,Cygames

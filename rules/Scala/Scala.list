@@ -1,0 +1,12 @@
+# NAME: Scala
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Scala编程语言
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-04-08
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,scala-lang.org,Scala
+HOST-SUFFIX,scala-sbt.org,Scala

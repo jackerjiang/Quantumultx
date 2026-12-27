@@ -1,0 +1,18 @@
+# NAME: TVer
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: TVer 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 6
+# USER-AGENT: 1
+# TOTAL: 7
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,dogatch.jp,TVer
+HOST-SUFFIX,edge.api.brightcove.com,TVer
+HOST-SUFFIX,gorin.jp,TVer
+HOST-SUFFIX,screens-lab.jp,TVer
+HOST-SUFFIX,tver.co.jp,TVer
+HOST-SUFFIX,tver.jp,TVer
+USER-AGENT,TVer-Release*,TVer

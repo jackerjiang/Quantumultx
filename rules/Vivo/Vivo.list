@@ -1,0 +1,28 @@
+# NAME: Vivo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Vivo 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/cd/27/46cd2798-be2e-0c58-4934-797ba04ed181/AppIcon-0-0-1x_U007emarketing-0-6-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,bbk.com,Vivo
+HOST-SUFFIX,bbktel.com.cn,Vivo
+HOST-SUFFIX,blueos.com.cn,Vivo
+HOST-SUFFIX,budingscan.com,Vivo
+HOST-SUFFIX,funtouchos.com,Vivo
+HOST-SUFFIX,gdbbk.com,Vivo
+HOST-SUFFIX,iqoo.com,Vivo
+HOST-SUFFIX,vivo.cn,Vivo
+HOST-SUFFIX,vivo.com,Vivo
+HOST-SUFFIX,vivo.com.cn,Vivo
+HOST-SUFFIX,vivo.xyz,Vivo
+HOST-SUFFIX,vivoglobal.com,Vivo
+HOST-SUFFIX,vivosjpt.com,Vivo
+HOST-SUFFIX,vivotc.com,Vivo
+HOST-SUFFIX,vmic.xyz,Vivo
+HOST-SUFFIX,vsearch.club,Vivo
+HOST-SUFFIX,vvstc.com,Vivo

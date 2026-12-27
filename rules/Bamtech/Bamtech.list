@@ -1,0 +1,13 @@
+# NAME: Bamtech
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Bamtech 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-08-05
+# HOST-SUFFIX: 3
+# TOTAL: 3
+# SOURCES: dlc
+
+HOST-SUFFIX,bamgrid.com,Bamtech
+HOST-SUFFIX,bamtech.net,Bamtech
+HOST-SUFFIX,dmed.technology,Bamtech

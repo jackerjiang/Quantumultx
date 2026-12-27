@@ -1,0 +1,32 @@
+# NAME: AliPay
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 支付宝
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/36/f1/85/36f185b3-29e5-37a1-9c1d-07ea18a67949/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: fork, lmfirefly
+
+HOST-SUFFIX,alipay,AliPay
+HOST-SUFFIX,alipay-corp.com,AliPay
+HOST-SUFFIX,alipay-eco.com,AliPay
+HOST-SUFFIX,alipay-inc.com,AliPay
+HOST-SUFFIX,alipay-traffic.com,AliPay
+HOST-SUFFIX,alipay.cn,AliPay
+HOST-SUFFIX,alipay.com,AliPay
+HOST-SUFFIX,alipay.com.cn,AliPay
+HOST-SUFFIX,alipay.hk,AliPay
+HOST-SUFFIX,alipay.net,AliPay
+HOST-SUFFIX,alipaydesign.com,AliPay
+HOST-SUFFIX,alipaydev.com,AliPay
+HOST-SUFFIX,alipaydns.com,AliPay
+HOST-SUFFIX,alipayeshop.com,AliPay
+HOST-SUFFIX,alipaylog.com,AliPay
+HOST-SUFFIX,alipaymo.com,AliPay
+HOST-SUFFIX,alipayobjects.com,AliPay
+HOST-SUFFIX,alipayplus.com,AliPay
+HOST-SUFFIX,ifaa.org.cn,AliPay
+HOST-SUFFIX,luohanacademy.com,AliPay
+HOST-SUFFIX,sinopayment.com.cn,AliPay

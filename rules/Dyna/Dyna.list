@@ -1,0 +1,15 @@
+# NAME: Dyna
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Dyna 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-25
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+HOST-SUFFIX,dynacw.co.jp,Dyna
+HOST-SUFFIX,dynacw.com,Dyna
+HOST-SUFFIX,dynacw.com.cn,Dyna
+HOST-SUFFIX,dynacw.com.hk,Dyna
+HOST-SUFFIX,dynacw.com.tw,Dyna

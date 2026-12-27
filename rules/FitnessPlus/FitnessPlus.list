@@ -1,0 +1,12 @@
+# NAME: FitnessPlus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: FitnessPlus 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST: 2
+# TOTAL: 2
+# SOURCES: fork
+
+HOST,amp-api.fitness.apple.com,FitnessPlus
+HOST,hls-svod.itunes.apple.com,FitnessPlus

@@ -1,0 +1,28 @@
+# NAME: EnhanceGaming
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: EnhanceGaming 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-01-28
+# HOST-SUFFIX: 18
+# TOTAL: 18
+# SOURCES: dlc
+
+HOST-SUFFIX,battleye.com,EnhanceGaming
+HOST-SUFFIX,bluestacks.com,EnhanceGaming
+HOST-SUFFIX,fflogs.com,EnhanceGaming
+HOST-SUFFIX,heavenlywind.cc,EnhanceGaming
+HOST-SUFFIX,ldmnq.com,EnhanceGaming
+HOST-SUFFIX,lsplayer.com,EnhanceGaming
+HOST-SUFFIX,maa.plus,EnhanceGaming
+HOST-SUFFIX,playcover.io,EnhanceGaming
+HOST-SUFFIX,playcover.workers.dev,EnhanceGaming
+HOST-SUFFIX,poi.moe,EnhanceGaming
+HOST-SUFFIX,prts.plus,EnhanceGaming
+HOST-SUFFIX,rpglogs.cn,EnhanceGaming
+HOST-SUFFIX,rpglogs.com,EnhanceGaming
+HOST-SUFFIX,steampp.net,EnhanceGaming
+HOST-SUFFIX,thetrackernetwork.com,EnhanceGaming
+HOST-SUFFIX,tracker.gg,EnhanceGaming
+HOST-SUFFIX,tracker.network,EnhanceGaming
+HOST-SUFFIX,yeshen.com,EnhanceGaming

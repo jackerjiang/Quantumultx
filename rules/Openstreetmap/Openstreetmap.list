@@ -1,0 +1,19 @@
+# NAME: Openstreetmap
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Openstreetmap 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-19
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+HOST-SUFFIX,openmaps.org,Openstreetmap
+HOST-SUFFIX,openstreetmap.com,Openstreetmap
+HOST-SUFFIX,openstreetmap.net,Openstreetmap
+HOST-SUFFIX,openstreetmap.org,Openstreetmap
+HOST-SUFFIX,openstreetmaps.org,Openstreetmap
+HOST-SUFFIX,osm.org,Openstreetmap
+HOST-SUFFIX,osmfoundation.org,Openstreetmap
+HOST-SUFFIX,stateofthemap.com,Openstreetmap
+HOST-SUFFIX,stateofthemap.org,Openstreetmap

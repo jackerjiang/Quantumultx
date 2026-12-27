@@ -1,0 +1,36 @@
+# NAME: AbemaTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: AbemaTV 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/71/2a/3a712a80-6fc4-a8d1-59a4-3881f6825c7d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# HOST-SUFFIX: 23
+# USER-AGENT: 1
+# TOTAL: 24
+# SOURCES: acl4ssr, fork, lmfirefly
+
+HOST-SUFFIX,abema-tv.com,AbemaTV
+HOST-SUFFIX,abema.io,AbemaTV
+HOST-SUFFIX,abema.tv,AbemaTV
+HOST-SUFFIX,abematv.akamaized.net,AbemaTV
+HOST-SUFFIX,abematv.co.jp,AbemaTV
+HOST-SUFFIX,adx.promo,AbemaTV
+HOST-SUFFIX,ameba.jp,AbemaTV
+HOST-SUFFIX,amebame.com,AbemaTV
+HOST-SUFFIX,amebaownd.com,AbemaTV
+HOST-SUFFIX,amebaowndme.com,AbemaTV
+HOST-SUFFIX,ameblo.jp,AbemaTV
+HOST-SUFFIX,bucketeer.jp,AbemaTV
+HOST-SUFFIX,d1otoma47x30pg.cloudfront.net,AbemaTV
+HOST-SUFFIX,d2wy8f7a9ursnm.cloudfront.net,AbemaTV
+HOST-SUFFIX,dokusho-ojikan.jp,AbemaTV
+HOST-SUFFIX,ds-linear-abematv.akamaized.net,AbemaTV
+HOST-SUFFIX,ds-vod-abematv.akamaized.net,AbemaTV
+HOST-SUFFIX,hayabusa.dev,AbemaTV
+HOST-SUFFIX,hayabusa.io,AbemaTV
+HOST-SUFFIX,hayabusa.media,AbemaTV
+HOST-SUFFIX,linear-abematv.akamaized.net,AbemaTV
+HOST-SUFFIX,vod-abematv.akamaized.net,AbemaTV
+HOST-SUFFIX,winticket.jp,AbemaTV
+USER-AGENT,AbemaTV*,AbemaTV

@@ -1,0 +1,15 @@
+# NAME: LastPass
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: LastPass 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 3
+# USER-AGENT: 1
+# TOTAL: 4
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,lastpass.com,LastPass
+HOST-SUFFIX,lastpass.eu,LastPass
+HOST-SUFFIX,lputil.com,LastPass
+USER-AGENT,LastPass*,LastPass

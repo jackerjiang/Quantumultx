@@ -1,0 +1,24 @@
+# NAME: DiLianWangLuo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 Dwion（内容相同，仅保留 DiLianWangLuo）
+# UPDATED: 2026-10-27
+# UPSTREAM: 2020-12-13
+# HOST-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+
+HOST-SUFFIX,acadn.cn,DiLianWangLuo
+HOST-SUFFIX,acadn.com,DiLianWangLuo
+HOST-SUFFIX,bbbcdns.com,DiLianWangLuo
+HOST-SUFFIX,dlgslb.cn,DiLianWangLuo
+HOST-SUFFIX,dlgslb.net,DiLianWangLuo
+HOST-SUFFIX,dwion.com,DiLianWangLuo
+HOST-SUFFIX,fastcdn.com,DiLianWangLuo
+HOST-SUFFIX,fastcdn.com.cn,DiLianWangLuo
+HOST-SUFFIX,flxdns.cn,DiLianWangLuo
+HOST-SUFFIX,flxdns.com,DiLianWangLuo
+HOST-SUFFIX,globalcdn.cn,DiLianWangLuo
+HOST-SUFFIX,mcadn.cn,DiLianWangLuo
+HOST-SUFFIX,tlgslb.cn,DiLianWangLuo
+HOST-SUFFIX,tlgslb.com,DiLianWangLuo

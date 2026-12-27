@@ -1,0 +1,19 @@
+# NAME: GenotekRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: GenotekRu 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+HOST-SUFFIX,eligens.cl,GenotekRu
+HOST-SUFFIX,eligens.com.br,GenotekRu
+HOST-SUFFIX,eligens.io,GenotekRu
+HOST-SUFFIX,genetic-technologies.am,GenotekRu
+HOST-SUFFIX,genotek.am,GenotekRu
+HOST-SUFFIX,genotek.es,GenotekRu
+HOST-SUFFIX,genotek.eu,GenotekRu
+HOST-SUFFIX,genotek.health,GenotekRu
+HOST-SUFFIX,genotek.ru,GenotekRu

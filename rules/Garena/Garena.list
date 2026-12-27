@@ -1,0 +1,28 @@
+# NAME: Garena
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Garena 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple20/v4/cf/88/3c/cf883cda-0134-b255-ca60-b314f2c6f02b/pr_source.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST: 1
+# HOST-SUFFIX: 15
+# TOTAL: 16
+# SOURCES: dlc, fork, lmfirefly
+
+HOST,dlgarenanow-a.akamaihd.net,Garena
+HOST-SUFFIX,avatargarenanow-a.akamaihd.net,Garena
+HOST-SUFFIX,cdngarenanow-a.akamaihd.net,Garena
+HOST-SUFFIX,dlmobilegarena-a.akamaihd.net,Garena
+HOST-SUFFIX,garena.co.id,Garena
+HOST-SUFFIX,garena.co.th,Garena
+HOST-SUFFIX,garena.com,Garena
+HOST-SUFFIX,garena.live,Garena
+HOST-SUFFIX,garena.my,Garena
+HOST-SUFFIX,garena.ph,Garena
+HOST-SUFFIX,garena.sg,Garena
+HOST-SUFFIX,garena.tv,Garena
+HOST-SUFFIX,garena.tw,Garena
+HOST-SUFFIX,garena.vn,Garena
+HOST-SUFFIX,garenanow.com,Garena
+HOST-SUFFIX,seagroup.com,Garena

@@ -1,0 +1,44 @@
+# NAME: LastFM
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Last.fm
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0e/cc/be/0eccbedb-8b20-bb90-92d6-055cce747b73/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST: 3
+# HOST-SUFFIX: 29
+# TOTAL: 32
+# SOURCES: dlc, fork
+
+HOST,last.us11.list-manage.com,LastFM
+HOST,lastfm-img.freetls.fastly.net,LastFM
+HOST,lastfm-img2.akamaized.net,LastFM
+HOST-SUFFIX,audioscrobbler.com,LastFM
+HOST-SUFFIX,bbfc1.tk,LastFM
+HOST-SUFFIX,bc9oa.tk,LastFM
+HOST-SUFFIX,bvuno.tk,LastFM
+HOST-SUFFIX,cqyos.tk,LastFM
+HOST-SUFFIX,fuckyeahtfx.com,LastFM
+HOST-SUFFIX,halkz.tk,LastFM
+HOST-SUFFIX,itnnl.tk,LastFM
+HOST-SUFFIX,jdw1v.tk,LastFM
+HOST-SUFFIX,kn5ak.tk,LastFM
+HOST-SUFFIX,kwcnn.tk,LastFM
+HOST-SUFFIX,last.fm,LastFM
+HOST-SUFFIX,lastfm.cn,LastFM
+HOST-SUFFIX,lastfm.de,LastFM
+HOST-SUFFIX,lastfm.es,LastFM
+HOST-SUFFIX,lastfm.eu,LastFM
+HOST-SUFFIX,lastfm.freetls.fastly.net,LastFM
+HOST-SUFFIX,lastfm.ph,LastFM
+HOST-SUFFIX,lastfm.pl,LastFM
+HOST-SUFFIX,lastfm.ru,LastFM
+HOST-SUFFIX,lastfmpresents.com,LastFM
+HOST-SUFFIX,mwrel.tk,LastFM
+HOST-SUFFIX,oilofhaemony.com,LastFM
+HOST-SUFFIX,ouchmonkey.com,LastFM
+HOST-SUFFIX,pqqx2.tk,LastFM
+HOST-SUFFIX,rfnva.tk,LastFM
+HOST-SUFFIX,rmohl.tk,LastFM
+HOST-SUFFIX,tnjqk.tk,LastFM
+HOST-SUFFIX,wznka.tk,LastFM

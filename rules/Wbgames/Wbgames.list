@@ -1,0 +1,17 @@
+# NAME: Wbgames
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: WB Games
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# HOST: 2
+# HOST-SUFFIX: 4
+# TOTAL: 6
+# SOURCES: dlc
+
+HOST,datarouter.apps.netherrealm.com,Wbgames
+HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,Wbgames
+HOST-SUFFIX,warnerbrosgames.com,Wbgames
+HOST-SUFFIX,wbagora.com,Wbgames
+HOST-SUFFIX,wbgames.com,Wbgames
+HOST-SUFFIX,wbinsights.com,Wbgames

@@ -1,0 +1,23 @@
+# NAME: Origin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Origin 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/42/aa/8342aa1f-a3bb-dfc5-7391-055fd9c81322/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST: 5
+# HOST-SUFFIX: 6
+# TOTAL: 11
+# SOURCES: acl4ssr, dlc, fork
+
+HOST,cloudsync-prod.s3.amazonaws.com,Origin
+HOST,eaasserts-a.akamaihd.net,Origin
+HOST,origin-a.akamaihd.net,Origin
+HOST,originasserts.akamaized.net,Origin
+HOST,rtm.tnt-ea.com,Origin
+HOST-SUFFIX,dawngate.com,Origin
+HOST-SUFFIX,ea.com,Origin
+HOST-SUFFIX,eastore.com,Origin
+HOST-SUFFIX,lordofultima.com,Origin
+HOST-SUFFIX,origin.com,Origin
+HOST-SUFFIX,origin.tv,Origin

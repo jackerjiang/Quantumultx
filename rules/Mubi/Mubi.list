@@ -1,0 +1,12 @@
+# NAME: Mubi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Mubi 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-05-08
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,mubi.com,Mubi
+HOST-SUFFIX,mubicdn.net,Mubi

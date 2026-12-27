@@ -1,0 +1,12 @@
+# NAME: Coding
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Coding.net代码托管
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-01-01
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,coding.me,Coding
+HOST-SUFFIX,coding.net,Coding

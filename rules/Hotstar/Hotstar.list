@@ -1,0 +1,17 @@
+# NAME: Hotstar
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Hotstar 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-06-14
+# HOST-SUFFIX: 5
+# URL-REGEX: 1
+# TOTAL: 6
+# SOURCES: dlc
+
+HOST-SUFFIX,hotstar-cdn.net,Hotstar
+HOST-SUFFIX,hotstar-labs.com,Hotstar
+HOST-SUFFIX,hotstar.com,Hotstar
+HOST-SUFFIX,hotstarext.com,Hotstar
+HOST-SUFFIX,hsprepack.akamaized.net,Hotstar
+URL-REGEX,^https?://hses[1-7]?\.akamaized\.net(?::\d+)?(?:/|$),Hotstar

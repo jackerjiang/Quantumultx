@@ -1,0 +1,19 @@
+# NAME: ZeeTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Zee TV
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,z5.app,ZeeTV
+HOST-SUFFIX,z5.com,ZeeTV
+HOST-SUFFIX,zee5.com,ZeeTV
+HOST-SUFFIX,zee5.in,ZeeTV
+HOST-SUFFIX,zee5.tv,ZeeTV
+HOST-SUFFIX,zeebioskop.com,ZeeTV
+HOST-SUFFIX,zeetv.co.uk,ZeeTV
+HOST-SUFFIX,zeetv.com,ZeeTV
+HOST-SUFFIX,zeeuk.com,ZeeTV

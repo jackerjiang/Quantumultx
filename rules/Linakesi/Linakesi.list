@@ -1,0 +1,14 @@
+# NAME: Linakesi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 乐言科技
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-06-14
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,heiyu.space,Linakesi
+HOST-SUFFIX,lazycat.cloud,Linakesi
+HOST-SUFFIX,linakesi.cn,Linakesi
+HOST-SUFFIX,linakesi.com,Linakesi

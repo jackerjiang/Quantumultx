@@ -1,0 +1,26 @@
+# NAME: GoogleEarth
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Google Earth
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: acl4ssr, fork
+
+HOST-SUFFIX,earth-pa.clients6.google.com,GoogleEarth
+HOST-SUFFIX,earth.google.com,GoogleEarth
+HOST-SUFFIX,kh.google.com,GoogleEarth
+HOST-SUFFIX,khm.google.com,GoogleEarth
+HOST-SUFFIX,khm.googleapis.com,GoogleEarth
+HOST-SUFFIX,khm0.google.com,GoogleEarth
+HOST-SUFFIX,khm0.googleapis.com,GoogleEarth
+HOST-SUFFIX,khm1.google.com,GoogleEarth
+HOST-SUFFIX,khm1.googleapis.com,GoogleEarth
+HOST-SUFFIX,khm2.google.com,GoogleEarth
+HOST-SUFFIX,khm2.googleapis.com,GoogleEarth
+HOST-SUFFIX,khm3.google.com,GoogleEarth
+HOST-SUFFIX,khm3.googleapis.com,GoogleEarth
+HOST-SUFFIX,khmdb.google.com,GoogleEarth
+HOST-SUFFIX,khmdb.googleapis.com,GoogleEarth
+HOST-SUFFIX,mw1.google.com,GoogleEarth

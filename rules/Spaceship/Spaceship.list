@@ -1,0 +1,12 @@
+# NAME: Spaceship
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Spaceship域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-05-04
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,spacemail.com,Spaceship
+HOST-SUFFIX,spaceship.com,Spaceship

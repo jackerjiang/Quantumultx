@@ -1,0 +1,19 @@
+# NAME: Entrust
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Entrust证书认证
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,affirmtrust.com,Entrust
+HOST-SUFFIX,atos.net,Entrust
+HOST-SUFFIX,certificat2.com,Entrust
+HOST-SUFFIX,entrust.cn,Entrust
+HOST-SUFFIX,entrust.com,Entrust
+HOST-SUFFIX,entrust.net,Entrust
+HOST-SUFFIX,entrustdatacard.com,Entrust
+HOST-SUFFIX,myatos.net,Entrust
+HOST-SUFFIX,trendmicro.com,Entrust

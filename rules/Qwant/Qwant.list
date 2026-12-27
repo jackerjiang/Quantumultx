@@ -1,0 +1,14 @@
+# NAME: Qwant
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Qwant搜索
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-01-14
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,qwant.com,Qwant
+HOST-SUFFIX,qwant.de,Qwant
+HOST-SUFFIX,qwant.fr,Qwant
+HOST-SUFFIX,qwant.it,Qwant

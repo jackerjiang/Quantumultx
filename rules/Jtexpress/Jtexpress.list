@@ -1,0 +1,33 @@
+# NAME: Jtexpress
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 极兔速递
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/20/cc/6920cc98-f712-f5ec-73ff-475aea1f478a/AppIcon-1x_U007ephone-0-10-0-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-03-26
+# HOST-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc
+
+HOST-SUFFIX,bxexpress.com.cn,Jtexpress
+HOST-SUFFIX,cr-cts.com,Jtexpress
+HOST-SUFFIX,crscm.com,Jtexpress
+HOST-SUFFIX,jet-ego.com,Jtexpress
+HOST-SUFFIX,jet-logistics.com,Jtexpress
+HOST-SUFFIX,jetlogistic.com,Jtexpress
+HOST-SUFFIX,jnt-express.com.cn,Jtexpress
+HOST-SUFFIX,jtexpress.cn,Jtexpress
+HOST-SUFFIX,jtexpress.com,Jtexpress
+HOST-SUFFIX,jtexpress.com.cn,Jtexpress
+HOST-SUFFIX,jtexpress.top,Jtexpress
+HOST-SUFFIX,jtfulfillment.cn,Jtexpress
+HOST-SUFFIX,jtfulfillment.com,Jtexpress
+HOST-SUFFIX,jtg2g.com,Jtexpress
+HOST-SUFFIX,jtjms-ae.com,Jtexpress
+HOST-SUFFIX,jtjms-br.com,Jtexpress
+HOST-SUFFIX,jtjms-eg.com,Jtexpress
+HOST-SUFFIX,jtjms-mx.com,Jtexpress
+HOST-SUFFIX,jtjms-sa.com,Jtexpress
+HOST-SUFFIX,upfos.cn,Jtexpress
+HOST-SUFFIX,upfos.com,Jtexpress
+HOST-SUFFIX,yl-scm.com,Jtexpress

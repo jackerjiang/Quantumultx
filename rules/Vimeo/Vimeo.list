@@ -1,0 +1,29 @@
+# NAME: Vimeo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Vimeo 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/23/82/4a238282-07d4-cf9c-42fc-17e44d6d0a99/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 16
+# URL-REGEX: 1
+# TOTAL: 17
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,livestream.com,Vimeo
+HOST-SUFFIX,vhx.tv,Vimeo
+HOST-SUFFIX,vhxqa1.com,Vimeo
+HOST-SUFFIX,vhxqa2.com,Vimeo
+HOST-SUFFIX,vhxqa3.com,Vimeo
+HOST-SUFFIX,vhxqa4.com,Vimeo
+HOST-SUFFIX,vhxqa6.com,Vimeo
+HOST-SUFFIX,vimeo-staging.com,Vimeo
+HOST-SUFFIX,vimeo-staging2.com,Vimeo
+HOST-SUFFIX,vimeo.com,Vimeo
+HOST-SUFFIX,vimeo.fr,Vimeo
+HOST-SUFFIX,vimeobusiness.com,Vimeo
+HOST-SUFFIX,vimeocdn.com,Vimeo
+HOST-SUFFIX,vimeogoods.com,Vimeo
+HOST-SUFFIX,vimeoondemand.com,Vimeo
+HOST-SUFFIX,vimeostatus.com,Vimeo
+URL-REGEX,^https?://[0-9]+vod-adaptive\.akamaized\.net(?::\d+)?(?:/|$),Vimeo

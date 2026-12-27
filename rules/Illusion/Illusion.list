@@ -1,0 +1,12 @@
+# NAME: Illusion
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Illusion 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-03-03
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,illusion.co.jp,Illusion
+HOST-SUFFIX,illusion.jp,Illusion

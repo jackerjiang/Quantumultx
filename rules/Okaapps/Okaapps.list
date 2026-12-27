@@ -1,0 +1,11 @@
+# NAME: Okaapps
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: OKA Apps
+# UPDATED: 2026-12-16
+# UPSTREAM: 2026-12-16
+# HOST-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+HOST-SUFFIX,okaapps.com,Okaapps

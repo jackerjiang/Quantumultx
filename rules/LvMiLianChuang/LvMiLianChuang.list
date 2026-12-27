@@ -1,0 +1,16 @@
+# NAME: LvMiLianChuang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 绿米联创
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: fork, lmfirefly
+
+HOST-SUFFIX,aqara.cn,LvMiLianChuang
+HOST-SUFFIX,aqara.com,LvMiLianChuang
+HOST-SUFFIX,aqara.com.cn,LvMiLianChuang
+HOST-SUFFIX,lumiunited.cn,LvMiLianChuang
+HOST-SUFFIX,lumiunited.com,LvMiLianChuang
+HOST-SUFFIX,lumiunited.com.cn,LvMiLianChuang

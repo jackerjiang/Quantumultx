@@ -1,0 +1,28 @@
+# NAME: LuDaShi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 鲁大师
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/a5/49/a6/a549a6f6-3ed1-242b-2541-100b289d4e0c/AppIcon-0-0-1x_U007emarketing-0-0-0-4-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 17
+# TOTAL: 17
+# SOURCES: fork, lmfirefly
+
+HOST-SUFFIX,birdpaper.cn,LuDaShi
+HOST-SUFFIX,dualspace.com,LuDaShi
+HOST-SUFFIX,dualspacetech.com,LuDaShi
+HOST-SUFFIX,easyclean.fun,LuDaShi
+HOST-SUFFIX,kejids.cn,LuDaShi
+HOST-SUFFIX,kejids.com,LuDaShi
+HOST-SUFFIX,ludan.cn,LuDaShi
+HOST-SUFFIX,ludashi.cn,LuDaShi
+HOST-SUFFIX,ludashi.com,LuDaShi
+HOST-SUFFIX,monidashi.cn,LuDaShi
+HOST-SUFFIX,monidashi.com.cn,LuDaShi
+HOST-SUFFIX,superlitetech.com,LuDaShi
+HOST-SUFFIX,taojike.cn,LuDaShi
+HOST-SUFFIX,xiaoluerhuo.com,LuDaShi
+HOST-SUFFIX,xiaoluhaohuo.com,LuDaShi
+HOST-SUFFIX,xiaoluyouxuan.com,LuDaShi
+HOST-SUFFIX,youhua.com,LuDaShi

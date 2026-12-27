@@ -1,0 +1,33 @@
+# NAME: HamiVideo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Hami Video
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# HOST: 14
+# HOST-KEYWORD: 1
+# HOST-SUFFIX: 6
+# TOTAL: 21
+# SOURCES: dlc, fork, lmfirefly
+
+HOST,chatscc-hamivideo2.cdn.hinet.net,HamiVideo
+HOST,efe8f8a4-abd5-44c9-bf5c-cd217442c52f.t.ssp.hinet.net,HamiVideo
+HOST,favoritescc-hamivideo2.cdn.hinet.net,HamiVideo
+HOST,hls-hamivideo.cdn.hinet.net,HamiVideo
+HOST,hls-hichannel.cdn.hinet.net,HamiVideo
+HOST,lgcscc-hamivideo2.cdn.hinet.net,HamiVideo
+HOST,pvr-hamivideo.cdn.hinet.net,HamiVideo
+HOST,scc-hamivideo.cdn.hinet.net,HamiVideo
+HOST,t.ssp.hinet.net,HamiVideo
+HOST,thumbnail-hamivideo.cdn.hinet.net,HamiVideo
+HOST,tlmr-hamivideo2.cdn.hinet.net,HamiVideo
+HOST,tvcastlive-hamivideo.cdn.hinet.net,HamiVideo
+HOST,weblivea-hamivideo.cdn.hinet.net,HamiVideo
+HOST,webvodad-hamivideo.cdn.hinet.net,HamiVideo
+HOST-SUFFIX,apl-hamivideo.cdn.hinet.net,HamiVideo
+HOST-SUFFIX,hamivideo.hinet.net,HamiVideo
+HOST-SUFFIX,mobilelive-hamivideo.cdn.hinet.net,HamiVideo
+HOST-SUFFIX,ott.hinet.net,HamiVideo
+HOST-SUFFIX,static-hamivideo.cdn.hinet.net,HamiVideo
+HOST-SUFFIX,weblive-hamivideo.cdn.hinet.net,HamiVideo
+HOST-KEYWORD,hamivideo.cdn.hinet.net,HamiVideo

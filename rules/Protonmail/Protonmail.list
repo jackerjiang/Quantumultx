@@ -1,0 +1,19 @@
+# NAME: Protonmail
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Protonmail 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,pm.me,Protonmail
+HOST-SUFFIX,proton.me,Protonmail
+HOST-SUFFIX,protonmail.ch,Protonmail
+HOST-SUFFIX,protonmail.com,Protonmail
+HOST-SUFFIX,protonstatus.com,Protonmail
+HOST-SUFFIX,protontech.ch,Protonmail
+HOST-SUFFIX,protonvpn.ch,Protonmail
+HOST-SUFFIX,protonvpn.com,Protonmail
+HOST-SUFFIX,protonweb.com,Protonmail

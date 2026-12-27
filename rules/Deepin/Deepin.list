@@ -1,0 +1,27 @@
+# NAME: Deepin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 深度科技
+# ICON: https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/deepin.svg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,51changxie.com,Deepin
+HOST-SUFFIX,51jianxie.cn,Deepin
+HOST-SUFFIX,91changxie.com,Deepin
+HOST-SUFFIX,changxie.com,Deepin
+HOST-SUFFIX,chinauos.com,Deepin
+HOST-SUFFIX,deepin.cn,Deepin
+HOST-SUFFIX,deepin.com,Deepin
+HOST-SUFFIX,deepin.io,Deepin
+HOST-SUFFIX,deepin.org,Deepin
+HOST-SUFFIX,deepin.org.cn,Deepin
+HOST-SUFFIX,linglong.dev,Deepin
+HOST-SUFFIX,linglong.space,Deepin
+HOST-SUFFIX,linyaps.org.cn,Deepin
+HOST-SUFFIX,sndu.cn,Deepin
+HOST-SUFFIX,uniontech.cn,Deepin
+HOST-SUFFIX,uniontech.com,Deepin

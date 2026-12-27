@@ -1,0 +1,21 @@
+# NAME: Dji
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 大疆
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/44/52/0c44529c-2a7d-0566-44d4-1c62efb4dc43/StoreAppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-05
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+
+HOST-SUFFIX,dji.com,Dji
+HOST-SUFFIX,dji.ink,Dji
+HOST-SUFFIX,dji.net,Dji
+HOST-SUFFIX,djicdn.com,Dji
+HOST-SUFFIX,djigate.com,Dji
+HOST-SUFFIX,djiits.com,Dji
+HOST-SUFFIX,djiops.com,Dji
+HOST-SUFFIX,djiservice.org,Dji
+HOST-SUFFIX,robomaster.com,Dji
+HOST-SUFFIX,skypixel.com,Dji

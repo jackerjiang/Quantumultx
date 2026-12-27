@@ -1,0 +1,21 @@
+# NAME: Trustasia
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 天威诚信证书
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-21
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+
+HOST-SUFFIX,51ssl.cn,Trustasia
+HOST-SUFFIX,51ssl.com,Trustasia
+HOST-SUFFIX,geossl.cn,Trustasia
+HOST-SUFFIX,litessl.cn,Trustasia
+HOST-SUFFIX,litessl.com,Trustasia
+HOST-SUFFIX,myssl-uri.com,Trustasia
+HOST-SUFFIX,myssl.com,Trustasia
+HOST-SUFFIX,trustasia.cn,Trustasia
+HOST-SUFFIX,trustasia.com,Trustasia
+HOST-SUFFIX,trustasia.com.cn,Trustasia
+HOST-SUFFIX,trustasia.net,Trustasia

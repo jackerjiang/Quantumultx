@@ -1,0 +1,32 @@
+# NAME: IBM
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: IBM 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/91/d4/0e/91d40e20-7b55-9596-83df-ac1932cca64c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,appdomain.cloud,IBM
+HOST-SUFFIX,bluemix.com,IBM
+HOST-SUFFIX,bluemix.net,IBM
+HOST-SUFFIX,consul.io,IBM
+HOST-SUFFIX,hashicorp.com,IBM
+HOST-SUFFIX,ibm,IBM
+HOST-SUFFIX,ibm.com,IBM
+HOST-SUFFIX,ibm.eu,IBM
+HOST-SUFFIX,ibm.net,IBM
+HOST-SUFFIX,ibm.us,IBM
+HOST-SUFFIX,nomadproject.io,IBM
+HOST-SUFFIX,packer.io,IBM
+HOST-SUFFIX,s-bluemix.net,IBM
+HOST-SUFFIX,s81c.com,IBM
+HOST-SUFFIX,terraform.io,IBM
+HOST-SUFFIX,vagrantcloud.com,IBM
+HOST-SUFFIX,vagrantup.com,IBM
+HOST-SUFFIX,vaultproject.io,IBM
+HOST-SUFFIX,weather,IBM
+HOST-SUFFIX,weather.com,IBM
+HOST-SUFFIX,weatherchannel,IBM

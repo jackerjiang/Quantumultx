@@ -1,0 +1,20 @@
+# NAME: OKX
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: OKX交易所
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,okex.com,OKX
+HOST-SUFFIX,oklink.com,OKX
+HOST-SUFFIX,okx-dns.com,OKX
+HOST-SUFFIX,okx-dns1.com,OKX
+HOST-SUFFIX,okx-dns2.com,OKX
+HOST-SUFFIX,okx.ac,OKX
+HOST-SUFFIX,okx.cab,OKX
+HOST-SUFFIX,okx.com,OKX
+HOST-SUFFIX,okx.com.cdn.cloudflare.net,OKX
+HOST-SUFFIX,xlayer.tech,OKX

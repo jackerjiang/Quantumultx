@@ -1,0 +1,12 @@
+# NAME: Typekit
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Adobe Fonts
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-01-19
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,typekit.com,Typekit
+HOST-SUFFIX,typekit.net,Typekit

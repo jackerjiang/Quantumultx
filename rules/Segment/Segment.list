@@ -1,0 +1,14 @@
+# NAME: Segment
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Segment 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-01-30
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,segment.com,Segment
+HOST-SUFFIX,segment.io,Segment
+HOST-SUFFIX,segmenthub.com,Segment
+HOST-SUFFIX,segmentify.com,Segment

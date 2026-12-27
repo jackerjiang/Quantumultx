@@ -1,0 +1,14 @@
+# NAME: Ethereum
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Ethereum 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-09-15
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,devcon.org,Ethereum
+HOST-SUFFIX,ethereum.foundation,Ethereum
+HOST-SUFFIX,ethereum.org,Ethereum
+HOST-SUFFIX,etherscan.io,Ethereum

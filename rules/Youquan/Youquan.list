@@ -1,0 +1,20 @@
+# NAME: Youquan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Youquan 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-03-24
+# HOST-SUFFIX: 10
+# TOTAL: 10
+# SOURCES: dlc
+
+HOST-SUFFIX,aitcfw.com,Youquan
+HOST-SUFFIX,aizgtc.com,Youquan
+HOST-SUFFIX,hangzhouyq.cn,Youquan
+HOST-SUFFIX,hangzhouyq.com,Youquan
+HOST-SUFFIX,zgxytc.com,Youquan
+HOST-SUFFIX,zgzsa.com,Youquan
+HOST-SUFFIX,zhonshian.cn,Youquan
+HOST-SUFFIX,zhonshian.com,Youquan
+HOST-SUFFIX,zhonshian.com.cn,Youquan
+HOST-SUFFIX,zjzsa.com,Youquan

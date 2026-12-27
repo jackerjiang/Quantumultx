@@ -1,0 +1,12 @@
+# NAME: Realtype
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: RealType字体
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-25
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,realtype.co.jp,Realtype
+HOST-SUFFIX,realtype.jp,Realtype

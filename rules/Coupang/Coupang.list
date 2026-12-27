@@ -1,0 +1,12 @@
+# NAME: Coupang
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Coupang电商
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-05-08
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,coupang.com,Coupang
+HOST-SUFFIX,coupangcdn.com,Coupang

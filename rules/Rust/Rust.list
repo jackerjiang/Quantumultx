@@ -1,0 +1,14 @@
+# NAME: Rust
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Rust 语言生态
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-04-08
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,crates.io,Rust
+HOST-SUFFIX,docs.rs,Rust
+HOST-SUFFIX,rust-lang.org,Rust
+HOST-SUFFIX,rustup.rs,Rust

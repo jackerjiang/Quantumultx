@@ -1,0 +1,12 @@
+# NAME: Whoosh
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Whoosh出行
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-04-15
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,whoosh-bike.ru,Whoosh
+HOST-SUFFIX,whoosh.bike,Whoosh

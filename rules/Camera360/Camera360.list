@@ -1,0 +1,18 @@
+# NAME: Camera360
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Camera360 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: fork, lmfirefly
+
+HOST-SUFFIX,360in.com,Camera360
+HOST-SUFFIX,52photo.com,Camera360
+HOST-SUFFIX,c360dn.com,Camera360
+HOST-SUFFIX,camera360.com,Camera360
+HOST-SUFFIX,saladvideo.com,Camera360
+HOST-SUFFIX,yipai.info,Camera360
+HOST-SUFFIX,yipai360.com,Camera360
+HOST-SUFFIX,ypjc.cloud,Camera360

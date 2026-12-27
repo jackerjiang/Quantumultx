@@ -1,0 +1,12 @@
+# NAME: V8
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: V8 JavaScript引擎
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-05-30
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,v8.dev,V8
+HOST-SUFFIX,v8project.org,V8

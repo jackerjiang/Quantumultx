@@ -1,0 +1,18 @@
+# NAME: Familymart
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 全家便利店
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/28/95/c8/2895c887-23bf-b4b6-97cd-fe80a174082f/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-12
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+HOST-SUFFIX,famifun.com.tw,Familymart
+HOST-SUFFIX,family.co.jp,Familymart
+HOST-SUFFIX,family.com.tw,Familymart
+HOST-SUFFIX,familymart.com.cn,Familymart
+HOST-SUFFIX,familymart.com.my,Familymart
+HOST-SUFFIX,familymart.com.ph,Familymart
+HOST-SUFFIX,famima.vn,Familymart

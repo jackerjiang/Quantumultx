@@ -1,0 +1,47 @@
+# NAME: AmazonPrimeVideo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Amazon Prime Video
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/6d/40/dc6d4063-dafb-0c03-baaf-520f217cc639/AppIconPrime-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-24
+# UPSTREAM: 2026-12-24
+# HOST: 11
+# HOST-KEYWORD: 1
+# HOST-SUFFIX: 19
+# USER-AGENT: 2
+# TOTAL: 33
+# SOURCES: fork, lmfirefly
+
+HOST,d1v5ir2lpwr8os.cloudfront.net,AmazonPrimeVideo
+HOST,d22qjgkvxw22r6.cloudfront.net,AmazonPrimeVideo
+HOST,d25xi40x97liuc.cloudfront.net,AmazonPrimeVideo
+HOST,d27xxe7juh1us6.cloudfront.net,AmazonPrimeVideo
+HOST,dmqdd6hw24ucf.cloudfront.net,AmazonPrimeVideo
+HOST,images-eu.ssl-images-amazon.com,AmazonPrimeVideo
+HOST,images-fe.ssl-images-amazon.com,AmazonPrimeVideo
+HOST,images-na.ssl-images-amazon.com,AmazonPrimeVideo
+HOST,msh.amazon.co.uk,AmazonPrimeVideo
+HOST,prod.service.minerva.devices.a2z.com,AmazonPrimeVideo
+HOST,static.siege-amazon.com,AmazonPrimeVideo
+HOST-SUFFIX,aiv-cdn.net,AmazonPrimeVideo
+HOST-SUFFIX,aiv-delivery.net,AmazonPrimeVideo
+HOST-SUFFIX,amazonprimevideo.cn,AmazonPrimeVideo
+HOST-SUFFIX,amazonprimevideo.com.cn,AmazonPrimeVideo
+HOST-SUFFIX,amazonprimevideos.com,AmazonPrimeVideo
+HOST-SUFFIX,amazonvideo.cc,AmazonPrimeVideo
+HOST-SUFFIX,amazonvideo.com,AmazonPrimeVideo
+HOST-SUFFIX,atv-ps.amazon.com,AmazonPrimeVideo
+HOST-SUFFIX,avodmp4s3ww-a.akamaihd.net,AmazonPrimeVideo
+HOST-SUFFIX,fls-na.amazon.com,AmazonPrimeVideo
+HOST-SUFFIX,llnwd.net,AmazonPrimeVideo
+HOST-SUFFIX,media-amazon.com,AmazonPrimeVideo
+HOST-SUFFIX,prime-video.com,AmazonPrimeVideo
+HOST-SUFFIX,primevideo.cc,AmazonPrimeVideo
+HOST-SUFFIX,primevideo.com,AmazonPrimeVideo
+HOST-SUFFIX,primevideo.info,AmazonPrimeVideo
+HOST-SUFFIX,primevideo.org,AmazonPrimeVideo
+HOST-SUFFIX,primevideo.tv,AmazonPrimeVideo
+HOST-SUFFIX,pv-cdn.net,AmazonPrimeVideo
+HOST-KEYWORD,avoddashs,AmazonPrimeVideo
+USER-AGENT,InstantVideo.US*,AmazonPrimeVideo
+USER-AGENT,Prime%20Video*,AmazonPrimeVideo

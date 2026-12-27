@@ -1,0 +1,11 @@
+# NAME: WeType
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: WeType 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST: 1
+# TOTAL: 1
+# SOURCES: fork
+
+HOST,wetype.weixin.qq.com,WeType

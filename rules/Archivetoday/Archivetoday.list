@@ -1,0 +1,17 @@
+# NAME: Archivetoday
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Archive.today网页快照
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-12-21
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+HOST-SUFFIX,archive.fo,Archivetoday
+HOST-SUFFIX,archive.is,Archivetoday
+HOST-SUFFIX,archive.li,Archivetoday
+HOST-SUFFIX,archive.md,Archivetoday
+HOST-SUFFIX,archive.ph,Archivetoday
+HOST-SUFFIX,archive.today,Archivetoday
+HOST-SUFFIX,archive.vn,Archivetoday

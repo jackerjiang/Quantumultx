@@ -1,0 +1,14 @@
+# NAME: Taylorfrancis
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Taylor&Francis
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,tandf.co.uk,Taylorfrancis
+HOST-SUFFIX,tandfonline.com,Taylorfrancis
+HOST-SUFFIX,taylorandfrancis.com,Taylorfrancis
+HOST-SUFFIX,taylorfrancis.com,Taylorfrancis

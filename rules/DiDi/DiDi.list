@@ -1,0 +1,37 @@
+# NAME: DiDi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 滴滴出行
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ad/f2/73/adf2737f-f578-5792-687c-de639c2fb55d/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 26
+# TOTAL: 26
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+HOST-SUFFIX,apptaxi.com.cn,DiDi
+HOST-SUFFIX,cxyule.com,DiDi
+HOST-SUFFIX,didi-food.com,DiDi
+HOST-SUFFIX,didi.cn,DiDi
+HOST-SUFFIX,didi.xin,DiDi
+HOST-SUFFIX,didialift.com,DiDi
+HOST-SUFFIX,didiapp.net.cn,DiDi
+HOST-SUFFIX,didiaustralia.blog,DiDi
+HOST-SUFFIX,didichuxing.com,DiDi
+HOST-SUFFIX,didiglobal.com,DiDi
+HOST-SUFFIX,didimobility.co.jp,DiDi
+HOST-SUFFIX,didimobility.com,DiDi
+HOST-SUFFIX,didiopenapi.com,DiDi
+HOST-SUFFIX,didiqiche.com,DiDi
+HOST-SUFFIX,didistatic.com,DiDi
+HOST-SUFFIX,diditaxi.com,DiDi
+HOST-SUFFIX,diditaxi.com.cn,DiDi
+HOST-SUFFIX,didiwuxian.com,DiDi
+HOST-SUFFIX,didiyun.com,DiDi
+HOST-SUFFIX,didiyun.org,DiDi
+HOST-SUFFIX,didiyunapi.com,DiDi
+HOST-SUFFIX,hongyibo.com.cn,DiDi
+HOST-SUFFIX,juyanwenjuan.com,DiDi
+HOST-SUFFIX,udache.com,DiDi
+HOST-SUFFIX,xiaojuchefu.cn,DiDi
+HOST-SUFFIX,xiaojukeji.com,DiDi

@@ -1,0 +1,14 @@
+# NAME: 2ch
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 2ch 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-11-12
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,2ch.hk,2ch
+HOST-SUFFIX,2ch.life,2ch
+HOST-SUFFIX,2ch.org,2ch
+HOST-SUFFIX,2ch.su,2ch

@@ -1,0 +1,33 @@
+# NAME: AppleMusic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Apple Music
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/31/6c/c3/316cc33a-5e7d-8902-58eb-f4e16c5d9440/music-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-18
+# UPSTREAM: 2026-12-18
+# HOST: 7
+# HOST-SUFFIX: 12
+# USER-AGENT: 1
+# TOTAL: 20
+# SOURCES: dlc, fork
+
+HOST,amp-api-edge.media.apple.com,AppleMusic
+HOST,aod-ssl.itunes.apple.com,AppleMusic
+HOST,aod.itunes.apple.com,AppleMusic
+HOST,audio-ssl.itunes.apple.com,AppleMusic
+HOST,audio.itunes.apple.com,AppleMusic
+HOST,mvod.itunes.apple.com,AppleMusic
+HOST,streamingaudio.itunes.apple.com,AppleMusic
+HOST-SUFFIX,applemusic.berlin,AppleMusic
+HOST-SUFFIX,applemusic.co,AppleMusic
+HOST-SUFFIX,applemusic.com,AppleMusic
+HOST-SUFFIX,applemusic.com.au,AppleMusic
+HOST-SUFFIX,applemusic.hamburg,AppleMusic
+HOST-SUFFIX,applemusic.wang,AppleMusic
+HOST-SUFFIX,applemusicconnect.com,AppleMusic
+HOST-SUFFIX,applemusicfestival.com,AppleMusic
+HOST-SUFFIX,blobstore.apple.com,AppleMusic
+HOST-SUFFIX,music.apple.com,AppleMusic
+HOST-SUFFIX,musickit.net,AppleMusic
+HOST-SUFFIX,wwwapplemusic.com,AppleMusic
+USER-AGENT,Music*,AppleMusic

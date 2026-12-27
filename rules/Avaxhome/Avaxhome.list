@@ -1,0 +1,17 @@
+# NAME: Avaxhome
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Avaxhome 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-10-18
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+HOST-SUFFIX,avh.world,Avaxhome
+HOST-SUFFIX,avxde.org,Avaxhome
+HOST-SUFFIX,avxhm.is,Avaxhome
+HOST-SUFFIX,avxhm.se,Avaxhome
+HOST-SUFFIX,avxlive.icu,Avaxhome
+HOST-SUFFIX,xsava.xyz,Avaxhome
+HOST-SUFFIX,zavat.pw,Avaxhome

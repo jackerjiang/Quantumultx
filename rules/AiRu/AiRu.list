@@ -1,0 +1,24 @@
+# NAME: AiRu
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 俄罗斯AI类域名
+# UPDATED: 2026-12-15
+# UPSTREAM: 2026-12-15
+# HOST-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+
+HOST-SUFFIX,aiesa.ru,AiRu
+HOST-SUFFIX,alice.yandex.net,AiRu
+HOST-SUFFIX,alice.yandex.ru,AiRu
+HOST-SUFFIX,alicepro.yandex.ru,AiRu
+HOST-SUFFIX,copymonkey.app,AiRu
+HOST-SUFFIX,devmachine.ai,AiRu
+HOST-SUFFIX,gerwin.io,AiRu
+HOST-SUFFIX,giga.chat,AiRu
+HOST-SUFFIX,gptunnel.ru,AiRu
+HOST-SUFFIX,kvantora.ai,AiRu
+HOST-SUFFIX,polza.ai,AiRu
+HOST-SUFFIX,robotext.io,AiRu
+HOST-SUFFIX,rugpt.io,AiRu
+HOST-SUFFIX,tokenator.top,AiRu

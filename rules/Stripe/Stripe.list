@@ -1,0 +1,21 @@
+# NAME: Stripe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Stripe 支付服务
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-21
+# HOST-KEYWORD: 1
+# HOST-SUFFIX: 9
+# TOTAL: 10
+# SOURCES: acl4ssr, dlc, fork
+
+HOST-SUFFIX,link.com,Stripe
+HOST-SUFFIX,stripe-terminal-local-reader.net,Stripe
+HOST-SUFFIX,stripe.com,Stripe
+HOST-SUFFIX,stripe.dev,Stripe
+HOST-SUFFIX,stripe.events,Stripe
+HOST-SUFFIX,stripe.global,Stripe
+HOST-SUFFIX,stripe.network,Stripe
+HOST-SUFFIX,stripeassets.com,Stripe
+HOST-SUFFIX,stripecdn.com,Stripe
+HOST-KEYWORD,stripe,Stripe

@@ -1,0 +1,12 @@
+# NAME: Fcbox
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 菜鸟丰巢
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-03-26
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,fcbox.com,Fcbox
+HOST-SUFFIX,fcboxmall.com,Fcbox

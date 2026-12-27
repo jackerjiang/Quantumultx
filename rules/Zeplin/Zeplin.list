@@ -1,0 +1,12 @@
+# NAME: Zeplin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Zeplin设计交付
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-05-30
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,zeplin.dev,Zeplin
+HOST-SUFFIX,zeplin.io,Zeplin

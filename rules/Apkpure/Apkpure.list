@@ -1,0 +1,17 @@
+# NAME: Apkpure
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Apkpure 相关域名规则
+# ICON: https://www.google.com/s2/favicons?domain_url=apkpure.com&sz=256
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 6
+# TOTAL: 6
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,apkpure.com,Apkpure
+HOST-SUFFIX,apkpure.net,Apkpure
+HOST-SUFFIX,apkpures.xyz,Apkpure
+HOST-SUFFIX,cdnpure.com,Apkpure
+HOST-SUFFIX,pureapk.com,Apkpure
+HOST-SUFFIX,winudf.com,Apkpure

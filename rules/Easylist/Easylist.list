@@ -1,0 +1,12 @@
+# NAME: Easylist
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Easylist 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-02
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,easylist.to,Easylist
+HOST-SUFFIX,lanik.us,Easylist

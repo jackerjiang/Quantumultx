@@ -1,0 +1,27 @@
+# NAME: DingXiangYuan
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 丁香园
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/10/23/6a10230f-9edc-6f7c-cfcc-2816dacc4a4e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 16
+# TOTAL: 16
+# SOURCES: fork, lmfirefly
+
+HOST-SUFFIX,0dxy.cn,DingXiangYuan
+HOST-SUFFIX,biomart.cn,DingXiangYuan
+HOST-SUFFIX,centerwatch.cn,DingXiangYuan
+HOST-SUFFIX,crou.cn,DingXiangYuan
+HOST-SUFFIX,dxy.cn,DingXiangYuan
+HOST-SUFFIX,dxy.com,DingXiangYuan
+HOST-SUFFIX,dxy.me,DingXiangYuan
+HOST-SUFFIX,dxy.net,DingXiangYuan
+HOST-SUFFIX,dxycdn.com,DingXiangYuan
+HOST-SUFFIX,dxyer.cn,DingXiangYuan
+HOST-SUFFIX,dxyer.com,DingXiangYuan
+HOST-SUFFIX,guanlannet.com,DingXiangYuan
+HOST-SUFFIX,jobmd.cn,DingXiangYuan
+HOST-SUFFIX,linkmed.com.cn,DingXiangYuan
+HOST-SUFFIX,mdnews.cn,DingXiangYuan
+HOST-SUFFIX,pubmed.cn,DingXiangYuan

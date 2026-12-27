@@ -1,0 +1,60 @@
+# NAME: ChinaUnicom
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国联通
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/52/0d/59520de7-b40a-c68c-7000-6c763fe7ccac/AppIcon-0-0-1x_U007epad-0-11-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 47
+# IP-CIDR: 1
+# TOTAL: 48
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,10010.cn,ChinaUnicom
+HOST-SUFFIX,10010.com,ChinaUnicom
+HOST-SUFFIX,10010.com.cn,ChinaUnicom
+HOST-SUFFIX,10010.net,ChinaUnicom
+HOST-SUFFIX,10155.com,ChinaUnicom
+HOST-SUFFIX,114menhu.com,ChinaUnicom
+HOST-SUFFIX,169ol.com,ChinaUnicom
+HOST-SUFFIX,17wo.cn,ChinaUnicom
+HOST-SUFFIX,chinaunicom.cn,ChinaUnicom
+HOST-SUFFIX,chinaunicom.com,ChinaUnicom
+HOST-SUFFIX,chinaunicom.com.cn,ChinaUnicom
+HOST-SUFFIX,chinaunicom.com.hk,ChinaUnicom
+HOST-SUFFIX,chinaunicombidding.cn,ChinaUnicom
+HOST-SUFFIX,chinaunicomglobal.com,ChinaUnicom
+HOST-SUFFIX,cu5gaia.cn,ChinaUnicom
+HOST-SUFFIX,cu5gaia.com,ChinaUnicom
+HOST-SUFFIX,cuecp.cn,ChinaUnicom
+HOST-SUFFIX,cuguplus.com,ChinaUnicom
+HOST-SUFFIX,cuniq.com,ChinaUnicom
+HOST-SUFFIX,cuniq.sg,ChinaUnicom
+HOST-SUFFIX,cupb.cn,ChinaUnicom
+HOST-SUFFIX,e-engine.com.cn,ChinaUnicom
+HOST-SUFFIX,gd10010.cn,ChinaUnicom
+HOST-SUFFIX,gd116114.net.cn,ChinaUnicom
+HOST-SUFFIX,gd165.com,ChinaUnicom
+HOST-SUFFIX,gnoc.com.cn,ChinaUnicom
+HOST-SUFFIX,mucfc.com,ChinaUnicom
+HOST-SUFFIX,mychinaunicom.com,ChinaUnicom
+HOST-SUFFIX,smartont.net,ChinaUnicom
+HOST-SUFFIX,unicom,ChinaUnicom
+HOST-SUFFIX,unicomgd.com,ChinaUnicom
+HOST-SUFFIX,unicompayment.cn,ChinaUnicom
+HOST-SUFFIX,unicompayment.com,ChinaUnicom
+HOST-SUFFIX,unicompayment.net,ChinaUnicom
+HOST-SUFFIX,unicompayment.org,ChinaUnicom
+HOST-SUFFIX,unimip.cn,ChinaUnicom
+HOST-SUFFIX,wo-adv.cn,ChinaUnicom
+HOST-SUFFIX,wo-link.tech,ChinaUnicom
+HOST-SUFFIX,wo.cn,ChinaUnicom
+HOST-SUFFIX,wo.com.cn,ChinaUnicom
+HOST-SUFFIX,wo116114.com,ChinaUnicom
+HOST-SUFFIX,wobaif.com,ChinaUnicom
+HOST-SUFFIX,wocloud.com.cn,ChinaUnicom
+HOST-SUFFIX,wom186.com,ChinaUnicom
+HOST-SUFFIX,woread.com.cn,ChinaUnicom
+HOST-SUFFIX,wosms.cn,ChinaUnicom
+HOST-SUFFIX,xn--8y0a063a,ChinaUnicom
+IP-CIDR,113.200.56.63/32,ChinaUnicom

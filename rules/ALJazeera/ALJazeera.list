@@ -1,0 +1,18 @@
+# NAME: ALJazeera
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 半岛电视台
+# ICON: https://www.google.com/s2/favicons?domain_url=ajplus.net&sz=256
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,ajplus.net,ALJazeera
+HOST-SUFFIX,aljazeera.com,ALJazeera
+HOST-SUFFIX,aljazeera.net,ALJazeera
+HOST-SUFFIX,palestineremix.com,ALJazeera
+HOST-SUFFIX,sarajevopodopsadom.com,ALJazeera
+HOST-SUFFIX,srebrenica360.com,ALJazeera
+HOST-SUFFIX,syhacked.com,ALJazeera

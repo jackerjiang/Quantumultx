@@ -1,0 +1,12 @@
+# NAME: Eneba
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Eneba游戏交易
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-01-22
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,eneba.com,Eneba
+HOST-SUFFIX,eneba.games,Eneba

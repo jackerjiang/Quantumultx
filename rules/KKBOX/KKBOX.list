@@ -1,0 +1,19 @@
+# NAME: KKBOX
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: KKBOX 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+HOST-SUFFIX,kfs.io,KKBOX
+HOST-SUFFIX,kk.stream,KKBOX
+HOST-SUFFIX,kkbox-prime.com,KKBOX
+HOST-SUFFIX,kkbox.com,KKBOX
+HOST-SUFFIX,kkbox.com.tw,KKBOX
+HOST-SUFFIX,kktix.com,KKBOX
+HOST-SUFFIX,kktv.com.tw,KKBOX
+HOST-SUFFIX,kktv.me,KKBOX
+HOST-SUFFIX,theater-kktv.cdn.hinet.net,KKBOX

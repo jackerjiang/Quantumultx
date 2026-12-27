@@ -1,0 +1,24 @@
+# NAME: Gaijin
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Gaijin游戏
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/cc/84/2d/cc842dcd-ccc5-f1b5-d224-a25d0e46fb24/AppIcon-0-1x_U007epad-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-08
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc
+
+HOST-SUFFIX,acesofthunder.net,Gaijin
+HOST-SUFFIX,activematter.game,Gaijin
+HOST-SUFFIX,artstorm.com,Gaijin
+HOST-SUFFIX,crossout.net,Gaijin
+HOST-SUFFIX,crsed.net,Gaijin
+HOST-SUFFIX,cubicodyssey.game,Gaijin
+HOST-SUFFIX,enlisted.net,Gaijin
+HOST-SUFFIX,gaijin.net,Gaijin
+HOST-SUFFIX,gaijinent.com,Gaijin
+HOST-SUFFIX,modernwarships.com,Gaijin
+HOST-SUFFIX,star-conflict.com,Gaijin
+HOST-SUFFIX,warthunder.com,Gaijin
+HOST-SUFFIX,wtmobile.com,Gaijin

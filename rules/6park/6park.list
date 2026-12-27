@@ -1,0 +1,17 @@
+# NAME: 6park
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 6park 相关域名规则
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,6park.com,6park
+HOST-SUFFIX,6parkbbs.com,6park
+HOST-SUFFIX,6parknews.com,6park
+HOST-SUFFIX,cool18.com,6park
+HOST-SUFFIX,parkvv.com,6park
+HOST-SUFFIX,popo8.com,6park
+HOST-SUFFIX,xwbo.com,6park

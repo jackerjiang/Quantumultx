@@ -1,0 +1,14 @@
+# NAME: Dola
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Dola 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-10
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,cici.com,Dola
+HOST-SUFFIX,ciciai.com,Dola
+HOST-SUFFIX,ciciaicdn.com,Dola
+HOST-SUFFIX,dola.com,Dola

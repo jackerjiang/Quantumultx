@@ -1,0 +1,23 @@
+# NAME: Niconico
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Niconico 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-21
+# HOST-SUFFIX: 11
+# USER-AGENT: 1
+# TOTAL: 12
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+HOST-SUFFIX,nico,Niconico
+HOST-SUFFIX,nico.ms,Niconico
+HOST-SUFFIX,nicochannel.jp,Niconico
+HOST-SUFFIX,nicodic.jp,Niconico
+HOST-SUFFIX,nicomanga.jp,Niconico
+HOST-SUFFIX,niconico.com,Niconico
+HOST-SUFFIX,nicoseiga.jp,Niconico
+HOST-SUFFIX,nicovideo.jp,Niconico
+HOST-SUFFIX,nimg.jp,Niconico
+HOST-SUFFIX,simg.jp,Niconico
+HOST-SUFFIX,socdm.com,Niconico
+USER-AGENT,Niconico*,Niconico

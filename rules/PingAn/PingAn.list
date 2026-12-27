@@ -1,0 +1,49 @@
+# NAME: PingAn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 平安
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/22/93/37229340-42e6-a2b7-b1e1-4eda33bf801f/AppIcon-0-0-1x_U007ephone-0-11-0-0-P3-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-18
+# HOST-SUFFIX: 38
+# TOTAL: 38
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,1010-0000.com,PingAn
+HOST-SUFFIX,172.com,PingAn
+HOST-SUFFIX,18ebank.com,PingAn
+HOST-SUFFIX,1qianbao.cn,PingAn
+HOST-SUFFIX,1qianbao.com,PingAn
+HOST-SUFFIX,1qianbao.com.cn,PingAn
+HOST-SUFFIX,1qianbao.net,PingAn
+HOST-SUFFIX,4008000000.com,PingAn
+HOST-SUFFIX,4008824365.com,PingAn
+HOST-SUFFIX,4008880999.cn,PingAn
+HOST-SUFFIX,4008880999.com,PingAn
+HOST-SUFFIX,4008880999.net,PingAn
+HOST-SUFFIX,eka.cn,PingAn
+HOST-SUFFIX,ekapay.cn,PingAn
+HOST-SUFFIX,lu.com,PingAn
+HOST-SUFFIX,lufax.com,PingAn
+HOST-SUFFIX,lufaxcdn.com,PingAn
+HOST-SUFFIX,lujincaifu.com,PingAn
+HOST-SUFFIX,mingyuanfund.com,PingAn
+HOST-SUFFIX,olatop.cn,PingAn
+HOST-SUFFIX,olatop.com,PingAn
+HOST-SUFFIX,olatop.net,PingAn
+HOST-SUFFIX,pacfc.com,PingAn
+HOST-SUFFIX,pafoundation.org.cn,PingAn
+HOST-SUFFIX,ph.com.cn,PingAn
+HOST-SUFFIX,pingan.cn,PingAn
+HOST-SUFFIX,pingan.com,PingAn
+HOST-SUFFIX,pingan.com.cn,PingAn
+HOST-SUFFIX,pingan.com.hk,PingAn
+HOST-SUFFIX,pinganonline.com.cn,PingAn
+HOST-SUFFIX,pinganventures.com,PingAn
+HOST-SUFFIX,yiqianbao.com,PingAn
+HOST-SUFFIX,yiqianbao.com.cn,PingAn
+HOST-SUFFIX,yiqianbao.net,PingAn
+HOST-SUFFIX,yqb.com,PingAn
+HOST-SUFFIX,yqbimg.com,PingAn
+HOST-SUFFIX,yqbimg.net,PingAn
+HOST-SUFFIX,yqbmall.com,PingAn

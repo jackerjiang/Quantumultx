@@ -1,0 +1,12 @@
+# NAME: Librewolf
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Librewolf 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-26
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,librewolf.dev,Librewolf
+HOST-SUFFIX,librewolf.net,Librewolf

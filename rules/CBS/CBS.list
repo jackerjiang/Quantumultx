@@ -1,0 +1,50 @@
+# NAME: CBS
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 ParamountPlus（内容相同，仅保留 CBS）
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/59/87/855987ef-f995-b45d-953a-73a19d393c9b/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-02
+# UPSTREAM: 2026-10-27
+# HOST: 1
+# HOST-SUFFIX: 35
+# USER-AGENT: 1
+# TOTAL: 37
+# SOURCES: dlc, fork, lmfirefly
+
+HOST,link.theplatform.com,CBS
+HOST-SUFFIX,amlg.io,CBS
+HOST-SUFFIX,cbs,CBS
+HOST-SUFFIX,cbs.com,CBS
+HOST-SUFFIX,cbsaavideo.com,CBS
+HOST-SUFFIX,cbscorporation.com,CBS
+HOST-SUFFIX,cbsi.com,CBS
+HOST-SUFFIX,cbsi.live.ott.irdeto.com,CBS
+HOST-SUFFIX,cbsi.video,CBS
+HOST-SUFFIX,cbsiam.com,CBS
+HOST-SUFFIX,cbsig.net,CBS
+HOST-SUFFIX,cbsimg.net,CBS
+HOST-SUFFIX,cbsinteractive.com,CBS
+HOST-SUFFIX,cbsistatic.com,CBS
+HOST-SUFFIX,cbsivideo.com,CBS
+HOST-SUFFIX,cbsnews.com,CBS
+HOST-SUFFIX,cbsplaylistserver.aws.syncbak.com,CBS
+HOST-SUFFIX,cbspressexpress.com,CBS
+HOST-SUFFIX,cbsradio.com,CBS
+HOST-SUFFIX,cbsservice.aws.syncbak.com,CBS
+HOST-SUFFIX,cbssports.com,CBS
+HOST-SUFFIX,cbsstatic.com,CBS
+HOST-SUFFIX,cbsstore.com,CBS
+HOST-SUFFIX,cbssvideo.com,CBS
+HOST-SUFFIX,cbstelevisioncity.com,CBS
+HOST-SUFFIX,mtvnservices.com,CBS
+HOST-SUFFIX,paramount.com,CBS
+HOST-SUFFIX,paramountplus.com,CBS
+HOST-SUFFIX,pluto.tv,CBS
+HOST-SUFFIX,plutotv.net,CBS
+HOST-SUFFIX,pplusstatic.com,CBS
+HOST-SUFFIX,showtime.com,CBS
+HOST-SUFFIX,viacbs.com,CBS
+HOST-SUFFIX,viacom.com,CBS
+HOST-SUFFIX,viacomcbs.com,CBS
+HOST-SUFFIX,viacomcbspressexpress.com,CBS
+USER-AGENT,PPlus*,CBS

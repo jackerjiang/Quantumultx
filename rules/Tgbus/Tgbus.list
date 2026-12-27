@@ -1,0 +1,11 @@
+# NAME: Tgbus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 电玩巴士
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# HOST-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+HOST-SUFFIX,tgbus.com,Tgbus

@@ -1,0 +1,26 @@
+# NAME: SmarTone
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 数码通
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/62/dd/f4/62ddf4c8-f6b4-51d7-1346-cb9049ff5151/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 15
+# TOTAL: 15
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,barkadahansasmartone.com,SmarTone
+HOST-SUFFIX,healthreach.hk,SmarTone
+HOST-SUFFIX,hkcircleapp.com,SmarTone
+HOST-SUFFIX,homephoneplus.com,SmarTone
+HOST-SUFFIX,ip73.com,SmarTone
+HOST-SUFFIX,s-cashonmobile.com,SmarTone
+HOST-SUFFIX,s-rewards.hk,SmarTone
+HOST-SUFFIX,sahabatsetiasmartone.com,SmarTone
+HOST-SUFFIX,smartone.com,SmarTone
+HOST-SUFFIX,smartoneholdings.com,SmarTone
+HOST-SUFFIX,smartonerobotics.com,SmarTone
+HOST-SUFFIX,smartonesolutions.com.hk,SmarTone
+HOST-SUFFIX,smartonesolutions.hk,SmarTone
+HOST-SUFFIX,valuegb.com,SmarTone
+HOST-SUFFIX,wise-research.com,SmarTone

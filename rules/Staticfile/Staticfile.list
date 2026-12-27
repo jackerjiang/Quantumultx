@@ -1,0 +1,12 @@
+# NAME: Staticfile
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Staticfile前端CDN
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-06-14
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,staticfile.net,Staticfile
+HOST-SUFFIX,staticfile.org,Staticfile

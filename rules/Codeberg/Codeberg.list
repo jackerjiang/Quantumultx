@@ -1,0 +1,12 @@
+# NAME: Codeberg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Codeberg 代码托管
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-07-26
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,codeberg.org,Codeberg
+HOST-SUFFIX,codeberg.page,Codeberg

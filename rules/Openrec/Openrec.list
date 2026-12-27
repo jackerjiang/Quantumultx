@@ -1,0 +1,13 @@
+# NAME: Openrec
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Openrec 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-14
+# HOST: 1
+# HOST-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST,dqd0jw5gvbchn.cloudfront.net,Openrec
+HOST-SUFFIX,openrec.tv,Openrec

@@ -1,0 +1,21 @@
+# NAME: Picacg
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Picacg 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,bikaa.xyz,Picacg
+HOST-SUFFIX,bikac.xyz,Picacg
+HOST-SUFFIX,bikaios.xyz,Picacg
+HOST-SUFFIX,diwodiwo.xyz,Picacg
+HOST-SUFFIX,manhuabika.com,Picacg
+HOST-SUFFIX,picacgp.com,Picacg
+HOST-SUFFIX,picacgy.com,Picacg
+HOST-SUFFIX,picacn.xyz,Picacg
+HOST-SUFFIX,picacomic.com,Picacg
+HOST-SUFFIX,picacomic.xyz,Picacg
+HOST-SUFFIX,wikawika.xyz,Picacg

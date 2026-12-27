@@ -1,0 +1,15 @@
+# NAME: Perl
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Perl编程语言
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-03-10
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+HOST-SUFFIX,cpan.org,Perl
+HOST-SUFFIX,metacpan.org,Perl
+HOST-SUFFIX,modperl.pl,Perl
+HOST-SUFFIX,perl.apache.org,Perl
+HOST-SUFFIX,perl.org,Perl

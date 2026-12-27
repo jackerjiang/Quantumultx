@@ -1,0 +1,33 @@
+# NAME: Zee
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Zee 相关域名规则
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ea/c4/9f/eac49fe0-2615-cb65-2e0d-28a578543f37/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,bgr.in,Zee
+HOST-SUFFIX,bollywoodlife.com,Zee
+HOST-SUFFIX,careerfundas.com,Zee
+HOST-SUFFIX,cricketcountry.com,Zee
+HOST-SUFFIX,dnai.in,Zee
+HOST-SUFFIX,dnaindia.com,Zee
+HOST-SUFFIX,earngeek.com,Zee
+HOST-SUFFIX,ekhindi.com,Zee
+HOST-SUFFIX,ind.sh,Zee
+HOST-SUFFIX,india.com,Zee
+HOST-SUFFIX,indiancolleges.com,Zee
+HOST-SUFFIX,itripto.com,Zee
+HOST-SUFFIX,oncars.in,Zee
+HOST-SUFFIX,prepsure.com,Zee
+HOST-SUFFIX,thehealthsite.com,Zee
+HOST-SUFFIX,wionews.com,Zee
+HOST-SUFFIX,yo1health.com,Zee
+HOST-SUFFIX,zee.com,Zee
+HOST-SUFFIX,zeebiz.com,Zee
+HOST-SUFFIX,zeeentertainment.com,Zee
+HOST-SUFFIX,zeenews-fonts.s3.amazonaws.com,Zee
+HOST-SUFFIX,zeenews.com,Zee

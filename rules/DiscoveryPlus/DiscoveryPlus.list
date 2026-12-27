@@ -1,0 +1,31 @@
+# NAME: DiscoveryPlus
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Discovery+
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5a/c3/84/5ac3849e-5842-3426-bcec-4bac32107b7d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST: 3
+# HOST-KEYWORD: 1
+# HOST-SUFFIX: 11
+# USER-AGENT: 2
+# TOTAL: 17
+# SOURCES: acl4ssr, dlc, fork, lmfirefly
+
+HOST,discovery-us.conax.cloud,DiscoveryPlus
+HOST,dplus-northamerica-cloudfront-gcs.prod-vod.h264.io,DiscoveryPlus
+HOST,dplus-northamerica.media-edge.prod-vod.h264.io,DiscoveryPlus
+HOST-SUFFIX,disco-api.com,DiscoveryPlus
+HOST-SUFFIX,discovery.com,DiscoveryPlus
+HOST-SUFFIX,discoveryplus.co.uk,DiscoveryPlus
+HOST-SUFFIX,discoveryplus.com,DiscoveryPlus
+HOST-SUFFIX,discoveryplus.in,DiscoveryPlus
+HOST-SUFFIX,dnitv.com,DiscoveryPlus
+HOST-SUFFIX,fwmrm.net,DiscoveryPlus
+HOST-SUFFIX,getblueshift.com,DiscoveryPlus
+HOST-SUFFIX,litix.io,DiscoveryPlus
+HOST-SUFFIX,mobile-collector.newrelic.com,DiscoveryPlus
+HOST-SUFFIX,uplynk.com,DiscoveryPlus
+HOST-KEYWORD,discovery.uplynk.com,DiscoveryPlus
+USER-AGENT,DPlus*,DiscoveryPlus
+USER-AGENT,discovery+*,DiscoveryPlus

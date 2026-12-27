@@ -1,0 +1,17 @@
+# NAME: Wholefoodsmarket
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Wholefoodsmarket 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-07-31
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+HOST-SUFFIX,wfm.com,Wholefoodsmarket
+HOST-SUFFIX,wholecitiesfoundation.org,Wholefoodsmarket
+HOST-SUFFIX,wholefoods.com,Wholefoodsmarket
+HOST-SUFFIX,wholefoodsmarket.co.uk,Wholefoodsmarket
+HOST-SUFFIX,wholefoodsmarket.com,Wholefoodsmarket
+HOST-SUFFIX,wholekidsfoundation.org,Wholefoodsmarket
+HOST-SUFFIX,wholeplanetfoundation.org,Wholefoodsmarket

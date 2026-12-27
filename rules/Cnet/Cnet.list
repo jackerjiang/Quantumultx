@@ -1,0 +1,15 @@
+# NAME: Cnet
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: CNET科技
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,cnet.co.kr,Cnet
+HOST-SUFFIX,cnet.com,Cnet
+HOST-SUFFIX,cnet.de,Cnet
+HOST-SUFFIX,cnetfrance.fr,Cnet
+HOST-SUFFIX,download.com,Cnet

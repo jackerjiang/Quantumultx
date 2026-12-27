@@ -1,0 +1,43 @@
+# NAME: Sogou
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 搜狗
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/56/e1/24/56e12414-15fa-f23d-106e-bedb69e3ce39/AppIcon-1x_U007emarketing-0-7-0-sRGB-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-02-10
+# HOST-SUFFIX: 32
+# TOTAL: 32
+# SOURCES: dlc
+
+HOST-SUFFIX,binglianhuajianzhan.com,Sogou
+HOST-SUFFIX,ggoplay.com,Sogou
+HOST-SUFFIX,ggowan.com,Sogou
+HOST-SUFFIX,go2map.com,Sogou
+HOST-SUFFIX,pinyin.cn,Sogou
+HOST-SUFFIX,qd.ink,Sogou
+HOST-SUFFIX,sg.cn,Sogou
+HOST-SUFFIX,sgtmos.com,Sogou
+HOST-SUFFIX,sgyeyou.com,Sogou
+HOST-SUFFIX,sgyouxi.com,Sogou
+HOST-SUFFIX,sogo.com,Sogou
+HOST-SUFFIX,sogou-inc.com,Sogou
+HOST-SUFFIX,sogou-op.org,Sogou
+HOST-SUFFIX,sogou.cn,Sogou
+HOST-SUFFIX,sogou.com,Sogou
+HOST-SUFFIX,sogou.com.cn,Sogou
+HOST-SUFFIX,sogou.net,Sogou
+HOST-SUFFIX,sogoucdn.com,Sogou
+HOST-SUFFIX,sogoucdndl.com,Sogou
+HOST-SUFFIX,sogouimecdn.com,Sogou
+HOST-SUFFIX,soso.com,Sogou
+HOST-SUFFIX,soso.com.cn,Sogou
+HOST-SUFFIX,sososnap.com,Sogou
+HOST-SUFFIX,teemo.cn,Sogou
+HOST-SUFFIX,wannianqingjianzhan.com,Sogou
+HOST-SUFFIX,xiangrikuijianzhan.com,Sogou
+HOST-SUFFIX,xiangrikuisite.com,Sogou
+HOST-SUFFIX,xinyan.cn,Sogou
+HOST-SUFFIX,yeyousg.com,Sogou
+HOST-SUFFIX,yidianliulan.cn,Sogou
+HOST-SUFFIX,yidianliulan.com,Sogou
+HOST-SUFFIX,yuweikuijianzhan.com,Sogou

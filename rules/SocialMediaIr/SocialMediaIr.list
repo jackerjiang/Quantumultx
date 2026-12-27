@@ -1,0 +1,21 @@
+# NAME: SocialMediaIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 伊朗社交媒体类域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-10-06
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+
+HOST-SUFFIX,bale.ai,SocialMediaIr
+HOST-SUFFIX,eitaa.com,SocialMediaIr
+HOST-SUFFIX,eitaa.ir,SocialMediaIr
+HOST-SUFFIX,gap.im,SocialMediaIr
+HOST-SUFFIX,gaplication.com,SocialMediaIr
+HOST-SUFFIX,mizito.ir,SocialMediaIr
+HOST-SUFFIX,niniban.com,SocialMediaIr
+HOST-SUFFIX,ninisite.com,SocialMediaIr
+HOST-SUFFIX,rubika.ir,SocialMediaIr
+HOST-SUFFIX,splus.ir,SocialMediaIr
+HOST-SUFFIX,virasty.com,SocialMediaIr

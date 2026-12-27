@@ -1,0 +1,29 @@
+# NAME: Cloudflarecn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Cloudflarecn 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 19
+# TOTAL: 19
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,cf-china.info,Cloudflarecn
+HOST-SUFFIX,cf-ns.com,Cloudflarecn
+HOST-SUFFIX,cf-ns.net,Cloudflarecn
+HOST-SUFFIX,cf-ns.site,Cloudflarecn
+HOST-SUFFIX,cf-ns.tech,Cloudflarecn
+HOST-SUFFIX,cftest5.cn,Cloudflarecn
+HOST-SUFFIX,cftest6.cn,Cloudflarecn
+HOST-SUFFIX,cftest7.com,Cloudflarecn
+HOST-SUFFIX,cftest8.com,Cloudflarecn
+HOST-SUFFIX,cloudflare-cn.com,Cloudflarecn
+HOST-SUFFIX,cloudflareanycast.net,Cloudflarecn
+HOST-SUFFIX,cloudflarechina.cn,Cloudflarecn
+HOST-SUFFIX,cloudflarecn.net,Cloudflarecn
+HOST-SUFFIX,cloudflareglobal.net,Cloudflarecn
+HOST-SUFFIX,cloudflareinsights-cn.com,Cloudflarecn
+HOST-SUFFIX,cloudflareperf.com,Cloudflarecn
+HOST-SUFFIX,cloudflareprod.com,Cloudflarecn
+HOST-SUFFIX,cloudflarestaging.com,Cloudflarecn
+HOST-SUFFIX,cloudflarestoragegw.com,Cloudflarecn

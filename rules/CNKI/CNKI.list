@@ -1,0 +1,29 @@
+# NAME: CNKI
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国知网
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ea/23/15/ea231520-9197-3b78-f64d-95a95cd586c4/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 18
+# TOTAL: 18
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,bbf.org.cn,CNKI
+HOST-SUFFIX,bjsbnet.com,CNKI
+HOST-SUFFIX,chndoi.cn,CNKI
+HOST-SUFFIX,chndoi.com,CNKI
+HOST-SUFFIX,chndoi.com.cn,CNKI
+HOST-SUFFIX,chndoi.net,CNKI
+HOST-SUFFIX,chndoi.org,CNKI
+HOST-SUFFIX,cnki.com.cn,CNKI
+HOST-SUFFIX,cnki.net,CNKI
+HOST-SUFFIX,cnkidoi.cn,CNKI
+HOST-SUFFIX,cnkidoi.com,CNKI
+HOST-SUFFIX,cnkidoi.net,CNKI
+HOST-SUFFIX,cnkidoi.org,CNKI
+HOST-SUFFIX,wuxizazhi.cn,CNKI
+HOST-SUFFIX,wuxizazhi.com,CNKI
+HOST-SUFFIX,wuxizazhi.com.cn,CNKI
+HOST-SUFFIX,wuxizazhi.net,CNKI
+HOST-SUFFIX,wuxizazhi.net.cn,CNKI

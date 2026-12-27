@@ -1,0 +1,14 @@
+# NAME: SublimeText
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Sublime Text
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: fork
+
+HOST-SUFFIX,packagecontrol.io,SublimeText
+HOST-SUFFIX,sublimehq.com,SublimeText
+HOST-SUFFIX,sublimemerge.com,SublimeText
+HOST-SUFFIX,sublimetext.com,SublimeText

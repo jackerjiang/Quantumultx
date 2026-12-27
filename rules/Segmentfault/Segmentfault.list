@@ -1,0 +1,12 @@
+# NAME: Segmentfault
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 思否开发者社区
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-29
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,segmentfault.com,Segmentfault
+HOST-SUFFIX,sifou.com,Segmentfault

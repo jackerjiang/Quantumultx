@@ -1,0 +1,12 @@
+# NAME: Kraken
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Kraken交易所
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-02-14
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,kraken.com,Kraken
+HOST-SUFFIX,kraken.onl,Kraken

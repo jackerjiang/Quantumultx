@@ -1,0 +1,20 @@
+# NAME: GoogleDrive
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: GoogleDrive 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST: 1
+# HOST-SUFFIX: 4
+# USER-AGENT: 3
+# TOTAL: 8
+# SOURCES: fork
+
+HOST,www.googleapis.com,GoogleDrive
+HOST-SUFFIX,docs.google.com,GoogleDrive
+HOST-SUFFIX,drive.google.com,GoogleDrive
+HOST-SUFFIX,googledrive.com,GoogleDrive
+HOST-SUFFIX,googleusercontent.com,GoogleDrive
+USER-AGENT,%E4%BA%91%E7%AB%AF%E7%A1%AC%E7%9B%98*,GoogleDrive
+USER-AGENT,*com.google.Drive*,GoogleDrive
+USER-AGENT,Google.Drive*,GoogleDrive

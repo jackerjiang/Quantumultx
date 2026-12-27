@@ -1,0 +1,17 @@
+# NAME: Mi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Mi 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-03-23
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: acl4ssr
+
+HOST-SUFFIX,duokan.com,Mi
+HOST-SUFFIX,mi-img.com,Mi
+HOST-SUFFIX,mi.com,Mi
+HOST-SUFFIX,miui.com,Mi
+HOST-SUFFIX,xiaomi.com,Mi
+HOST-SUFFIX,xiaomi.net,Mi
+HOST-SUFFIX,xiaomicp.com,Mi

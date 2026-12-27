@@ -1,0 +1,16 @@
+# NAME: Bitwarden
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Bitwarden 密码管理
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/26/35/0f2635d8-0133-03c4-4dc5-6507bd269cf0/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-04-19
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+HOST-SUFFIX,bitwarden.com,Bitwarden
+HOST-SUFFIX,bitwarden.eu,Bitwarden
+HOST-SUFFIX,bitwarden.net,Bitwarden
+HOST-SUFFIX,btwrdn.co,Bitwarden
+HOST-SUFFIX,btwrdn.com,Bitwarden

@@ -1,0 +1,12 @@
+# NAME: Flowwow
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Flowwow鲜花
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-07-07
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,flowwow-images.com,Flowwow
+HOST-SUFFIX,flowwow.com,Flowwow

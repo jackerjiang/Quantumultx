@@ -1,0 +1,23 @@
+# NAME: HeMa
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 盒马
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/37/63/2137638a-0285-3b80-c191-ea96fe9d1ae2/AppIcon-0-1x_U007emarketing-0-8-0-sRGB-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: fork, lmfirefly
+
+HOST-SUFFIX,freshhema.com,HeMa
+HOST-SUFFIX,hemaapi.cn,HeMa
+HOST-SUFFIX,hemamax.com,HeMa
+HOST-SUFFIX,hemaopen.cn,HeMa
+HOST-SUFFIX,hemaos.com,HeMa
+HOST-SUFFIX,hemashare.cn,HeMa
+HOST-SUFFIX,marioall.com,HeMa
+HOST-SUFFIX,marioin.com,HeMa
+HOST-SUFFIX,mariowap.com,HeMa
+HOST-SUFFIX,rexpos.cn,HeMa
+HOST-SUFFIX,rextech.cn,HeMa
+HOST-SUFFIX,shyhhema.com,HeMa

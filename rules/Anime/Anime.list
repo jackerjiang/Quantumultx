@@ -1,0 +1,32 @@
+# NAME: Anime
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 动漫媒体
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/82/5d/f9825d70-7a88-993c-f1c4-12e391470a10/AppIcon-0-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 21
+# TOTAL: 21
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,9anime.cz,Anime
+HOST-SUFFIX,9anime.id,Anime
+HOST-SUFFIX,9anime.to,Anime
+HOST-SUFFIX,9anime.ws,Anime
+HOST-SUFFIX,age.tv,Anime
+HOST-SUFFIX,agedm.app,Anime
+HOST-SUFFIX,agedm.org,Anime
+HOST-SUFFIX,agedm.tv,Anime
+HOST-SUFFIX,agefans.com,Anime
+HOST-SUFFIX,agemys.org,Anime
+HOST-SUFFIX,animedao-tv.com,Anime
+HOST-SUFFIX,crunchyroll.com,Anime
+HOST-SUFFIX,funimation.com,Anime
+HOST-SUFFIX,gogo-load.com,Anime
+HOST-SUFFIX,gogoanime.vc,Anime
+HOST-SUFFIX,gogoanime.wiki,Anime
+HOST-SUFFIX,gogoanime3.co,Anime
+HOST-SUFFIX,gogocdn.net,Anime
+HOST-SUFFIX,gogotaku.info,Anime
+HOST-SUFFIX,hidive.com,Anime
+HOST-SUFFIX,vrv.co,Anime

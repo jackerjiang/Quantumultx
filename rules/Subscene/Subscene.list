@@ -1,0 +1,13 @@
+# NAME: Subscene
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Subscene 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2021-09-25
+# HOST: 1
+# HOST-SUFFIX: 1
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST,i.jeded.com,Subscene
+HOST-SUFFIX,subscene.com,Subscene

@@ -1,0 +1,17 @@
+# NAME: TeraBox
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: TeraBox 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: acl4ssr, dlc, fork
+
+HOST-SUFFIX,1024terabox.com,TeraBox
+HOST-SUFFIX,bestclouddrive.com,TeraBox
+HOST-SUFFIX,freeterabox.com,TeraBox
+HOST-SUFFIX,nephobox.com,TeraBox
+HOST-SUFFIX,terabox.com,TeraBox
+HOST-SUFFIX,terabox1024.com,TeraBox
+HOST-SUFFIX,teraboxcdn.com,TeraBox

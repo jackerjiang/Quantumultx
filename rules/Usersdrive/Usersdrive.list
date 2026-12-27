@@ -1,0 +1,12 @@
+# NAME: Usersdrive
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: UsersDrive文件托管
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-04-20
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,userdrive.org,Usersdrive
+HOST-SUFFIX,usersdrive.com,Usersdrive

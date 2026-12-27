@@ -1,0 +1,57 @@
+# NAME: AppleProxy
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Apple代理
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/32/b7/de32b77a-0d5a-51dd-3701-d9cc086f6b7e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST: 27
+# HOST-SUFFIX: 12
+# USER-AGENT: 5
+# TOTAL: 44
+# SOURCES: fork
+
+HOST,api-glb-sea.smoot.apple.com,AppleProxy
+HOST,apple.comscoreresearch.com,AppleProxy
+HOST,books.itunes.apple.com,AppleProxy
+HOST,cdn.apple-cloudkit.com,AppleProxy
+HOST,cvws.icloud-content.com,AppleProxy
+HOST,developer.apple.com,AppleProxy
+HOST,devimages-cdn.apple.com,AppleProxy
+HOST,devstreaming-cdn.apple.com,AppleProxy
+HOST,docs-assets.developer.apple.com,AppleProxy
+HOST,gspe1-ssl.ls.apple.com,AppleProxy
+HOST,hls-svod.itunes.apple.com,AppleProxy
+HOST,itunes.apple.com,AppleProxy
+HOST,js-cdn.music.apple.com,AppleProxy
+HOST,lookup-api.apple.com,AppleProxy
+HOST,mask-api.icloud.com,AppleProxy
+HOST,mask-h2.icloud.com,AppleProxy
+HOST,mask.icloud.com,AppleProxy
+HOST,news-assets.apple.com,AppleProxy
+HOST,news-client.apple.com,AppleProxy
+HOST,news-edge.apple.com,AppleProxy
+HOST,news-events.apple.com,AppleProxy
+HOST,np-edge.itunes.apple.com,AppleProxy
+HOST,play-edge.itunes.apple.com,AppleProxy
+HOST,sandbox.itunes.apple.com,AppleProxy
+HOST,testflight.apple.com,AppleProxy
+HOST,tv.applemusic.com,AppleProxy
+HOST,uts-api.itunes.apple.com,AppleProxy
+HOST-SUFFIX,apple-dns.net,AppleProxy
+HOST-SUFFIX,apple.news,AppleProxy
+HOST-SUFFIX,apps.apple.com,AppleProxy
+HOST-SUFFIX,appsto.re,AppleProxy
+HOST-SUFFIX,audio-ssl.itunes.apple.com,AppleProxy
+HOST-SUFFIX,blobstore.apple.com,AppleProxy
+HOST-SUFFIX,cdn-apple.com,AppleProxy
+HOST-SUFFIX,digicert.com,AppleProxy
+HOST-SUFFIX,hls-amt.itunes.apple.com,AppleProxy
+HOST-SUFFIX,hls.itunes.apple.com,AppleProxy
+HOST-SUFFIX,ocsp.apple.com,AppleProxy
+HOST-SUFFIX,tv.apple.com,AppleProxy
+USER-AGENT,AppleNews*,AppleProxy
+USER-AGENT,AppleTV*,AppleProxy
+USER-AGENT,com.apple.news*,AppleProxy
+USER-AGENT,com.apple.trustd*,AppleProxy
+USER-AGENT,com.apple.tv*,AppleProxy

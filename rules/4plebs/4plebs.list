@@ -1,0 +1,12 @@
+# NAME: 4plebs
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 4plebs 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-02-15
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,4pcdn.org,4plebs
+HOST-SUFFIX,4plebs.org,4plebs

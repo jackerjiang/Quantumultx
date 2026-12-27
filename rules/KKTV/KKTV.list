@@ -1,0 +1,18 @@
+# NAME: KKTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: KKTV 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-11-21
+# HOST: 1
+# HOST-SUFFIX: 3
+# USER-AGENT: 2
+# TOTAL: 6
+# SOURCES: acl4ssr, dlc, fork
+
+HOST,kktv-theater.kk.stream,KKTV
+HOST-SUFFIX,kktv.com.tw,KKTV
+HOST-SUFFIX,kktv.me,KKTV
+HOST-SUFFIX,theater-kktv.cdn.hinet.net,KKTV
+USER-AGENT,KKTV*,KKTV
+USER-AGENT,com.kktv.ios.kktv*,KKTV

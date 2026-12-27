@@ -1,0 +1,21 @@
+# NAME: GooglePlay
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Google Play 商店
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9e/f0/35/9ef035e6-3a2e-494f-42b7-b9d3619202a4/logo_play_console_color-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220-0.png/512x512bb.jpg
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-02-24
+# HOST-SUFFIX: 7
+# URL-REGEX: 2
+# TOTAL: 9
+# SOURCES: dlc
+
+HOST-SUFFIX,googleplay.com,GooglePlay
+HOST-SUFFIX,play-fe.googleapis.com,GooglePlay
+HOST-SUFFIX,play-games.googleusercontent.com,GooglePlay
+HOST-SUFFIX,play-lh.googleusercontent.com,GooglePlay
+HOST-SUFFIX,play.google.com,GooglePlay
+HOST-SUFFIX,play.googleapis.com,GooglePlay
+HOST-SUFFIX,xn--ngstr-lra8j.com,GooglePlay
+URL-REGEX,^https?://r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com(?::\d+)?(?:/|$),GooglePlay
+URL-REGEX,^https?://r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com(?::\d+)?(?:/|$),GooglePlay

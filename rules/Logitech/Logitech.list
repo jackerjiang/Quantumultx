@@ -1,0 +1,23 @@
+# NAME: Logitech
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 罗技
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 13
+# TOTAL: 13
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,logi.com,Logitech
+HOST-SUFFIX,logicool.co.jp,Logitech
+HOST-SUFFIX,logicoolg.com,Logitech
+HOST-SUFFIX,logitech.biz,Logitech
+HOST-SUFFIX,logitech.com,Logitech
+HOST-SUFFIX,logitech.com.cn,Logitech
+HOST-SUFFIX,logitech.fr,Logitech
+HOST-SUFFIX,logitech.io,Logitech
+HOST-SUFFIX,logitechg.com,Logitech
+HOST-SUFFIX,logitechg.com.cn,Logitech
+HOST-SUFFIX,logitechg.fr,Logitech
+HOST-SUFFIX,logitechio.com.cn,Logitech
+HOST-SUFFIX,worldsfastestgamer.net,Logitech

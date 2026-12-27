@@ -1,0 +1,12 @@
+# NAME: Applysquare
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Applysquare 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2022-09-23
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,applysquare.com,Applysquare
+HOST-SUFFIX,applysquare.net,Applysquare

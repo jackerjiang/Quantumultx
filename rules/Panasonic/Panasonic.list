@@ -1,0 +1,15 @@
+# NAME: Panasonic
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Panasonic 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-09-20
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+HOST-SUFFIX,panasonic,Panasonic
+HOST-SUFFIX,panasonic.cn,Panasonic
+HOST-SUFFIX,panasonic.com,Panasonic
+HOST-SUFFIX,panasonic.jp,Panasonic
+HOST-SUFFIX,technics.com,Panasonic

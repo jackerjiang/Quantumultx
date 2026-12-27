@@ -1,0 +1,14 @@
+# NAME: HWTV
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: HWTV 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 2
+# USER-AGENT: 1
+# TOTAL: 3
+# SOURCES: acl4ssr, fork, lmfirefly
+
+HOST-SUFFIX,5itv.tv,HWTV
+HOST-SUFFIX,ocnttv.com,HWTV
+USER-AGENT,HWTVMobile*,HWTV

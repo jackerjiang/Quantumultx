@@ -1,0 +1,11 @@
+# NAME: Spacemail
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: SpaceMail邮件
+# UPDATED: 2026-12-01
+# UPSTREAM: 2024-05-04
+# HOST-SUFFIX: 1
+# TOTAL: 1
+# SOURCES: dlc
+
+HOST-SUFFIX,spacemail.com,Spacemail

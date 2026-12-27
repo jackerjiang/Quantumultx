@@ -1,0 +1,18 @@
+# NAME: EHGallery
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: EHGallery 相关域名与 IP规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 6
+# IP-CIDR: 1
+# TOTAL: 7
+# SOURCES: acl4ssr, fork, lmfirefly
+
+HOST-SUFFIX,e-hentai.org,EHGallery
+HOST-SUFFIX,ehgt.org,EHGallery
+HOST-SUFFIX,ehwiki.org,EHGallery
+HOST-SUFFIX,exhentai.org,EHGallery
+HOST-SUFFIX,hath.network,EHGallery
+HOST-SUFFIX,hentaiverse.org,EHGallery
+IP-CIDR,178.175.128.0/21,EHGallery

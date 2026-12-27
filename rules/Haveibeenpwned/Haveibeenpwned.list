@@ -1,0 +1,12 @@
+# NAME: Haveibeenpwned
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Haveibeenpwned 相关域名规则
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc, fork
+
+HOST-SUFFIX,haveibeenpwned.com,Haveibeenpwned
+HOST-SUFFIX,pwnedpasswords.com,Haveibeenpwned

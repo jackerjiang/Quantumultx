@@ -1,0 +1,14 @@
+# NAME: Tubi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Tubi流媒体
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-08-25
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,tubi.io,Tubi
+HOST-SUFFIX,tubi.tv,Tubi
+HOST-SUFFIX,tubi.video,Tubi
+HOST-SUFFIX,tubitv.com,Tubi

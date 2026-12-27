@@ -1,0 +1,15 @@
+# NAME: NetworkSecurityCn
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国网络安全类域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-04-06
+# HOST-SUFFIX: 5
+# TOTAL: 5
+# SOURCES: dlc
+
+HOST-SUFFIX,cnmstl.net,NetworkSecurityCn
+HOST-SUFFIX,fofa.so,NetworkSecurityCn
+HOST-SUFFIX,t00ls.cc,NetworkSecurityCn
+HOST-SUFFIX,t00ls.net,NetworkSecurityCn
+HOST-SUFFIX,tools.team,NetworkSecurityCn

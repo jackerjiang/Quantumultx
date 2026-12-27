@@ -1,0 +1,12 @@
+# NAME: Betboom
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Betboom 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-04-16
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,betboom.ru,Betboom
+HOST-SUFFIX,mobile-bb.com,Betboom

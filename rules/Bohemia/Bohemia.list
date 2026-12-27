@@ -1,0 +1,19 @@
+# NAME: Bohemia
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Bohemia游戏
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-01-28
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+HOST-SUFFIX,arma3.com,Bohemia
+HOST-SUFFIX,armaplatform.com,Bohemia
+HOST-SUFFIX,bistudio.com,Bohemia
+HOST-SUFFIX,bohemia.net,Bohemia
+HOST-SUFFIX,dayz.com,Bohemia
+HOST-SUFFIX,makearmanotwar.com,Bohemia
+HOST-SUFFIX,silicagame.com,Bohemia
+HOST-SUFFIX,vigorgame.com,Bohemia
+HOST-SUFFIX,ylands.com,Bohemia

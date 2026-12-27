@@ -1,0 +1,22 @@
+# NAME: Longbridge
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 长桥证券
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-06-14
+# HOST-SUFFIX: 12
+# TOTAL: 12
+# SOURCES: dlc
+
+HOST-SUFFIX,lbctrl.com,Longbridge
+HOST-SUFFIX,lbkrs.com,Longbridge
+HOST-SUFFIX,longbridge.cloud,Longbridge
+HOST-SUFFIX,longbridge.cn,Longbridge
+HOST-SUFFIX,longbridge.com,Longbridge
+HOST-SUFFIX,longbridge.global,Longbridge
+HOST-SUFFIX,longbridge.hk,Longbridge
+HOST-SUFFIX,longbridge.sg,Longbridge
+HOST-SUFFIX,longbridgeapp.com,Longbridge
+HOST-SUFFIX,longbridgehk.com,Longbridge
+HOST-SUFFIX,longportapp.com,Longbridge
+HOST-SUFFIX,wbrks.com,Longbridge

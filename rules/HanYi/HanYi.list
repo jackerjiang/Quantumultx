@@ -1,0 +1,21 @@
+# NAME: HanYi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 汉仪
+# UPDATED: 2026-12-01
+# UPSTREAM: 2026-10-27
+# HOST: 2
+# HOST-SUFFIX: 8
+# TOTAL: 10
+# SOURCES: dlc, fork, lmfirefly
+
+HOST,hellofontpreview.oss-cn-beijing.aliyuncs.com,HanYi
+HOST,hellowebfonts.oss-cn-beijing.aliyuncs.com,HanYi
+HOST-SUFFIX,fontstar.com.cn,HanYi
+HOST-SUFFIX,fontstudio.cn,HanYi
+HOST-SUFFIX,hanyi.com,HanYi
+HOST-SUFFIX,hanyi.com.cn,HanYi
+HOST-SUFFIX,hellofont.cn,HanYi
+HOST-SUFFIX,hellowebfont.com,HanYi
+HOST-SUFFIX,ifont.cn,HanYi
+HOST-SUFFIX,joytype.com,HanYi

@@ -1,0 +1,17 @@
+# NAME: TravelIr
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 伊朗旅行类域名
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-12-06
+# HOST-SUFFIX: 7
+# TOTAL: 7
+# SOURCES: dlc
+
+HOST-SUFFIX,alibaba.ir,TravelIr
+HOST-SUFFIX,flightio.com,TravelIr
+HOST-SUFFIX,mrbilit.com,TravelIr
+HOST-SUFFIX,tap30.services,TravelIr
+HOST-SUFFIX,tap33.me,TravelIr
+HOST-SUFFIX,tapsi.cab,TravelIr
+HOST-SUFFIX,tapsi.ir,TravelIr

@@ -1,0 +1,14 @@
+# NAME: B3log
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: B3log 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-11-12
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,b3log.org,B3log
+HOST-SUFFIX,b3logfile.com,B3log
+HOST-SUFFIX,hacpai.com,B3log
+HOST-SUFFIX,ld246.com,B3log

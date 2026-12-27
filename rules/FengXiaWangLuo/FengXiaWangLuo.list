@@ -1,0 +1,18 @@
+# NAME: FengXiaWangLuo
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 凤侠网络
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 8
+# TOTAL: 8
+# SOURCES: fork, lmfirefly
+
+HOST-SUFFIX,158c.com,FengXiaWangLuo
+HOST-SUFFIX,ali213.net,FengXiaWangLuo
+HOST-SUFFIX,fengyx.com,FengXiaWangLuo
+HOST-SUFFIX,fhyx.com,FengXiaWangLuo
+HOST-SUFFIX,iyouxia.com,FengXiaWangLuo
+HOST-SUFFIX,qu2345.com,FengXiaWangLuo
+HOST-SUFFIX,wy213.com,FengXiaWangLuo
+HOST-SUFFIX,wy213.net,FengXiaWangLuo

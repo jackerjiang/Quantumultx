@@ -1,0 +1,14 @@
+# NAME: Kaggle
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Kaggle 数据科学
+# UPDATED: 2026-12-01
+# UPSTREAM: 2023-07-02
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,kaggle.com,Kaggle
+HOST-SUFFIX,kaggle.io,Kaggle
+HOST-SUFFIX,kaggle.net,Kaggle
+HOST-SUFFIX,kaggleusercontent.com,Kaggle

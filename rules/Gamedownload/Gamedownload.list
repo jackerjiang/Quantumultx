@@ -1,0 +1,31 @@
+# NAME: Gamedownload
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 游戏下载
+# UPDATED: 2026-12-02
+# UPSTREAM: 2023-03-23
+# HOST: 18
+# HOST-SUFFIX: 2
+# TOTAL: 20
+# SOURCES: acl4ssr
+
+HOST,assets1.xboxlive.com,Gamedownload
+HOST,assets2.xboxlive.com,Gamedownload
+HOST,client.hikarifield.co.jp,Gamedownload
+HOST,download.cdp.bethesda.net,Gamedownload
+HOST,download.epicgames.com,Gamedownload
+HOST,download.hikarifield.co.jp,Gamedownload
+HOST,download2.epicgames.com,Gamedownload
+HOST,download3.epicgames.com,Gamedownload
+HOST,download4.epicgames.com,Gamedownload
+HOST,epicgames-download1.akamaized.net,Gamedownload
+HOST,gamedownloads-rockstargames-com.akamaized.net,Gamedownload
+HOST,gog-cdn-lumen.secure2.footprint.net,Gamedownload
+HOST,origin-a.akamaihd.net,Gamedownload
+HOST,packagespc.xboxlive.com,Gamedownload
+HOST,ssl-lvlt.cdn.ea.com,Gamedownload
+HOST,uplaypc-s-ubisoft.cdn.ubionline.com.cn,Gamedownload
+HOST,xvcf1.xboxlive.com,Gamedownload
+HOST,xvcf2.xboxlive.com,Gamedownload
+HOST-SUFFIX,cdn.ubi.com,Gamedownload
+HOST-SUFFIX,dyn.riotcdn.net,Gamedownload

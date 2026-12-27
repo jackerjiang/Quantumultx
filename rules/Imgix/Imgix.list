@@ -1,0 +1,12 @@
+# NAME: Imgix
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Imgix图片CDN
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-07-26
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,imgix.com,Imgix
+HOST-SUFFIX,imgix.net,Imgix

@@ -1,0 +1,33 @@
+# NAME: BOC
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 中国银行
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/a1/36/34a136e3-8db4-f13d-8e66-befc31a77f4f/AppIcon-0-0-1x_U007emarketing-0-8-0-0-sRGB-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 22
+# TOTAL: 22
+# SOURCES: dlc, fork, lmfirefly
+
+HOST-SUFFIX,bank-of-china.com,BOC
+HOST-SUFFIX,bankofchina.com,BOC
+HOST-SUFFIX,boc.cn,BOC
+HOST-SUFFIX,bocamchina.com,BOC
+HOST-SUFFIX,bocaviation.com,BOC
+HOST-SUFFIX,boccfc.cc,BOC
+HOST-SUFFIX,boccfc.cn,BOC
+HOST-SUFFIX,bocfullertonbank.com,BOC
+HOST-SUFFIX,bocgi.com,BOC
+HOST-SUFFIX,bocgins.com,BOC
+HOST-SUFFIX,bochk.com,BOC
+HOST-SUFFIX,bochkonline.com,BOC
+HOST-SUFFIX,bocichina.cn,BOC
+HOST-SUFFIX,bocichina.com,BOC
+HOST-SUFFIX,bocichina.com.cn,BOC
+HOST-SUFFIX,bocifunds.cn,BOC
+HOST-SUFFIX,bocifunds.com,BOC
+HOST-SUFFIX,bocifunds.com.cn,BOC
+HOST-SUFFIX,bocigroup.com,BOC
+HOST-SUFFIX,bocim.com,BOC
+HOST-SUFFIX,bocservices.com.cn,BOC
+HOST-SUFFIX,ftcwifi.com,BOC

@@ -1,0 +1,12 @@
+# NAME: Wwe
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Wwe 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2020-08-24
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,wwe.com,Wwe
+HOST-SUFFIX,wwe9.com,Wwe

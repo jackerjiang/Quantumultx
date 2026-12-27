@@ -1,0 +1,16 @@
+# NAME: CWSeed
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: CW Seed
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST: 2
+# HOST-SUFFIX: 3
+# TOTAL: 5
+# SOURCES: fork, lmfirefly
+
+HOST,cwtv-amd-akamai.akamaized.net,CWSeed
+HOST,edge.cwtv-vod-ext.top.comcast.net,CWSeed
+HOST-SUFFIX,cwseed.com,CWSeed
+HOST-SUFFIX,cwtv.com,CWSeed
+HOST-SUFFIX,thecwvideo.com,CWSeed

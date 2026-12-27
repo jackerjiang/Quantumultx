@@ -1,0 +1,14 @@
+# NAME: Projectpoi
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Projectpoi 相关域名规则
+# UPDATED: 2026-12-01
+# UPSTREAM: 2025-12-10
+# HOST-SUFFIX: 4
+# TOTAL: 4
+# SOURCES: dlc
+
+HOST-SUFFIX,poi.icu,Projectpoi
+HOST-SUFFIX,poi6.net,Projectpoi
+HOST-SUFFIX,poihub.com,Projectpoi
+HOST-SUFFIX,project-poi.com,Projectpoi

@@ -1,0 +1,35 @@
+# NAME: CaiXinChuanMei
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 财新传媒
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/b4/1e/0db41e08-4c24-4b13-5e7d-54b94a2cc930/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-10-27
+# UPSTREAM: 2026-10-27
+# HOST-SUFFIX: 24
+# TOTAL: 24
+# SOURCES: fork, lmfirefly
+
+HOST-SUFFIX,caing.cn,CaiXinChuanMei
+HOST-SUFFIX,caing.com,CaiXinChuanMei
+HOST-SUFFIX,caixin.com,CaiXinChuanMei
+HOST-SUFFIX,caixinmedia.cn,CaiXinChuanMei
+HOST-SUFFIX,caixinmedia.com,CaiXinChuanMei
+HOST-SUFFIX,caixinmedia.com.cn,CaiXinChuanMei
+HOST-SUFFIX,caixinonline.com,CaiXinChuanMei
+HOST-SUFFIX,healthpoint.cn,CaiXinChuanMei
+HOST-SUFFIX,healthpoint.com.cn,CaiXinChuanMei
+HOST-SUFFIX,icaing.cn,CaiXinChuanMei
+HOST-SUFFIX,jianhangcaifu.com,CaiXinChuanMei
+HOST-SUFFIX,lifetmt.cn,CaiXinChuanMei
+HOST-SUFFIX,lifetmt.com,CaiXinChuanMei
+HOST-SUFFIX,lifetmt.com.cn,CaiXinChuanMei
+HOST-SUFFIX,lifetmt.net,CaiXinChuanMei
+HOST-SUFFIX,lifetmt.org,CaiXinChuanMei
+HOST-SUFFIX,weinews.cn,CaiXinChuanMei
+HOST-SUFFIX,weinews.com.cn,CaiXinChuanMei
+HOST-SUFFIX,whyenjoy.com,CaiXinChuanMei
+HOST-SUFFIX,whyenjoy.com.cn,CaiXinChuanMei
+HOST-SUFFIX,wusuobuneng.cn,CaiXinChuanMei
+HOST-SUFFIX,wusuobuneng.com,CaiXinChuanMei
+HOST-SUFFIX,wusuobuneng.com.cn,CaiXinChuanMei
+HOST-SUFFIX,wusuobuneng.org,CaiXinChuanMei
