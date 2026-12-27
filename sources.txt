@@ -1,0 +1,17 @@
+Zoom https://magicrule.pages.dev/data/_shared/artifacts/Zoom_rules_d1c758fa8eefd916.list
+Grok https://magicrule.pages.dev/data/_shared/artifacts/Grok_rules_86f10b4f55233d5e.list
+Whatsapp https://magicrule.pages.dev/data/_shared/artifacts/Whatsapp_rules_540ba7d38c630590.list
+Line https://magicrule.pages.dev/data/_shared/artifacts/Line_rules_f82449963c701072.list
+X https://magicrule.pages.dev/data/_shared/artifacts/Twitter_rules_35d2852b8ae02eef.list
+Claude https://magicrule.pages.dev/data/_shared/artifacts/Anthropic_rules_c755bfcadd066598.list
+OpenAI https://magicrule.pages.dev/data/_shared/artifacts/OpenAI_rules_194f9925afa57744.list
+Telegram https://magicrule.pages.dev/data/_shared/artifacts/Telegram_rules_d7c1725f903c116d.list
+Gemini https://magicrule.pages.dev/data/_shared/artifacts/Gemini_rules_636eeb64c51e7ee6.list
+GitHub https://magicrule.pages.dev/data/_shared/artifacts/GitHub_rules_8ae314ae6a73a225.list
+YouTube https://magicrule.pages.dev/data/_shared/artifacts/YouTube_rules_82fafe057cef879f.list
+Google https://magicrule.pages.dev/data/_shared/artifacts/Google_rules_d1123fc9c30418d4.list
+Microsoft-Proxy https://magicrule.pages.dev/data/_shared/artifacts/MicrosoftProxy_rules_68f5135d06edc324.list
+Microsoft https://magicrule.pages.dev/data/_shared/artifacts/Microsoft_rules_de644bdb97d4d9ff.list
+Apple https://magicrule.pages.dev/data/_shared/artifacts/Apple_rules_60fc94eb42cdb5a8.list
+Global https://magicrule.pages.dev/data/_shared/artifacts/Global_rules_fb0549b545a82f3f.list
+China https://magicrule.pages.dev/data/_shared/artifacts/China_rules_25ebfc04af1afb97.list
