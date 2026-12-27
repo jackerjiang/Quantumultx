@@ -1,0 +1,73 @@
+# NAME: Gemini
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: 合并自 GoogleGemini、GoogleDeepmind、BardAI（内容相同，仅保留 Gemini）
+# ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/80/0e/5b800ea1-ebf7-1965-b447-2f5657f14dc0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg
+# UPDATED: 2026-12-25
+# UPSTREAM: 2026-12-25
+# HOST: 31
+# HOST-SUFFIX: 30
+# TOTAL: 61
+# SOURCES: dlc
+
+HOST,aicode.clients.google.com,Gemini
+HOST,aicode.clients6.google.com,Gemini
+HOST,aicode.googleapis.com,Gemini
+HOST,aida.googleapis.com,Gemini
+HOST,aisandbox-pa.googleapis.com,Gemini
+HOST,alkalicore-pa.clients.google.com,Gemini
+HOST,alkalicore-pa.clients6.google.com,Gemini
+HOST,alkalimakersuite-pa.clients.google.com,Gemini
+HOST,alkalimakersuite-pa.clients6.google.com,Gemini
+HOST,alkalimakersuiteapplets.pa.clients.google.com,Gemini
+HOST,alkalimakersuiteapplets.pa.clients6.google.com,Gemini
+HOST,antigravity-pa.googleapis.com,Gemini
+HOST,antigravity.googleapis.com,Gemini
+HOST,antigravity.static.usercontent.goog,Gemini
+HOST,appsgenaiserver-pa.clients.google.com,Gemini
+HOST,appsgenaiserver-pa.clients6.google.com,Gemini
+HOST,appsgenaiserver-pa.googleapis.com,Gemini
+HOST,cloudaicompanion.googleapis.com,Gemini
+HOST,cloudcode-pa.googleapis.com,Gemini
+HOST,daily-cloudcode-pa.googleapis.com,Gemini
+HOST,geller-pa.googleapis.com,Gemini
+HOST,geminiweb-pa.clients.google.com,Gemini
+HOST,geminiweb-pa.clients6.google.com,Gemini
+HOST,generativelanguage.googleapis.com,Gemini
+HOST,labstailwind.pa.googleapis.com,Gemini
+HOST,notebooklm-pa.googleapis.com,Gemini
+HOST,notebooklm.googleapis.com,Gemini
+HOST,proactivebackend-pa.googleapis.com,Gemini
+HOST,robinfrontend-pa.googleapis.com,Gemini
+HOST,webchannel-alkalimakersuite-pa.clients.google.com,Gemini
+HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Gemini
+HOST-SUFFIX,ai.dev,Gemini
+HOST-SUFFIX,ai.google.dev,Gemini
+HOST-SUFFIX,ai.studio,Gemini
+HOST-SUFFIX,aistudio.google.com,Gemini
+HOST-SUFFIX,antigravity-unleash.goog,Gemini
+HOST-SUFFIX,antigravity.google,Gemini
+HOST-SUFFIX,antigravity.google.com,Gemini
+HOST-SUFFIX,bard.google.com,Gemini
+HOST-SUFFIX,deepmind.com,Gemini
+HOST-SUFFIX,deepmind.google,Gemini
+HOST-SUFFIX,flow.google,Gemini
+HOST-SUFFIX,flow.google.com,Gemini
+HOST-SUFFIX,g.ai,Gemini
+HOST-SUFFIX,gemini.google,Gemini
+HOST-SUFFIX,gemini.google.com,Gemini
+HOST-SUFFIX,gemini.gstatic.com,Gemini
+HOST-SUFFIX,gemma.ai,Gemini
+HOST-SUFFIX,generativeai.google,Gemini
+HOST-SUFFIX,jules.google,Gemini
+HOST-SUFFIX,jules.google.com,Gemini
+HOST-SUFFIX,labs.google,Gemini
+HOST-SUFFIX,labs.google.com,Gemini
+HOST-SUFFIX,makersuite.google.com,Gemini
+HOST-SUFFIX,notebook.google,Gemini
+HOST-SUFFIX,notebook.google.com,Gemini
+HOST-SUFFIX,notebooklm.google,Gemini
+HOST-SUFFIX,notebooklm.google.com,Gemini
+HOST-SUFFIX,opal.google,Gemini
+HOST-SUFFIX,opal.google.com,Gemini
+HOST-SUFFIX,stitch.withgoogle.com,Gemini
