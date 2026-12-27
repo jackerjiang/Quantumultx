@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -18,14 +19,82 @@ jobs:
           mkdir -p rules
           rsync -a --delete --exclude=MicrosoftProxy/ /tmp/upstream/Rules/QuantumultX/ rules/
           echo "mirrored files: $(find rules -type f | wc -l)"
+      - name: Mirror rewrite subscriptions
+        run: |
+          mkdir -p rewrites
+          cat > /tmp/rewrites.txt <<'EOF'
+          Reddit.conf https://raw.githubusercontent.com/ddgksf2013/Rewrite/refs/heads/master/AdBlock/RedditAds.conf
+          bdpan.unlock.js https://ddgksf2013.top/scripts/bdpan.unlock.js
+          UmetripAds.conf https://ddgksf2013.top/rewrite/UmetripAds.conf
+          YoutubeAds.conf https://raw.githubusercontent.com/ddgksf2013/Rewrite/master/AdBlock/YoutubeAds.conf
+          BiliBiliAdsLite.conf https://ddgksf2013.top/rewrite/BiliBiliAdsLite.conf
+          MT.snippet https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/MT.snippet
+          bdpan.ads.js https://ddgksf2013.top/scripts/bdpan.ads.js
+          StartUpAds.conf https://ddgksf2013.top/rewrite/StartUpAds.conf
+          EOF
+          while read -r name url; do
+            [ -z "$name" ] && continue
+            code=$(curl -sSL --retry 3 --max-time 60 -A "Quantumult X/1.10.0" -w "%{http_code}" "$url" -o "rewrites/$name.tmp")
+            size=$(stat -c%s "rewrites/$name.tmp" 2>/dev/null || echo 0)
+            echo "$name http=$code size=$size"
+            if [ "$code" = "200" ] && [ "$size" -gt 0 ]; then
+              mv "rewrites/$name.tmp" "rewrites/$name"
+            else
+              echo "::warning::failed to fetch rewrite $name, keeping cached copy"
+              rm -f "rewrites/$name.tmp"
+            fi
+          done < /tmp/rewrites.txt
+      - name: Generate rule index
+        run: |
+          {
+            echo "# 规则索引"
+            echo
+            echo "共 $(find rules -name '*.list' | wc -l) 个规则，更新于 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M') 北京时间。"
+            echo
+            echo "订阅地址格式：https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/<名字>/<名字>.list"
+            echo
+            find rules -name '*.list' | sort | sed 's|^rules/|- |; s|/.*||' | sort -u
+          } > INDEX.md
+      - name: Check subscribed rule changes
+        id: changes
+        run: |
+          git add rules rewrites INDEX.md
+          paths="rules/Zoom rules/Xai rules/Whatsapp rules/Line rules/Claude rules/Twitter rules/OpenAI rules/MetaAi rules/Facebook rules/Telegram rules/Gemini rules/YouTube rules/Google rules/Microsoft rules/Apple rules/Global rules/China rewrites"
+          changed=$(git diff --cached --stat -- $paths | tail -n +1)
+          if [ -n "$changed" ]; then
+            echo "has_changes=true" >> "$GITHUB_OUTPUT"
+            { echo 'body<<EOF'; echo '本次同步中，你订阅的规则有变化：'; echo; echo '```'; echo "$changed"; echo '```'; echo EOF; } >> "$GITHUB_OUTPUT"
+          else
+            echo "has_changes=false" >> "$GITHUB_OUTPUT"
+          fi
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add rules
           if git diff --cached --quiet; then
             echo "no changes"
           else
             git commit -m "Sync rules $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
+          fi
+      - name: Notify subscribed rule changes
+        if: steps.changes.outputs.has_changes == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BODY: ${{ steps.changes.outputs.body }}
+        run: |
+          gh issue create --title "订阅规则有更新 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "$BODY"
+      - name: Check availability
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          fail=""
+          for p in Zoom/Zoom Xai/Xai Whatsapp/Whatsapp Line/Line Claude/Claude Twitter/Twitter OpenAI/OpenAI MetaAi/MetaAi Facebook/Facebook Telegram/Telegram Gemini/Gemini YouTube/YouTube Google/Google Microsoft/Microsoft Apple/Apple Global/Global China/China; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/$p.list")
+            echo "$p http=$code"
+            [ "$code" != "200" ] && fail="$fail rules/$p.list($code)"
+          done
+          if [ -n "$fail" ]; then
+            gh issue create --title "规则地址不可用 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "以下订阅地址检查失败：$fail"
+            exit 1
           fi
