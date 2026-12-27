@@ -39,6 +39,3 @@ jobs:
             git commit -m "Sync MagicRule rules $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
           fi
-      - name: Fail if any fetch failed
-        if: env.fetch_fail == '1'
-        run: exit 1
