@@ -12,6 +12,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: Mirror SynlenceLab QuantumultX rules
@@ -21,7 +22,12 @@ jobs:
           cd "$GITHUB_WORKSPACE"
           mkdir -p rules
           rsync -a --delete --exclude=MicrosoftProxy/ /tmp/upstream/Rules/QuantumultX/ rules/
-          echo "mirrored files: $(find rules -type f | wc -l)"
+          count=$(find rules -type f | wc -l | tr -d ' ')
+          echo "mirrored files: $count"
+          if [ "$count" -lt 1000 ]; then echo "::error::mirrored file count $count < 1000, upstream may be empty, aborting"; exit 1; fi
+          for n in Zoom Xai Whatsapp Line Claude Twitter OpenAI MetaAi Facebook Telegram Gemini YouTube Google Microsoft Apple Global China; do
+            if [ ! -s "rules/$n/$n.list" ]; then echo "::error::subscribed rule rules/$n/$n.list missing or empty, aborting"; exit 1; fi
+          done
       - name: Mirror rewrite subscriptions
         run: |
           mkdir -p rewrites
@@ -41,10 +47,10 @@ jobs:
             [ -z "$code" ] && code=000
             size=$(stat -c%s "rewrites/$name.tmp" 2>/dev/null || echo 0)
             echo "$name http=$code size=$size"
-            if [ "$code" = "200" ] && [ "$size" -gt 0 ]; then
+            if [ "$code" = "200" ] && [ "$size" -gt 0 ] && grep -qiE 'hostname|\[rewrite|\[mitm|url[[:space:]]+reject|script-|response-body|request-header|\$response|\$request|\$done|hostname[[:space:]]*=' "rewrites/$name.tmp"; then
               mv "rewrites/$name.tmp" "rewrites/$name"
             else
-              echo "::warning::failed to fetch rewrite $name, keeping cached copy"
+              echo "::warning::failed to fetch or validate rewrite $name, keeping cached copy"
               rm -f "rewrites/$name.tmp"
             fi
           done < /tmp/rewrites.txt
@@ -53,7 +59,7 @@ jobs:
           {
             echo "# 规则索引"
             echo
-            echo "共 $(find rules -name '*.list' | wc -l) 个规则，更新于 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M') 北京时间。"
+            echo "共 $(find rules -name '*.list' | wc -l | tr -d ' ') 个规则，更新于 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M') 北京时间。"
             echo
             echo "订阅地址格式：https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/<名字>/<名字>.list"
             echo
@@ -64,7 +70,7 @@ jobs:
         run: |
           git add rules rewrites INDEX.md
           paths="rules/Zoom rules/Xai rules/Whatsapp rules/Line rules/Claude rules/Twitter rules/OpenAI rules/MetaAi rules/Facebook rules/Telegram rules/Gemini rules/YouTube rules/Google rules/Microsoft rules/Apple rules/Global rules/China rewrites"
-          changed=$(git diff --cached --stat -- $paths | tail -n +1)
+          changed=$(git diff --cached --stat -- $paths)
           if [ -n "$changed" ]; then
             echo "has_changes=true" >> "$GITHUB_OUTPUT"
             { echo 'body<<EOF'; echo '本次同步中，你订阅的规则有变化：'; echo; echo '```'; echo "$changed"; echo '```'; echo EOF; } >> "$GITHUB_OUTPUT"
@@ -87,20 +93,23 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BODY: ${{ steps.changes.outputs.body }}
         run: |
-          gh issue create --title "订阅规则有更新 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "$BODY"
+          gh issue create --title "订阅规则有更新 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "$BODY" || echo "::warning::failed to create issue for rule changes"
       - name: Check availability
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           fail=""
           for p in Zoom/Zoom Xai/Xai Whatsapp/Whatsapp Line/Line Claude/Claude Twitter/Twitter OpenAI/OpenAI MetaAi/MetaAi Facebook/Facebook Telegram/Telegram Gemini/Gemini YouTube/YouTube Google/Google Microsoft/Microsoft Apple/Apple Global/Global China/China; do
-            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/$p.list" || true)
+            code=$(curl -s -o /dev/null -w "%{http_code}" --retry 3 --retry-delay 5 --max-time 30 "https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/$p.list" || true)
             [ -z "$code" ] && code=000
             echo "$p http=$code"
             [ "$code" != "200" ] && fail="$fail rules/$p.list($code)"
           done
           if [ -n "$fail" ]; then
+            existing=$(gh issue list --state open --limit 100 --json title --jq '[.[] | select(.title | startswith("规则地址不可用"))] | length' 2>/dev/null || echo 0)
+            if [ "$existing" != "0" ]; then echo "open issue exists, skip duplicate"; else
             gh issue create --title "规则地址不可用 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "以下订阅地址检查失败：$fail" || echo "::warning::failed to create issue for unavailable rule URLs"
+            fi
             echo "::warning::some rule URLs unavailable:$fail"
           fi
       - name: Check rewrite sources
@@ -117,20 +126,23 @@ jobs:
             https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/MT.snippet \
             https://ddgksf2013.top/scripts/bdpan.ads.js \
             https://ddgksf2013.top/rewrite/StartUpAds.conf; do
-            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 -A "Quantumult X/1.10.0" "$url" || true)
+            code=$(curl -s -o /dev/null -w "%{http_code}" --retry 3 --retry-delay 5 --max-time 30 -A "Quantumult X/1.10.0" "$url" || true)
             [ -z "$code" ] && code=000
             echo "$url http=$code"
             [ "$code" != "200" ] && fail="$fail $url($code)"
           done
           if [ -n "$fail" ]; then
+            existing=$(gh issue list --state open --limit 100 --json title --jq '[.[] | select(.title | startswith("复写源站不可用"))] | length' 2>/dev/null || echo 0)
+            if [ "$existing" != "0" ]; then echo "open issue exists, skip duplicate"; else
             gh issue create --title "复写源站不可用 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "以下复写源站检查失败（仓库缓存仍可正常使用）：$fail" || echo "::warning::failed to create issue for unavailable rewrite sources"
+            fi
           fi
       - name: Auto-close old sync issues
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           cutoff=$(date -u -d '3 days ago' +%Y-%m-%dT%H:%M:%SZ)
-          gh issue list --state open --limit 100 --json number,title,createdAt --jq ".[] | select(.createdAt < \"$cutoff\") | select(.title | test(\"订阅规则有更新|规则地址不可用|复写源站不可用\")) | .number" | while read -r n; do
+          gh issue list --state open --limit 500 --json number,title,createdAt --jq ".[] | select(.createdAt < \"$cutoff\") | select(.title | test(\"订阅规则有更新|规则地址不可用|复写源站不可用\")) | .number" | while read -r n; do
             echo "closing #$n"
-            gh issue close "$n" --comment "超过 3 天，自动关闭。"
-          done
+            gh issue close "$n" --comment "超过 3 天，自动关闭。" || echo "::warning::failed to close #$n"
+          done || echo "::warning::auto-close check failed"
