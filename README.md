@@ -25,18 +25,6 @@ https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/<Name>/<Nam
 
 全部可用规则名见 [INDEX.md](INDEX.md)，可直接搜索查找。
 
-### 当前订阅的规则（17 条）
-
-| 分类 | 规则 |
-| --- | --- |
-| AI 服务 | Claude、OpenAI、Gemini、Xai、MetaAi |
-| 社交与通讯 | Facebook、Twitter、Telegram、Whatsapp、Line |
-| 影音与办公 | YouTube、Zoom |
-| 平台与系统 | Google、Microsoft、Apple |
-| 兜底与直连 | Global、China |
-
-> 注：`rules/MicrosoftProxy/` 仅作存档，当前未订阅；Microsoft 规则已包含相关域名。
-
 ## 复写订阅
 
 复写文件地址格式如下：
@@ -57,16 +45,6 @@ https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rewrites/<文件�
 | `UmetripAds.conf` | 航旅纵横去广告 |
 | `bdpan.ads.js` | 百度网盘脚本 |
 | `bdpan.unlock.js` | 百度网盘脚本 |
-
-## 自动同步机制
-
-工作流 **Sync Rules**（`.github/workflows/sync.yml`）每天北京时间 10:10 运行，主要步骤：
-
-1. 拉取上游 [SynlenceLab/SynlenceRule](https://github.com/SynlenceLab/SynlenceRule) 的 `Rules/QuantumultX` 规则树，校验完整性后镜像至 `rules/`。
-2. 拉取复写源站文件，经内容校验后镜像至 `rewrites/`；拉取失败时保留上一版缓存。
-3. 重新生成规则索引 `INDEX.md`。
-4. 检查订阅地址与复写源站可用性；订阅内容有变化或地址异常时，创建或更新 Issue 通知。
-5. 自动关闭超过 3 天的同步通知 Issue。
 
 ## 致谢
 
