@@ -1,6 +1,6 @@
 # 规则索引
 
-共 1832 个规则，更新于 2026-12-28 18:49 北京时间。
+共 1831 个规则，更新于 2026-12-28 19:00 北京时间。
 
 订阅地址格式：https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/<名字>/<名字>.list
 
@@ -1031,7 +1031,6 @@
 - MicrosoftDev
 - MicrosoftEdge
 - MicrosoftPki
-- MicrosoftProxy
 - Midea
 - Mihoyo
 - MihoyoCn
