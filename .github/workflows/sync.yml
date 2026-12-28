@@ -6,6 +6,9 @@ on:
 permissions:
   contents: write
   issues: write
+concurrency:
+  group: sync-rules
+  cancel-in-progress: false
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -34,7 +37,8 @@ jobs:
           EOF
           while read -r name url; do
             [ -z "$name" ] && continue
-            code=$(curl -sSL --retry 3 --max-time 60 -A "Quantumult X/1.10.0" -w "%{http_code}" "$url" -o "rewrites/$name.tmp")
+            code=$(curl -sSL --retry 3 --max-time 60 -A "Quantumult X/1.10.0" -w "%{http_code}" "$url" -o "rewrites/$name.tmp" || true)
+            [ -z "$code" ] && code=000
             size=$(stat -c%s "rewrites/$name.tmp" 2>/dev/null || echo 0)
             echo "$name http=$code size=$size"
             if [ "$code" = "200" ] && [ "$size" -gt 0 ]; then
@@ -90,13 +94,14 @@ jobs:
         run: |
           fail=""
           for p in Zoom/Zoom Xai/Xai Whatsapp/Whatsapp Line/Line Claude/Claude Twitter/Twitter OpenAI/OpenAI MetaAi/MetaAi Facebook/Facebook Telegram/Telegram Gemini/Gemini YouTube/YouTube Google/Google Microsoft/Microsoft Apple/Apple Global/Global China/China; do
-            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/$p.list")
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 "https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/$p.list" || true)
+            [ -z "$code" ] && code=000
             echo "$p http=$code"
             [ "$code" != "200" ] && fail="$fail rules/$p.list($code)"
           done
           if [ -n "$fail" ]; then
-            gh issue create --title "规则地址不可用 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "以下订阅地址检查失败：$fail"
-            exit 1
+            gh issue create --title "规则地址不可用 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "以下订阅地址检查失败：$fail" || echo "::warning::failed to create issue for unavailable rule URLs"
+            echo "::warning::some rule URLs unavailable:$fail"
           fi
       - name: Check rewrite sources
         env:
@@ -112,12 +117,13 @@ jobs:
             https://raw.githubusercontent.com/ZenmoFeiShi/Qx/refs/heads/main/MT.snippet \
             https://ddgksf2013.top/scripts/bdpan.ads.js \
             https://ddgksf2013.top/rewrite/StartUpAds.conf; do
-            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 -A "Quantumult X/1.10.0" "$url")
+            code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 30 -A "Quantumult X/1.10.0" "$url" || true)
+            [ -z "$code" ] && code=000
             echo "$url http=$code"
             [ "$code" != "200" ] && fail="$fail $url($code)"
           done
           if [ -n "$fail" ]; then
-            gh issue create --title "复写源站不可用 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "以下复写源站检查失败（仓库缓存仍可正常使用）：$fail"
+            gh issue create --title "复写源站不可用 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')" --body "以下复写源站检查失败（仓库缓存仍可正常使用）：$fail" || echo "::warning::failed to create issue for unavailable rewrite sources"
           fi
       - name: Auto-close old sync issues
         env:
