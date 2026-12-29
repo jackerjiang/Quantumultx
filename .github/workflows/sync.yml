@@ -2,6 +2,7 @@ name: Sync Rules
 on:
   schedule:
     - cron: "10 2 * * *"
+    - cron: "17 8 * * *"
   workflow_dispatch:
 permissions:
   contents: write
