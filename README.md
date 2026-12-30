@@ -1,6 +1,6 @@
 # QuantumultX 分流规则镜像
 
-[![Sync Rules](https://github.com/jackerjiang/QuantumultX/actions/workflows/sync.yml/badge.svg)](https://github.com/jackerjiang/QuantumultX/actions/workflows/sync.yml)
+[![Sync Rules](https://github.com/jackerjiang/QuantumultX/actions/workflows/sync-rules.yml/badge.svg)](https://github.com/jackerjiang/QuantumultX/actions/workflows/sync-rules.yml)
 [![Last Commit](https://img.shields.io/github/last-commit/jackerjiang/QuantumultX)](https://github.com/jackerjiang/QuantumultX/commits/main)
 
 个人使用的 Quantumult X 分流规则与复写订阅镜像仓库。规则与复写统一从本仓库拉取，源站不可用时仍可正常更新与使用。
