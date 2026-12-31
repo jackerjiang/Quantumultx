@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: CnExpat 相关域名规则
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 9
-# HOST-SUFFIX: 376
-# TOTAL: 385
+# HOST-SUFFIX: 377
+# TOTAL: 386
 # SOURCES: dlc
 
 HOST,bytedance.map.fastly.net,CnExpat
@@ -392,5 +392,6 @@ HOST-SUFFIX,vivoglobal.com,CnExpat
 HOST-SUFFIX,webnovel.com,CnExpat
 HOST-SUFFIX,wetv.vip,CnExpat
 HOST-SUFFIX,wetvinfo.com,CnExpat
+HOST-SUFFIX,xiaomiauto.com,CnExpat
 HOST-SUFFIX,youku.tv,CnExpat
 HOST-SUFFIX,youkuplay.com,CnExpat

@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 55
-# HOST-SUFFIX: 633
+# HOST-SUFFIX: 634
 # URL-REGEX: 2
-# TOTAL: 690
+# TOTAL: 691
 # SOURCES: dlc
 
 HOST,amp.akamaized.net,Dev
@@ -472,6 +472,7 @@ HOST-SUFFIX,polymerproject.org,Dev
 HOST-SUFFIX,poshtestgallery.com,Dev
 HOST-SUFFIX,postgresql.org,Dev
 HOST-SUFFIX,postman.com,Dev
+HOST-SUFFIX,protobuf.dev,Dev
 HOST-SUFFIX,pub.dev,Dev
 HOST-SUFFIX,putty.org,Dev
 HOST-SUFFIX,pwabuilder.com,Dev

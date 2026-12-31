@@ -3,17 +3,19 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中信银行
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/5d/c0/f45dc0a5-a39c-a8a7-9ec2-6d295446d323/AppIcon-1x_U007emarketing-0-4-0-0-sRGB-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-10-10
-# HOST-SUFFIX: 28
-# TOTAL: 28
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 30
+# TOTAL: 30
 # SOURCES: dlc, lmfirefly
 
+HOST-SUFFIX,aibank.com,Citic
 HOST-SUFFIX,cfc108.com,Citic
 HOST-SUFFIX,chinaamc.com,Citic
 HOST-SUFFIX,citic,Citic
 HOST-SUFFIX,citic-prudential.com.cn,Citic
 HOST-SUFFIX,citic.com,Citic
+HOST-SUFFIX,citicaibank.cn,Citic
 HOST-SUFFIX,citicbank.cn,Citic
 HOST-SUFFIX,citicbank.com,Citic
 HOST-SUFFIX,citicbank.com.cn,Citic

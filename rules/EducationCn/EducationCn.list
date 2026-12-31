@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国教育类域名
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 1
-# HOST-SUFFIX: 210
-# TOTAL: 211
+# HOST-SUFFIX: 218
+# TOTAL: 219
 # SOURCES: dlc
 
 HOST,study.163.com,EducationCn
@@ -70,6 +70,7 @@ HOST-SUFFIX,eduuu.com,EducationCn
 HOST-SUFFIX,eduyun.cn,EducationCn
 HOST-SUFFIX,eoffcn.com,EducationCn
 HOST-SUFFIX,eol.cn,EducationCn
+HOST-SUFFIX,ezijing.com,EducationCn
 HOST-SUFFIX,fbstatic.cn,EducationCn
 HOST-SUFFIX,fenbi.com,EducationCn
 HOST-SUFFIX,fenbike.cn,EducationCn
@@ -81,6 +82,8 @@ HOST-SUFFIX,gaodunwangxiao.com,EducationCn
 HOST-SUFFIX,gaojidata.com,EducationCn
 HOST-SUFFIX,gaokao.cn,EducationCn
 HOST-SUFFIX,gaokao.com,EducationCn
+HOST-SUFFIX,gaotu.cn,EducationCn
+HOST-SUFFIX,gaotu100.com,EducationCn
 HOST-SUFFIX,gatzs.com.cn,EducationCn
 HOST-SUFFIX,gfbzb.cn,EducationCn
 HOST-SUFFIX,gfbzb.com,EducationCn
@@ -88,7 +91,10 @@ HOST-SUFFIX,gfbzb.com.cn,EducationCn
 HOST-SUFFIX,gfbzb.gov.cn,EducationCn
 HOST-SUFFIX,gfbzb.net,EducationCn
 HOST-SUFFIX,gk100.com,EducationCn
+HOST-SUFFIX,gsxcdn.com,EducationCn
+HOST-SUFFIX,gsxtj.com,EducationCn
 HOST-SUFFIX,guojibk.com,EducationCn
+HOST-SUFFIX,gwy.com,EducationCn
 HOST-SUFFIX,gzasc.com,EducationCn
 HOST-SUFFIX,hanyuguoxue.com,EducationCn
 HOST-SUFFIX,haofenshu.com,EducationCn
@@ -185,6 +191,8 @@ HOST-SUFFIX,xkw.com,EducationCn
 HOST-SUFFIX,xmcimg.com,EducationCn
 HOST-SUFFIX,xueersi.com,EducationCn
 HOST-SUFFIX,xuetangx.com,EducationCn
+HOST-SUFFIX,yangcong345.com,EducationCn
+HOST-SUFFIX,yangcongxueyuan.com,EducationCn
 HOST-SUFFIX,ybccode.com,EducationCn
 HOST-SUFFIX,yeshj.com,EducationCn
 HOST-SUFFIX,yooc.me,EducationCn

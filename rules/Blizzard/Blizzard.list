@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 暴雪娱乐
 # ICON: https://www.google.com/s2/favicons?domain_url=battle.net&sz=256
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST-SUFFIX: 41
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 42
 # IP-CIDR: 23
-# TOTAL: 64
+# TOTAL: 65
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 HOST-SUFFIX,battle.net,Blizzard
@@ -26,6 +26,7 @@ HOST-SUFFIX,blzddistkr1-a.akamaihd.net,Blizzard
 HOST-SUFFIX,blzmedia-a.akamaihd.net,Blizzard
 HOST-SUFFIX,blznav.akamaized.net,Blizzard
 HOST-SUFFIX,blzstatic.cn,Blizzard
+HOST-SUFFIX,blzstatic.com,Blizzard
 HOST-SUFFIX,bnet.163.com,Blizzard
 HOST-SUFFIX,bnetcmsus-a.akamaihd.net,Blizzard
 HOST-SUFFIX,bnetproduct-a.akamaihd.net,Blizzard

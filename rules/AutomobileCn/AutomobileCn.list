@@ -2,24 +2,36 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国汽车类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-20
-# HOST-SUFFIX: 52
-# TOTAL: 52
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 72
+# TOTAL: 72
 # SOURCES: dlc
 
 HOST-SUFFIX,12365auto.com,AutomobileCn
 HOST-SUFFIX,1hai.cn,AutomobileCn
+HOST-SUFFIX,360che.com,AutomobileCn
+HOST-SUFFIX,3imx.cn,AutomobileCn
 HOST-SUFFIX,autohome.com,AutomobileCn
 HOST-SUFFIX,autohome.com.cn,AutomobileCn
 HOST-SUFFIX,autohome.tel,AutomobileCn
 HOST-SUFFIX,autoimg.cn,AutomobileCn
 HOST-SUFFIX,autoimg.com.cn,AutomobileCn
+HOST-SUFFIX,autoreview.com.cn,AutomobileCn
 HOST-SUFFIX,bitauto.com,AutomobileCn
 HOST-SUFFIX,bitautoimg.com,AutomobileCn
 HOST-SUFFIX,byd.com,AutomobileCn
+HOST-SUFFIX,bydauto.com.cn,AutomobileCn
+HOST-SUFFIX,bydglobal.com,AutomobileCn
+HOST-SUFFIX,bydoceanauto.com,AutomobileCn
+HOST-SUFFIX,c-ncap.org.cn,AutomobileCn
+HOST-SUFFIX,caam.org.cn,AutomobileCn
+HOST-SUFFIX,catarc.ac.cn,AutomobileCn
+HOST-SUFFIX,catarc.org.cn,AutomobileCn
+HOST-SUFFIX,catarc.tech,AutomobileCn
 HOST-SUFFIX,chery.cn,AutomobileCn
 HOST-SUFFIX,cheyisou.com,AutomobileCn
+HOST-SUFFIX,d1ev.com,AutomobileCn
 HOST-SUFFIX,dcarapi.com,AutomobileCn
 HOST-SUFFIX,dcarimg.com,AutomobileCn
 HOST-SUFFIX,dcarlive.com,AutomobileCn
@@ -28,6 +40,7 @@ HOST-SUFFIX,dcarvod.com,AutomobileCn
 HOST-SUFFIX,dcdapp.com,AutomobileCn
 HOST-SUFFIX,dongchedi.com,AutomobileCn
 HOST-SUFFIX,dongchediapp.com,AutomobileCn
+HOST-SUFFIX,fangchengbao.com,AutomobileCn
 HOST-SUFFIX,faw-vw.com,AutomobileCn
 HOST-SUFFIX,faw.cn,AutomobileCn
 HOST-SUFFIX,geely.com,AutomobileCn
@@ -41,6 +54,7 @@ HOST-SUFFIX,izuchebao.com,AutomobileCn
 HOST-SUFFIX,jac.com.cn,AutomobileCn
 HOST-SUFFIX,jiakaobaodian.com,AutomobileCn
 HOST-SUFFIX,kakamobi.com,AutomobileCn
+HOST-SUFFIX,kcimg.cn,AutomobileCn
 HOST-SUFFIX,lixiang.com,AutomobileCn
 HOST-SUFFIX,lynkco-test.com,AutomobileCn
 HOST-SUFFIX,lynkco.com,AutomobileCn
@@ -51,9 +65,15 @@ HOST-SUFFIX,mucang.cn,AutomobileCn
 HOST-SUFFIX,nio.cn,AutomobileCn
 HOST-SUFFIX,nio.com,AutomobileCn
 HOST-SUFFIX,niohome.com,AutomobileCn
+HOST-SUFFIX,sae-china.org,AutomobileCn
 HOST-SUFFIX,seres.cn,AutomobileCn
+HOST-SUFFIX,tengshiauto.com,AutomobileCn
+HOST-SUFFIX,touchev.com,AutomobileCn
 HOST-SUFFIX,wkzuche.com,AutomobileCn
+HOST-SUFFIX,xcar.com.cn,AutomobileCn
+HOST-SUFFIX,xcarimg.com,AutomobileCn
 HOST-SUFFIX,xiaopeng.com,AutomobileCn
+HOST-SUFFIX,yangwangauto.com,AutomobileCn
 HOST-SUFFIX,yccdn.com,AutomobileCn
 HOST-SUFFIX,yiche.com,AutomobileCn
 HOST-SUFFIX,zeekrgroup.com,AutomobileCn

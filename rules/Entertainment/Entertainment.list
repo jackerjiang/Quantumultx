@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 231
-# HOST-SUFFIX: 1908
+# HOST-SUFFIX: 1909
 # URL-REGEX: 10
-# TOTAL: 2149
+# TOTAL: 2150
 # SOURCES: dlc
 
 HOST,a.ppy.sh,Entertainment
@@ -408,6 +408,7 @@ HOST-SUFFIX,blubrry.com,Entertainment
 HOST-SUFFIX,bluearchive-cn.com,Entertainment
 HOST-SUFFIX,bluearchive.jp,Entertainment
 HOST-SUFFIX,blz-contentstack.com,Entertainment
+HOST-SUFFIX,blzstatic.com,Entertainment
 HOST-SUFFIX,bnxz.net,Entertainment
 HOST-SUFFIX,bohemia.net,Entertainment
 HOST-SUFFIX,boombeach.com,Entertainment

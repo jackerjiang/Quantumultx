@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 小米
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/8b/a0/ce8ba0a5-06c9-9739-8151-db7f0d5f5cb9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-18
-# HOST-SUFFIX: 155
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 157
 # IP-CIDR: 9
-# TOTAL: 164
+# TOTAL: 166
 # SOURCES: dlc, fork, lmfirefly
 
 HOST-SUFFIX,408399.com,XiaoMi
@@ -90,6 +90,7 @@ HOST-SUFFIX,mios.cn,XiaoMi
 HOST-SUFFIX,mios.com.cn,XiaoMi
 HOST-SUFFIX,miot-spec.org,XiaoMi
 HOST-SUFFIX,mipay.com,XiaoMi
+HOST-SUFFIX,mipay.net,XiaoMi
 HOST-SUFFIX,mipush.com,XiaoMi
 HOST-SUFFIX,miredian.com,XiaoMi
 HOST-SUFFIX,miren.cn,XiaoMi
@@ -104,6 +105,7 @@ HOST-SUFFIX,miui-fxcse.avlyun.com,XiaoMi
 HOST-SUFFIX,miui.cn,XiaoMi
 HOST-SUFFIX,miui.com,XiaoMi
 HOST-SUFFIX,miwifi.com,XiaoMi
+HOST-SUFFIX,mixiaojin.com,XiaoMi
 HOST-SUFFIX,mixinshe.com,XiaoMi
 HOST-SUFFIX,miyun.com,XiaoMi
 HOST-SUFFIX,openvela.com,XiaoMi

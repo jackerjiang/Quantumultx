@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Finance 相关域名规则
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 3
-# HOST-SUFFIX: 1270
-# TOTAL: 1273
+# HOST-SUFFIX: 1271
+# TOTAL: 1274
 # SOURCES: dlc
 
 HOST,standchartbank.sc.omtrdc.net,Finance
@@ -1065,6 +1065,7 @@ HOST-SUFFIX,travelexch.com,Finance
 HOST-SUFFIX,travelexmoneycard.com,Finance
 HOST-SUFFIX,tsbnk.ru,Finance
 HOST-SUFFIX,tsukubabank.co.jp,Finance
+HOST-SUFFIX,tt.ru,Finance
 HOST-SUFFIX,tuncommercialbank.com,Finance
 HOST-SUFFIX,uab.com.mm,Finance
 HOST-SUFFIX,ubrr.ru,Finance

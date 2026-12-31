@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国游戏类域名
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 2
-# HOST-SUFFIX: 309
+# HOST-SUFFIX: 311
 # URL-REGEX: 1
-# TOTAL: 312
+# TOTAL: 314
 # SOURCES: dlc
 
 HOST,end-api.shallow.ink,GamesCn
@@ -138,6 +138,7 @@ HOST-SUFFIX,hkgcloudcs.com,GamesCn
 HOST-SUFFIX,huanle.com,GamesCn
 HOST-SUFFIX,hycdn.cn,GamesCn
 HOST-SUFFIX,hycdn.com,GamesCn
+HOST-SUFFIX,hyhudong.com,GamesCn
 HOST-SUFFIX,hypergryph.cn,GamesCn
 HOST-SUFFIX,hypergryph.com,GamesCn
 HOST-SUFFIX,hypergryph.com.cn,GamesCn
@@ -175,6 +176,7 @@ HOST-SUFFIX,mahjongcup.net,GamesCn
 HOST-SUFFIX,mail4399.com,GamesCn
 HOST-SUFFIX,maimai.wahlap.com,GamesCn
 HOST-SUFFIX,maindown4399.com,GamesCn
+HOST-SUFFIX,manjuu.com,GamesCn
 HOST-SUFFIX,me4399.com,GamesCn
 HOST-SUFFIX,metalrevolution.com,GamesCn
 HOST-SUFFIX,mhystatic.com,GamesCn

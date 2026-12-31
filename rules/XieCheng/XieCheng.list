@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 Ctrip（内容相同，仅保留 XieCheng）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/a4/cc/24a4ccc5-3fad-9236-e301-272b4838e640/AppIcon-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-06
-# HOST-SUFFIX: 39
-# TOTAL: 39
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 40
+# TOTAL: 40
 # SOURCES: dlc
 
 HOST-SUFFIX,c-ctrip.com,XieCheng
@@ -32,6 +32,7 @@ HOST-SUFFIX,hhtravel.com,XieCheng
 HOST-SUFFIX,hhtravel.com.tw,XieCheng
 HOST-SUFFIX,izuchebao.com,XieCheng
 HOST-SUFFIX,lvtds.com,XieCheng
+HOST-SUFFIX,occpay.com,XieCheng
 HOST-SUFFIX,opsai.cn,XieCheng
 HOST-SUFFIX,qunaer.com,XieCheng
 HOST-SUFFIX,qunar.com,XieCheng

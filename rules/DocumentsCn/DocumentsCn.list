@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国文档类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-07-11
-# HOST-SUFFIX: 23
-# TOTAL: 23
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 26
+# TOTAL: 26
 # SOURCES: dlc
 
 HOST-SUFFIX,1ppt.com,DocumentsCn
@@ -24,10 +24,13 @@ HOST-SUFFIX,goldhoe.com,DocumentsCn
 HOST-SUFFIX,haohaodoc.com,DocumentsCn
 HOST-SUFFIX,jinchutou.com,DocumentsCn
 HOST-SUFFIX,lazyer.net,DocumentsCn
+HOST-SUFFIX,lfppt.com,DocumentsCn
 HOST-SUFFIX,renrendoc.com,DocumentsCn
 HOST-SUFFIX,safewk.com,DocumentsCn
 HOST-SUFFIX,taodocs.com,DocumentsCn
+HOST-SUFFIX,tukuppt.com,DocumentsCn
 HOST-SUFFIX,wenkeju.com,DocumentsCn
 HOST-SUFFIX,wenkub.com,DocumentsCn
+HOST-SUFFIX,wykw.com,DocumentsCn
 HOST-SUFFIX,ypppt.com,DocumentsCn
 HOST-SUFFIX,zhijidoc.com,DocumentsCn

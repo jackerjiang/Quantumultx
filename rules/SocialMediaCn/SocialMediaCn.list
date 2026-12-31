@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国社交媒体类域名
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-12-01
-# HOST-SUFFIX: 91
-# TOTAL: 91
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 92
+# TOTAL: 92
 # SOURCES: dlc
 
 HOST-SUFFIX,97973.com,SocialMediaCn
@@ -25,6 +25,7 @@ HOST-SUFFIX,fanfou.com,SocialMediaCn
 HOST-SUFFIX,gracg.com,SocialMediaCn
 HOST-SUFFIX,hammi.cn,SocialMediaCn
 HOST-SUFFIX,hoopchina.com.cn,SocialMediaCn
+HOST-SUFFIX,hstong.com,SocialMediaCn
 HOST-SUFFIX,hupu.com,SocialMediaCn
 HOST-SUFFIX,hupucdn.com,SocialMediaCn
 HOST-SUFFIX,immomo.com,SocialMediaCn

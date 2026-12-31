@@ -1,6 +1,6 @@
 # 规则索引
 
-共 1836 个规则，更新于 2026-12-31 17:19 北京时间。
+共 1839 个规则，更新于 2027-01-01 00:22 北京时间。
 
 订阅地址格式：https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/<名字>/<名字>.list
 
@@ -886,6 +886,7 @@
 - Kindle
 - Kindle4rss
 - KingSmith
+- Kingdee
 - Kingkonglive
 - Kingsoft
 - Kinopoisk
@@ -1122,6 +1123,7 @@
 - Nexo
 - Nexon
 - Nexusmods
+- Nfnews
 - Nginx
 - Ngrok
 - Nhk
@@ -1758,6 +1760,7 @@
 - Ximalaya
 - XingKongWuXian
 - Xingrz
+- Xinhua
 - Xnxx
 - Xtom
 - XueErSi

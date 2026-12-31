@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国娱乐类域名
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 12
-# HOST-SUFFIX: 888
+# HOST-SUFFIX: 891
 # URL-REGEX: 1
-# TOTAL: 901
+# TOTAL: 904
 # SOURCES: dlc
 
 HOST,ads3-normal-hl.zijieapi.com,EntertainmentCn
@@ -451,6 +451,7 @@ HOST-SUFFIX,huoshanzhibo.net,EntertainmentCn
 HOST-SUFFIX,huya.com,EntertainmentCn
 HOST-SUFFIX,hycdn.cn,EntertainmentCn
 HOST-SUFFIX,hycdn.com,EntertainmentCn
+HOST-SUFFIX,hyhudong.com,EntertainmentCn
 HOST-SUFFIX,hypercachenode.com,EntertainmentCn
 HOST-SUFFIX,hypergryph.cn,EntertainmentCn
 HOST-SUFFIX,hypergryph.com,EntertainmentCn
@@ -598,6 +599,7 @@ HOST-SUFFIX,mamecn.com,EntertainmentCn
 HOST-SUFFIX,manben.com,EntertainmentCn
 HOST-SUFFIX,manbenapi.com,EntertainmentCn
 HOST-SUFFIX,manhuaren.com,EntertainmentCn
+HOST-SUFFIX,manjuu.com,EntertainmentCn
 HOST-SUFFIX,manmankan.com,EntertainmentCn
 HOST-SUFFIX,maoer.com,EntertainmentCn
 HOST-SUFFIX,maoercdn.com,EntertainmentCn
@@ -898,6 +900,7 @@ HOST-SUFFIX,yysls.cn,EntertainmentCn
 HOST-SUFFIX,yystatic.com,EntertainmentCn
 HOST-SUFFIX,yystv.cn,EntertainmentCn
 HOST-SUFFIX,yzyxgame.com,EntertainmentCn
+HOST-SUFFIX,zaimanhua.com,EntertainmentCn
 HOST-SUFFIX,zcjbgame.com,EntertainmentCn
 HOST-SUFFIX,zhanqi.tv,EntertainmentCn
 HOST-SUFFIX,zhibo8.cc,EntertainmentCn

@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯银行类域名
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
-# HOST-SUFFIX: 358
-# TOTAL: 358
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 359
+# TOTAL: 359
 # SOURCES: dlc
 
 HOST-SUFFIX,2w.ru,BankRu
@@ -324,6 +324,7 @@ HOST-SUFFIX,tpension.ru,BankRu
 HOST-SUFFIX,transstroybank.ru,BankRu
 HOST-SUFFIX,travel-tec.ru,BankRu
 HOST-SUFFIX,tsbnk.ru,BankRu
+HOST-SUFFIX,tt.ru,BankRu
 HOST-SUFFIX,ubrr.ru,BankRu
 HOST-SUFFIX,ubs.com,BankRu
 HOST-SUFFIX,umbank.ru,BankRu

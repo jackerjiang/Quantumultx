@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: ActivisionBlizzard 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-08-11
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 9
-# HOST-SUFFIX: 43
-# TOTAL: 52
+# HOST-SUFFIX: 44
+# TOTAL: 53
 # SOURCES: dlc
 
 HOST,blizzard.nefficient.co.kr,ActivisionBlizzard
@@ -26,6 +26,7 @@ HOST-SUFFIX,benefitsforeveryworld.com,ActivisionBlizzard
 HOST-SUFFIX,blizzard.com,ActivisionBlizzard
 HOST-SUFFIX,blizzardgearstore.com,ActivisionBlizzard
 HOST-SUFFIX,blz-contentstack.com,ActivisionBlizzard
+HOST-SUFFIX,blzstatic.com,ActivisionBlizzard
 HOST-SUFFIX,callofduty.com,ActivisionBlizzard
 HOST-SUFFIX,callofdutyendowment.com,ActivisionBlizzard
 HOST-SUFFIX,callofdutyendowment.org,ActivisionBlizzard

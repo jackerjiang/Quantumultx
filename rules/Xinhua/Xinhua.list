@@ -1,0 +1,19 @@
+# NAME: Xinhua
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Xinhua 相关域名规则
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 9
+# TOTAL: 9
+# SOURCES: dlc
+
+HOST-SUFFIX,cnfin.com,Xinhua
+HOST-SUFFIX,mcndata.cn,Xinhua
+HOST-SUFFIX,news.cn,Xinhua
+HOST-SUFFIX,newscdn.cn,Xinhua
+HOST-SUFFIX,newsimg.cn,Xinhua
+HOST-SUFFIX,shuwen.com,Xinhua
+HOST-SUFFIX,xinhuanet.com,Xinhua
+HOST-SUFFIX,xinhuaxmt.com,Xinhua
+HOST-SUFFIX,xinhuazhiyun.com,Xinhua

@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryPorn（完整域名清单）与 Porn（关键词规则）
-# UPDATED: 2026-12-03
-# UPSTREAM: 2026-11-21
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 3
-# HOST-SUFFIX: 6517
+# HOST-SUFFIX: 6518
 # URL-REGEX: 140
-# TOTAL: 6660
+# TOTAL: 6661
 # SOURCES: acl4ssr, dlc
 
 HOST,anime-rule34-world.b-cdn.net,Porn
@@ -3970,6 +3970,7 @@ HOST-SUFFIX,nudekenya.com,Porn
 HOST-SUFFIX,nudelive.com,Porn
 HOST-SUFFIX,nudematurewomenpics.com,Porn
 HOST-SUFFIX,nudemilfporn.com,Porn
+HOST-SUFFIX,nudeov.com,Porn
 HOST-SUFFIX,nudes7.com,Porn
 HOST-SUFFIX,nudespree.com,Porn
 HOST-SUFFIX,nudeteen.org,Porn

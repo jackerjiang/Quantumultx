@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 美团
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/b6/f8/e2b6f8a7-f57c-8b0d-77ce-36d1418ab255/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-27
-# HOST-SUFFIX: 19
-# TOTAL: 19
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 21
+# TOTAL: 21
 # SOURCES: dlc, fork, lmfirefly
 
 HOST-SUFFIX,100.me,MeiTuan
@@ -25,6 +25,8 @@ HOST-SUFFIX,imaicai.mobi,MeiTuan
 HOST-SUFFIX,maoyan.com,MeiTuan
 HOST-SUFFIX,meituan.com,MeiTuan
 HOST-SUFFIX,meituan.net,MeiTuan
+HOST-SUFFIX,mt.cn,MeiTuan
 HOST-SUFFIX,mtyun.com,MeiTuan
 HOST-SUFFIX,neixin.cn,MeiTuan
+HOST-SUFFIX,qiandai.com,MeiTuan
 HOST-SUFFIX,sankuai.com,MeiTuan

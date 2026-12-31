@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国银行类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-06
-# HOST-SUFFIX: 140
-# TOTAL: 140
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 148
+# TOTAL: 148
 # SOURCES: dlc
 
 HOST-SUFFIX,8008205555.cn,BankCn
@@ -16,6 +16,8 @@ HOST-SUFFIX,95516.net,BankCn
 HOST-SUFFIX,95588.com,BankCn
 HOST-SUFFIX,95588.com.cn,BankCn
 HOST-SUFFIX,abchina.com,BankCn
+HOST-SUFFIX,abchina.com.cn,BankCn
+HOST-SUFFIX,aibank.com,BankCn
 HOST-SUFFIX,bank-of-china.com,BankCn
 HOST-SUFFIX,bankcomm.cn,BankCn
 HOST-SUFFIX,bankcomm.com,BankCn
@@ -73,6 +75,7 @@ HOST-SUFFIX,cignacmbamc.com,BankCn
 HOST-SUFFIX,citibank.com.cn,BankCn
 HOST-SUFFIX,citic,BankCn
 HOST-SUFFIX,citic-prudential.com.cn,BankCn
+HOST-SUFFIX,citicaibank.cn,BankCn
 HOST-SUFFIX,citicbank.com,BankCn
 HOST-SUFFIX,citiccapital.com,BankCn
 HOST-SUFFIX,citiciam.com,BankCn
@@ -94,6 +97,7 @@ HOST-SUFFIX,cmf.biz,BankCn
 HOST-SUFFIX,cmf.ltd,BankCn
 HOST-SUFFIX,cmfchina.com,BankCn
 HOST-SUFFIX,cmfunds.cn,BankCn
+HOST-SUFFIX,crbank.com.cn,BankCn
 HOST-SUFFIX,csc108.com,BankCn
 HOST-SUFFIX,csxbank.com,BankCn
 HOST-SUFFIX,cup.com.cn,BankCn
@@ -101,6 +105,7 @@ HOST-SUFFIX,cup62.cn,BankCn
 HOST-SUFFIX,dccnet.com.cn,BankCn
 HOST-SUFFIX,ecitic.com,BankCn
 HOST-SUFFIX,fbank.com,BankCn
+HOST-SUFFIX,hsbank.com.cn,BankCn
 HOST-SUFFIX,hsbc.com.cn,BankCn
 HOST-SUFFIX,hsbcinsurance.com.cn,BankCn
 HOST-SUFFIX,hsbcqh.com.cn,BankCn
@@ -117,10 +122,12 @@ HOST-SUFFIX,icbcstandardbank.com,BankCn
 HOST-SUFFIX,icbcstandardresources.com,BankCn
 HOST-SUFFIX,icbcstandardsecurities.com,BankCn
 HOST-SUFFIX,joying.com,BankCn
+HOST-SUFFIX,jsbchina.cn,BankCn
 HOST-SUFFIX,kcbebank.com,BankCn
 HOST-SUFFIX,kshbank.cn,BankCn
 HOST-SUFFIX,ms-bank.cn,BankCn
 HOST-SUFFIX,mybank.cn,BankCn
+HOST-SUFFIX,nbcb.com.cn,BankCn
 HOST-SUFFIX,newupbank.com,BankCn
 HOST-SUFFIX,njcb.com.cn,BankCn
 HOST-SUFFIX,onebank.com.cn,BankCn
@@ -128,6 +135,7 @@ HOST-SUFFIX,psbc.com,BankCn
 HOST-SUFFIX,shrbank.com,BankCn
 HOST-SUFFIX,spdb.com.cn,BankCn
 HOST-SUFFIX,suningbank.com,BankCn
+HOST-SUFFIX,suzhoubank.com,BankCn
 HOST-SUFFIX,tctpwebankcdn.net,BankCn
 HOST-SUFFIX,test-cignacmb.com,BankCn
 HOST-SUFFIX,unionpay.com,BankCn

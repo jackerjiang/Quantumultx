@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 139
-# HOST-SUFFIX: 24189
+# HOST-SUFFIX: 24197
 # URL-REGEX: 158
-# TOTAL: 24486
+# TOTAL: 24494
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -997,6 +997,7 @@ HOST-SUFFIX,adpornu.xyz,Geolocation
 HOST-SUFFIX,ads-pixiv.net,Geolocation
 HOST-SUFFIX,ads-twitter.com,Geolocation
 HOST-SUFFIX,adsadvisor.io,Geolocation
+HOST-SUFFIX,adsbygoogle.com,Geolocation
 HOST-SUFFIX,adsense.com,Geolocation
 HOST-SUFFIX,adsensecustomsearchads.com,Geolocation
 HOST-SUFFIX,adsenseformobileapps.com,Geolocation
@@ -3923,6 +3924,7 @@ HOST-SUFFIX,blurams.app,Geolocation
 HOST-SUFFIX,blurams.com,Geolocation
 HOST-SUFFIX,blylq.buzz,Geolocation
 HOST-SUFFIX,blz-contentstack.com,Geolocation
+HOST-SUFFIX,blzstatic.com,Geolocation
 HOST-SUFFIX,bm-bank.ru,Geolocation
 HOST-SUFFIX,bmi.ir,Geolocation
 HOST-SUFFIX,bmia.org,Geolocation
@@ -9872,6 +9874,7 @@ HOST-SUFFIX,googleearth.com,Geolocation
 HOST-SUFFIX,googlefiber.com,Geolocation
 HOST-SUFFIX,googlefiber.net,Geolocation
 HOST-SUFFIX,googlefinland.com,Geolocation
+HOST-SUFFIX,googlegroups.com,Geolocation
 HOST-SUFFIX,googlemail.com,Geolocation
 HOST-SUFFIX,googlemaps.com,Geolocation
 HOST-SUFFIX,googleoptimize-cn.com,Geolocation
@@ -15930,6 +15933,7 @@ HOST-SUFFIX,nudekenya.com,Geolocation
 HOST-SUFFIX,nudelive.com,Geolocation
 HOST-SUFFIX,nudematurewomenpics.com,Geolocation
 HOST-SUFFIX,nudemilfporn.com,Geolocation
+HOST-SUFFIX,nudeov.com,Geolocation
 HOST-SUFFIX,nudes7.com,Geolocation
 HOST-SUFFIX,nudespree.com,Geolocation
 HOST-SUFFIX,nudeteen.org,Geolocation
@@ -17705,6 +17709,7 @@ HOST-SUFFIX,prostores.com,Geolocation
 HOST-SUFFIX,prostores.com.cn,Geolocation
 HOST-SUFFIX,prostudiobeatscybersale.com,Geolocation
 HOST-SUFFIX,prothots.com,Geolocation
+HOST-SUFFIX,protobuf.dev,Geolocation
 HOST-SUFFIX,proton.me,Geolocation
 HOST-SUFFIX,protondb.com,Geolocation
 HOST-SUFFIX,protonmail.ch,Geolocation
@@ -18780,6 +18785,7 @@ HOST-SUFFIX,screens-lab.jp,Geolocation
 HOST-SUFFIX,screenwisetrends.com,Geolocation
 HOST-SUFFIX,screenwisetrendspanel.com,Geolocation
 HOST-SUFFIX,screw-my-wife.com,Geolocation
+HOST-SUFFIX,scriptcat.org,Geolocation
 HOST-SUFFIX,scripts-for-ucoz.ru,Geolocation
 HOST-SUFFIX,scrolller.com,Geolocation
 HOST-SUFFIX,sculpoly.com,Geolocation
@@ -21064,6 +21070,7 @@ HOST-SUFFIX,tsumino.com,Geolocation
 HOST-SUFFIX,tsundora.com,Geolocation
 HOST-SUFFIX,tsuradou.noonvob.com,Geolocation
 HOST-SUFFIX,tsyum.com,Geolocation
+HOST-SUFFIX,tt.ru,Geolocation
 HOST-SUFFIX,ttcdn-us.com,Geolocation
 HOST-SUFFIX,ttlivecdn.com,Geolocation
 HOST-SUFFIX,ttoverseaus.net,Geolocation
@@ -22874,6 +22881,7 @@ HOST-SUFFIX,wordpress.com,Geolocation
 HOST-SUFFIX,wordpress.net,Geolocation
 HOST-SUFFIX,wordpress.org,Geolocation
 HOST-SUFFIX,wordpress.tv,Geolocation
+HOST-SUFFIX,workbuddy.ai,Geolocation
 HOST-SUFFIX,workers.dev,Geolocation
 HOST-SUFFIX,workplace.com,Geolocation
 HOST-SUFFIX,workplaceusecases.com,Geolocation

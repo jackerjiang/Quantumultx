@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国媒体类域名
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-11-06
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 1
-# HOST-SUFFIX: 445
-# TOTAL: 446
+# HOST-SUFFIX: 469
+# TOTAL: 470
 # SOURCES: dlc
 
 HOST,ctdsb.clouddiffuse.xyz,MediaCn
@@ -52,9 +52,15 @@ HOST-SUFFIX,bowangcaijing.cn,MediaCn
 HOST-SUFFIX,btime.com,MediaCn
 HOST-SUFFIX,caijing.com.cn,MediaCn
 HOST-SUFFIX,cailianpress.com,MediaCn
+HOST-SUFFIX,caiwennews.com,MediaCn
 HOST-SUFFIX,caixin.com,MediaCn
 HOST-SUFFIX,cankaoxiaoxi.com,MediaCn
+HOST-SUFFIX,cb.com.cn,MediaCn
 HOST-SUFFIX,cbinews.com,MediaCn
+HOST-SUFFIX,cbjai.com.cn,MediaCn
+HOST-SUFFIX,cbndata.com,MediaCn
+HOST-SUFFIX,cbnet.com.cn,MediaCn
+HOST-SUFFIX,cbnweek.com,MediaCn
 HOST-SUFFIX,ccidcom.com,MediaCn
 HOST-SUFFIX,ccn.com.cn,MediaCn
 HOST-SUFFIX,ccreports.com.cn,MediaCn
@@ -103,10 +109,13 @@ HOST-SUFFIX,ckxx.net,MediaCn
 HOST-SUFFIX,cls.cn,MediaCn
 HOST-SUFFIX,cmgadx.com,MediaCn
 HOST-SUFFIX,cneo.com.cn,MediaCn
+HOST-SUFFIX,cnfin.com,MediaCn
 HOST-SUFFIX,cnfol.com,MediaCn
 HOST-SUFFIX,cnfolimg.com,MediaCn
 HOST-SUFFIX,cnfood.cn,MediaCn
 HOST-SUFFIX,cnhubei.com,MediaCn
+HOST-SUFFIX,cnii.com.cn,MediaCn
+HOST-SUFFIX,cnledw.com,MediaCn
 HOST-SUFFIX,cnmo.com,MediaCn
 HOST-SUFFIX,cnms.net.cn,MediaCn
 HOST-SUFFIX,cnpharm.com,MediaCn
@@ -150,6 +159,8 @@ HOST-SUFFIX,dianzhenkeji.com,MediaCn
 HOST-SUFFIX,dili360.com,MediaCn
 HOST-SUFFIX,dingxinwen.cn,MediaCn
 HOST-SUFFIX,donews.com,MediaCn
+HOST-SUFFIX,dramx.com,MediaCn
+HOST-SUFFIX,dtcj.com,MediaCn
 HOST-SUFFIX,dutenews.com,MediaCn
 HOST-SUFFIX,dzh.com.cn,MediaCn
 HOST-SUFFIX,dzng.com,MediaCn
@@ -246,6 +257,7 @@ HOST-SUFFIX,ithome.com,MediaCn
 HOST-SUFFIX,jcrb.com,MediaCn
 HOST-SUFFIX,jfdaily.com,MediaCn
 HOST-SUFFIX,jfdaily.com.cn,MediaCn
+HOST-SUFFIX,jhnews.com.cn,MediaCn
 HOST-SUFFIX,jianyuweb.com,MediaCn
 HOST-SUFFIX,jiemian.com,MediaCn
 HOST-SUFFIX,jiemian.com.cn,MediaCn
@@ -253,6 +265,7 @@ HOST-SUFFIX,jin10.com,MediaCn
 HOST-SUFFIX,jinantimes.com.cn,MediaCn
 HOST-SUFFIX,jingjiribao.cn,MediaCn
 HOST-SUFFIX,jingpt.com,MediaCn
+HOST-SUFFIX,jinhua.com.cn,MediaCn
 HOST-SUFFIX,jiqizhixin.com,MediaCn
 HOST-SUFFIX,jjrbs.cn,MediaCn
 HOST-SUFFIX,jrj.com.cn,MediaCn
@@ -286,7 +299,9 @@ HOST-SUFFIX,liangtv.cn,MediaCn
 HOST-SUFFIX,lifeweek.com.cn,MediaCn
 HOST-SUFFIX,livechina.cn,MediaCn
 HOST-SUFFIX,livechina.com,MediaCn
+HOST-SUFFIX,lmtw.com,MediaCn
 HOST-SUFFIX,mcndata.cn,MediaCn
+HOST-SUFFIX,mengya.com,MediaCn
 HOST-SUFFIX,miercn.com,MediaCn
 HOST-SUFFIX,minapp.com,MediaCn
 HOST-SUFFIX,mnw.cn,MediaCn
@@ -301,7 +316,10 @@ HOST-SUFFIX,news.cn,MediaCn
 HOST-SUFFIX,newscdn.cn,MediaCn
 HOST-SUFFIX,newsimg.cn,MediaCn
 HOST-SUFFIX,newssc.org,MediaCn
+HOST-SUFFIX,nfncb.cn,MediaCn
+HOST-SUFFIX,nfnews.com,MediaCn
 HOST-SUFFIX,nfpeople.com,MediaCn
+HOST-SUFFIX,nfzmy.com,MediaCn
 HOST-SUFFIX,oeeee.com,MediaCn
 HOST-SUFFIX,ofweek.com,MediaCn
 HOST-SUFFIX,olympicchannelchina.cn,MediaCn
@@ -334,6 +352,7 @@ HOST-SUFFIX,qstheory.cn,MediaCn
 HOST-SUFFIX,qzwb.com,MediaCn
 HOST-SUFFIX,radio.cn,MediaCn
 HOST-SUFFIX,rednet.cn,MediaCn
+HOST-SUFFIX,rmlt.com.cn,MediaCn
 HOST-SUFFIX,ruanmei.com,MediaCn
 HOST-SUFFIX,saayaa.com,MediaCn
 HOST-SUFFIX,scdaily.cn,MediaCn
@@ -368,6 +387,7 @@ HOST-SUFFIX,statickksmg.com,MediaCn
 HOST-SUFFIX,stcn.com,MediaCn
 HOST-SUFFIX,stdaily.com,MediaCn
 HOST-SUFFIX,stockstar.com,MediaCn
+HOST-SUFFIX,sumg.com.cn,MediaCn
 HOST-SUFFIX,sxtvs.com,MediaCn
 HOST-SUFFIX,szhk.com,MediaCn
 HOST-SUFFIX,sznews.com,MediaCn
@@ -393,6 +413,7 @@ HOST-SUFFIX,tmtsmartrun.com,MediaCn
 HOST-SUFFIX,toodaylab.com,MediaCn
 HOST-SUFFIX,topnews.cn,MediaCn
 HOST-SUFFIX,traveldaily.cn,MediaCn
+HOST-SUFFIX,trendforce.cn,MediaCn
 HOST-SUFFIX,tvcc.cn,MediaCn
 HOST-SUFFIX,tvcc.com.cn,MediaCn
 HOST-SUFFIX,upsort.com,MediaCn
@@ -402,7 +423,9 @@ HOST-SUFFIX,voc.com.cn,MediaCn
 HOST-SUFFIX,wallstcn.com,MediaCn
 HOST-SUFFIX,wallstreetcn.com,MediaCn
 HOST-SUFFIX,weiphone.net,MediaCn
+HOST-SUFFIX,weiyangx.com,MediaCn
 HOST-SUFFIX,wfdata.club,MediaCn
+HOST-SUFFIX,whb.cn,MediaCn
 HOST-SUFFIX,win7china.com,MediaCn
 HOST-SUFFIX,win8china.com,MediaCn
 HOST-SUFFIX,workercn.cn,MediaCn
@@ -428,6 +451,7 @@ HOST-SUFFIX,xxcb.cn,MediaCn
 HOST-SUFFIX,yangshipin.cn,MediaCn
 HOST-SUFFIX,yangtse.com,MediaCn
 HOST-SUFFIX,ycwb.com,MediaCn
+HOST-SUFFIX,yemacaijing.com,MediaCn
 HOST-SUFFIX,yesky.com,MediaCn
 HOST-SUFFIX,yeyou.com,MediaCn
 HOST-SUFFIX,yeyoucdn.com,MediaCn

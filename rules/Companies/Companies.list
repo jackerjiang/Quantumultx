@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 53
-# HOST-SUFFIX: 7541
+# HOST-SUFFIX: 7543
 # URL-REGEX: 7
-# TOTAL: 7601
+# TOTAL: 7603
 # SOURCES: dlc
 
 HOST,adobeereg.com,Companies
@@ -266,6 +266,7 @@ HOST-SUFFIX,adobetechcommcallback.com,Companies
 HOST-SUFFIX,adobetechcommdemo.com,Companies
 HOST-SUFFIX,adobexdplatform.com,Companies
 HOST-SUFFIX,adsadvisor.io,Companies
+HOST-SUFFIX,adsbygoogle.com,Companies
 HOST-SUFFIX,adsense.com,Companies
 HOST-SUFFIX,adsensecustomsearchads.com,Companies
 HOST-SUFFIX,adsenseformobileapps.com,Companies
@@ -3601,6 +3602,7 @@ HOST-SUFFIX,googleearth.com,Companies
 HOST-SUFFIX,googlefiber.com,Companies
 HOST-SUFFIX,googlefiber.net,Companies
 HOST-SUFFIX,googlefinland.com,Companies
+HOST-SUFFIX,googlegroups.com,Companies
 HOST-SUFFIX,googlemail.com,Companies
 HOST-SUFFIX,googlemaps.com,Companies
 HOST-SUFFIX,googleoptimize-cn.com,Companies

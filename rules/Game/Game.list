@@ -3,12 +3,12 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryGames（内容相同，仅保留 Game）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/bb/56/84bb560c-395e-de01-128e-8bd5c1e6806b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
 # HOST: 97
-# HOST-SUFFIX: 1114
+# HOST-SUFFIX: 1117
 # URL-REGEX: 4
-# TOTAL: 1215
+# TOTAL: 1218
 # SOURCES: dlc
 
 HOST,a.ppy.sh,Game
@@ -240,6 +240,7 @@ HOST-SUFFIX,blox.com,Game
 HOST-SUFFIX,bluearchive-cn.com,Game
 HOST-SUFFIX,bluearchive.jp,Game
 HOST-SUFFIX,blz-contentstack.com,Game
+HOST-SUFFIX,blzstatic.com,Game
 HOST-SUFFIX,bohemia.net,Game
 HOST-SUFFIX,boombeach.com,Game
 HOST-SUFFIX,bowsersinsidestory.com,Game
@@ -490,6 +491,7 @@ HOST-SUFFIX,humblebundle.com,Game
 HOST-SUFFIX,hutpromos.com,Game
 HOST-SUFFIX,hycdn.cn,Game
 HOST-SUFFIX,hycdn.com,Game
+HOST-SUFFIX,hyhudong.com,Game
 HOST-SUFFIX,hypergryph.cn,Game
 HOST-SUFFIX,hypergryph.com,Game
 HOST-SUFFIX,hypergryph.com.cn,Game
@@ -593,6 +595,7 @@ HOST-SUFFIX,mail4399.com,Game
 HOST-SUFFIX,maimai.wahlap.com,Game
 HOST-SUFFIX,maindown4399.com,Game
 HOST-SUFFIX,makearmanotwar.com,Game
+HOST-SUFFIX,manjuu.com,Game
 HOST-SUFFIX,marioandluigidreamteam.com,Game
 HOST-SUFFIX,mariobroswii.com,Game
 HOST-SUFFIX,mariokart.cn,Game

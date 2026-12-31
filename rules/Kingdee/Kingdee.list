@@ -1,0 +1,24 @@
+# NAME: Kingdee
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Kingdee 相关域名规则
+# UPDATED: 2026-12-31
+# UPSTREAM: 2026-12-31
+# HOST-SUFFIX: 14
+# TOTAL: 14
+# SOURCES: dlc
+
+HOST-SUFFIX,apusic.com,Kingdee
+HOST-SUFFIX,bigdataxy.com,Kingdee
+HOST-SUFFIX,cargeer.com,Kingdee
+HOST-SUFFIX,guanyiyun.com,Kingdee
+HOST-SUFFIX,jdy.com,Kingdee
+HOST-SUFFIX,kdfpy.com,Kingdee
+HOST-SUFFIX,kdzwy.com,Kingdee
+HOST-SUFFIX,kingdee.com,Kingdee
+HOST-SUFFIX,kingdeect.com,Kingdee
+HOST-SUFFIX,kingdeepay.com,Kingdee
+HOST-SUFFIX,wojiacloud.com,Kingdee
+HOST-SUFFIX,yundeeiot.com,Kingdee
+HOST-SUFFIX,yunzhijia.com,Kingdee
+HOST-SUFFIX,zhihuiji.cn,Kingdee
