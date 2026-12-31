@@ -3,11 +3,11 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 GoogleGemini、GoogleDeepmind、BardAI（内容相同，仅保留 Gemini）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/80/0e/5b800ea1-ebf7-1965-b447-2f5657f14dc0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-0-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
-# HOST: 31
-# HOST-SUFFIX: 30
-# TOTAL: 61
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# HOST: 32
+# HOST-SUFFIX: 32
+# TOTAL: 64
 # SOURCES: dlc
 
 HOST,aicode.clients.google.com,Gemini
@@ -39,6 +39,7 @@ HOST,notebooklm-pa.googleapis.com,Gemini
 HOST,notebooklm.googleapis.com,Gemini
 HOST,proactivebackend-pa.googleapis.com,Gemini
 HOST,robinfrontend-pa.googleapis.com,Gemini
+HOST,stitch.googleapis.com,Gemini
 HOST,webchannel-alkalimakersuite-pa.clients.google.com,Gemini
 HOST,webchannel-alkalimakersuite-pa.clients6.google.com,Gemini
 HOST-SUFFIX,ai.dev,Gemini
@@ -59,6 +60,7 @@ HOST-SUFFIX,gemini.google.com,Gemini
 HOST-SUFFIX,gemini.gstatic.com,Gemini
 HOST-SUFFIX,gemma.ai,Gemini
 HOST-SUFFIX,generativeai.google,Gemini
+HOST-SUFFIX,google.ai,Gemini
 HOST-SUFFIX,jules.google,Gemini
 HOST-SUFFIX,jules.google.com,Gemini
 HOST-SUFFIX,labs.google,Gemini
@@ -70,4 +72,5 @@ HOST-SUFFIX,notebooklm.google,Gemini
 HOST-SUFFIX,notebooklm.google.com,Gemini
 HOST-SUFFIX,opal.google,Gemini
 HOST-SUFFIX,opal.google.com,Gemini
+HOST-SUFFIX,stitch.google.com,Gemini
 HOST-SUFFIX,stitch.withgoogle.com,Gemini

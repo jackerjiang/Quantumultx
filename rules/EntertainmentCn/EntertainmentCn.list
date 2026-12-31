@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国娱乐类域名
-# UPDATED: 2026-12-10
-# UPSTREAM: 2026-12-10
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # HOST: 12
-# HOST-SUFFIX: 877
+# HOST-SUFFIX: 888
 # URL-REGEX: 1
-# TOTAL: 890
+# TOTAL: 901
 # SOURCES: dlc
 
 HOST,ads3-normal-hl.zijieapi.com,EntertainmentCn
@@ -122,6 +122,12 @@ HOST-SUFFIX,ali213.net,EntertainmentCn
 HOST-SUFFIX,aligames.com,EntertainmentCn
 HOST-SUFFIX,aliwx.com.cn,EntertainmentCn
 HOST-SUFFIX,aliwx.net,EntertainmentCn
+HOST-SUFFIX,allsaints.group,EntertainmentCn
+HOST-SUFFIX,allsaints.site,EntertainmentCn
+HOST-SUFFIX,allsaints.tv,EntertainmentCn
+HOST-SUFFIX,allsaintsapp.cn,EntertainmentCn
+HOST-SUFFIX,allsaintsm.com,EntertainmentCn
+HOST-SUFFIX,allsaintsmusic.com,EntertainmentCn
 HOST-SUFFIX,amemv.cn,EntertainmentCn
 HOST-SUFFIX,amemv.com,EntertainmentCn
 HOST-SUFFIX,amemv.net,EntertainmentCn
@@ -135,6 +141,11 @@ HOST-SUFFIX,appeeres.com,EntertainmentCn
 HOST-SUFFIX,arcaea.cn,EntertainmentCn
 HOST-SUFFIX,arknights.com,EntertainmentCn
 HOST-SUFFIX,arknights.com.cn,EntertainmentCn
+HOST-SUFFIX,asofme.cn,EntertainmentCn
+HOST-SUFFIX,asofme.com,EntertainmentCn
+HOST-SUFFIX,asofone.cn,EntertainmentCn
+HOST-SUFFIX,asofone.com,EntertainmentCn
+HOST-SUFFIX,asofone.xyz,EntertainmentCn
 HOST-SUFFIX,astral-vector.com,EntertainmentCn
 HOST-SUFFIX,atianqi.com,EntertainmentCn
 HOST-SUFFIX,awemeughun.com,EntertainmentCn

@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
-# HOST: 75
-# HOST-SUFFIX: 632
-# URL-REGEX: 1
-# TOTAL: 708
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# HOST: 55
+# HOST-SUFFIX: 633
+# URL-REGEX: 2
+# TOTAL: 690
 # SOURCES: dlc
 
 HOST,amp.akamaized.net,Dev
@@ -55,26 +55,6 @@ HOST,p-events-delivery.akamaized.net,Dev
 HOST,packages.microsoft.com,Dev
 HOST,poshtestgallery.cloudapp.net,Dev
 HOST,production-copilot-host-westus.webpubsub.azure.com,Dev
-HOST,productionresultssa0.blob.core.windows.net,Dev
-HOST,productionresultssa1.blob.core.windows.net,Dev
-HOST,productionresultssa10.blob.core.windows.net,Dev
-HOST,productionresultssa11.blob.core.windows.net,Dev
-HOST,productionresultssa12.blob.core.windows.net,Dev
-HOST,productionresultssa13.blob.core.windows.net,Dev
-HOST,productionresultssa14.blob.core.windows.net,Dev
-HOST,productionresultssa15.blob.core.windows.net,Dev
-HOST,productionresultssa16.blob.core.windows.net,Dev
-HOST,productionresultssa17.blob.core.windows.net,Dev
-HOST,productionresultssa18.blob.core.windows.net,Dev
-HOST,productionresultssa19.blob.core.windows.net,Dev
-HOST,productionresultssa2.blob.core.windows.net,Dev
-HOST,productionresultssa3.blob.core.windows.net,Dev
-HOST,productionresultssa4.blob.core.windows.net,Dev
-HOST,productionresultssa5.blob.core.windows.net,Dev
-HOST,productionresultssa6.blob.core.windows.net,Dev
-HOST,productionresultssa7.blob.core.windows.net,Dev
-HOST,productionresultssa8.blob.core.windows.net,Dev
-HOST,productionresultssa9.blob.core.windows.net,Dev
 HOST,psg-int-centralus.cloudapp.net,Dev
 HOST,psg-int-eastus.cloudapp.net,Dev
 HOST,rink.hockeyapp.net,Dev
@@ -119,6 +99,7 @@ HOST-SUFFIX,artixlinux.org,Dev
 HOST-SUFFIX,askubuntu.com,Dev
 HOST-SUFFIX,atom.io,Dev
 HOST-SUFFIX,atscaleconference.com,Dev
+HOST-SUFFIX,azurecr.cn,Dev
 HOST-SUFFIX,azurecr.io,Dev
 HOST-SUFFIX,badgen.net,Dev
 HOST-SUFFIX,bintray.com,Dev
@@ -718,3 +699,4 @@ HOST-SUFFIX,zeitworld.com,Dev
 HOST-SUFFIX,ziglang.org,Dev
 HOST-SUFFIX,zsh.org,Dev
 URL-REGEX,^https?://[^/:]*.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com(?::\d+)?(?:/|$),Dev
+URL-REGEX,^https?://productionresultssa\d+\.blob\.core\.windows\.net(?::\d+)?(?:/|$),Dev

@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 CategoryGames!cn（DLC @cn 属性分类：游戏）
-# UPDATED: 2026-12-21
-# UPSTREAM: 2026-12-21
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # HOST: 95
-# HOST-SUFFIX: 806
+# HOST-SUFFIX: 807
 # URL-REGEX: 3
-# TOTAL: 904
+# TOTAL: 905
 # SOURCES: dlc
 
 HOST,a.ppy.sh,Games
@@ -733,6 +733,7 @@ HOST-SUFFIX,starcraft.com,Games
 HOST-SUFFIX,starcraft2.com,Games
 HOST-SUFFIX,starfox.com,Games
 HOST-SUFFIX,stargazer-games.com,Games
+HOST-SUFFIX,starrails.com,Games
 HOST-SUFFIX,starwarsbattlefront.com,Games
 HOST-SUFFIX,starwarsbattlefront2.com,Games
 HOST-SUFFIX,starwarsfallenorder.com,Games

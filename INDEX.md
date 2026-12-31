@@ -1,6 +1,6 @@
 # 规则索引
 
-共 1831 个规则，更新于 2026-12-28 19:00 北京时间。
+共 1836 个规则，更新于 2026-12-31 17:19 北京时间。
 
 订阅地址格式：https://raw.githubusercontent.com/jackerjiang/QuantumultX/main/rules/<名字>/<名字>.list
 
@@ -1009,6 +1009,7 @@
 - MediaRu
 - MediaRuBlocked
 - Mediachinesegroup
+- MediascopeRu
 - MedicineRu
 - Medium
 - Meduza
@@ -1328,6 +1329,7 @@
 - Rferl
 - Riot
 - Roblox
+- Roborock
 - Rockstar
 - Roku
 - Rossiyasegodnya
@@ -1482,6 +1484,7 @@
 - SuiShiChuanMei
 - Suishouji
 - Sumkoo
+- Suno
 - Supercell
 - Supersonic
 - Surflite
@@ -1634,6 +1637,7 @@
 - Urlshortner
 - Usersdrive
 - UuChat
+- V2ex
 - V2ray
 - V8
 - VISA
@@ -1761,6 +1765,7 @@
 - Xunlei
 - Xvideos
 - YYeTs
+- Yadro
 - Yahoo
 - Yandex
 - Ycombinator

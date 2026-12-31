@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Companies 相关域名规则
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # HOST: 53
-# HOST-SUFFIX: 7520
-# URL-REGEX: 6
-# TOTAL: 7579
+# HOST-SUFFIX: 7541
+# URL-REGEX: 7
+# TOTAL: 7601
 # SOURCES: dlc
 
 HOST,adobeereg.com,Companies
@@ -1234,6 +1234,7 @@ HOST-SUFFIX,azurecosmosdb.info,Companies
 HOST-SUFFIX,azurecosmosdb.net,Companies
 HOST-SUFFIX,azurecr-test.cn,Companies
 HOST-SUFFIX,azurecr.cn,Companies
+HOST-SUFFIX,azurecr.io,Companies
 HOST-SUFFIX,azuredatabricks.net,Companies
 HOST-SUFFIX,azuredevopslaunch.com,Companies
 HOST-SUFFIX,azuredigitaltwin.com,Companies
@@ -3377,6 +3378,7 @@ HOST-SUFFIX,google-analytics.com,Companies
 HOST-SUFFIX,google-syndication.com,Companies
 HOST-SUFFIX,google.ad,Companies
 HOST-SUFFIX,google.ae,Companies
+HOST-SUFFIX,google.ai,Companies
 HOST-SUFFIX,google.al,Companies
 HOST-SUFFIX,google.am,Companies
 HOST-SUFFIX,google.as,Companies
@@ -4169,6 +4171,7 @@ HOST-SUFFIX,instanttelegram.com,Companies
 HOST-SUFFIX,instaplayer.net,Companies
 HOST-SUFFIX,instastyle.tv,Companies
 HOST-SUFFIX,instgram.com,Companies
+HOST-SUFFIX,int-azure-api.net,Companies
 HOST-SUFFIX,intagram.com,Companies
 HOST-SUFFIX,intagrm.com,Companies
 HOST-SUFFIX,intc.com,Companies
@@ -5952,6 +5955,7 @@ HOST-SUFFIX,reg.cloud,Companies
 HOST-SUFFIX,reg.com,Companies
 HOST-SUFFIX,reg.ru,Companies
 HOST-SUFFIX,registeridm.com,Companies
+HOST-SUFFIX,regprivate.ru,Companies
 HOST-SUFFIX,relateiq.com,Companies
 HOST-SUFFIX,renderingtoolkit.org,Companies
 HOST-SUFFIX,renovacionoffice.com,Companies
@@ -6397,6 +6401,8 @@ HOST-SUFFIX,summitceo.ru,Companies
 HOST-SUFFIX,sun.com,Companies
 HOST-SUFFIX,sundanceignite2016.com,Companies
 HOST-SUFFIX,sundayready.com,Companies
+HOST-SUFFIX,suno.ai,Companies
+HOST-SUFFIX,suno.com,Companies
 HOST-SUFFIX,supersrv.de,Companies
 HOST-SUFFIX,support-uber.com,Companies
 HOST-SUFFIX,supportfacebook.com,Companies
@@ -6964,6 +6970,7 @@ HOST-SUFFIX,wifi-mx.com,Companies
 HOST-SUFFIX,wifiman.com,Companies
 HOST-SUFFIX,windows,Companies
 HOST-SUFFIX,windows-int.net,Companies
+HOST-SUFFIX,windows-ppe.net,Companies
 HOST-SUFFIX,windows.com,Companies
 HOST-SUFFIX,windows.net,Companies
 HOST-SUFFIX,windows.nl,Companies
@@ -7414,11 +7421,16 @@ HOST-SUFFIX,youtube.co.hu,Companies
 HOST-SUFFIX,youtube.co.id,Companies
 HOST-SUFFIX,youtube.co.il,Companies
 HOST-SUFFIX,youtube.co.in,Companies
+HOST-SUFFIX,youtube.co.it,Companies
 HOST-SUFFIX,youtube.co.jp,Companies
 HOST-SUFFIX,youtube.co.ke,Companies
 HOST-SUFFIX,youtube.co.kr,Companies
 HOST-SUFFIX,youtube.co.ma,Companies
+HOST-SUFFIX,youtube.co.me,Companies
+HOST-SUFFIX,youtube.co.ni,Companies
+HOST-SUFFIX,youtube.co.nl,Companies
 HOST-SUFFIX,youtube.co.nz,Companies
+HOST-SUFFIX,youtube.co.rs,Companies
 HOST-SUFFIX,youtube.co.th,Companies
 HOST-SUFFIX,youtube.co.tz,Companies
 HOST-SUFFIX,youtube.co.ug,Companies
@@ -7436,6 +7448,7 @@ HOST-SUFFIX,youtube.com.bo,Companies
 HOST-SUFFIX,youtube.com.br,Companies
 HOST-SUFFIX,youtube.com.by,Companies
 HOST-SUFFIX,youtube.com.co,Companies
+HOST-SUFFIX,youtube.com.cy,Companies
 HOST-SUFFIX,youtube.com.do,Companies
 HOST-SUFFIX,youtube.com.ec,Companies
 HOST-SUFFIX,youtube.com.ee,Companies
@@ -7449,6 +7462,7 @@ HOST-SUFFIX,youtube.com.hn,Companies
 HOST-SUFFIX,youtube.com.hr,Companies
 HOST-SUFFIX,youtube.com.jm,Companies
 HOST-SUFFIX,youtube.com.jo,Companies
+HOST-SUFFIX,youtube.com.kh,Companies
 HOST-SUFFIX,youtube.com.kw,Companies
 HOST-SUFFIX,youtube.com.lb,Companies
 HOST-SUFFIX,youtube.com.lv,Companies
@@ -7481,6 +7495,7 @@ HOST-SUFFIX,youtube.cr,Companies
 HOST-SUFFIX,youtube.cz,Companies
 HOST-SUFFIX,youtube.de,Companies
 HOST-SUFFIX,youtube.dk,Companies
+HOST-SUFFIX,youtube.ec,Companies
 HOST-SUFFIX,youtube.ee,Companies
 HOST-SUFFIX,youtube.es,Companies
 HOST-SUFFIX,youtube.fi,Companies
@@ -7489,8 +7504,10 @@ HOST-SUFFIX,youtube.ge,Companies
 HOST-SUFFIX,youtube.gr,Companies
 HOST-SUFFIX,youtube.gt,Companies
 HOST-SUFFIX,youtube.hk,Companies
+HOST-SUFFIX,youtube.hn,Companies
 HOST-SUFFIX,youtube.hr,Companies
 HOST-SUFFIX,youtube.hu,Companies
+HOST-SUFFIX,youtube.id,Companies
 HOST-SUFFIX,youtube.ie,Companies
 HOST-SUFFIX,youtube.in,Companies
 HOST-SUFFIX,youtube.iq,Companies
@@ -7501,6 +7518,7 @@ HOST-SUFFIX,youtube.jp,Companies
 HOST-SUFFIX,youtube.kr,Companies
 HOST-SUFFIX,youtube.kz,Companies
 HOST-SUFFIX,youtube.la,Companies
+HOST-SUFFIX,youtube.li,Companies
 HOST-SUFFIX,youtube.lk,Companies
 HOST-SUFFIX,youtube.lt,Companies
 HOST-SUFFIX,youtube.lu,Companies
@@ -7542,6 +7560,7 @@ HOST-SUFFIX,youtube.ua,Companies
 HOST-SUFFIX,youtube.ug,Companies
 HOST-SUFFIX,youtube.uy,Companies
 HOST-SUFFIX,youtube.vn,Companies
+HOST-SUFFIX,youtubebrandcast.com,Companies
 HOST-SUFFIX,youtubecisco.com,Companies
 HOST-SUFFIX,youtubeeducation.com,Companies
 HOST-SUFFIX,youtubefanfest.com,Companies
@@ -7554,6 +7573,8 @@ HOST-SUFFIX,youtubego.id,Companies
 HOST-SUFFIX,youtubego.in,Companies
 HOST-SUFFIX,youtubekids.com,Companies
 HOST-SUFFIX,youtubemobilesupport.com,Companies
+HOST-SUFFIX,youtubemusic.com,Companies
+HOST-SUFFIX,youtubetv.com,Companies
 HOST-SUFFIX,ypncdn.com,Companies
 HOST-SUFFIX,yt.be,Companies
 HOST-SUFFIX,ytimg.com,Companies
@@ -7587,5 +7608,6 @@ URL-REGEX,^https?://[^/:]*.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)(?::\d+)?(?
 URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),Companies
 URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),Companies
 URL-REGEX,^https?://ewcdn[0-9]+\.nowe\.com(?::\d+)?(?:/|$),Companies
+URL-REGEX,^https?://productionresultssa\d+\.blob\.core\.windows\.net(?::\d+)?(?:/|$),Companies
 URL-REGEX,^https?://r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com(?::\d+)?(?:/|$),Companies
 URL-REGEX,^https?://r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com(?::\d+)?(?:/|$),Companies

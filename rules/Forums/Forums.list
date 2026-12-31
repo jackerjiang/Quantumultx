@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 论坛类域名
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # HOST: 2
-# HOST-SUFFIX: 111
-# TOTAL: 113
+# HOST-SUFFIX: 112
+# TOTAL: 114
 # SOURCES: dlc
 
 HOST,bbs.boingboing.net,Forums
@@ -117,6 +117,7 @@ HOST-SUFFIX,soyjak.st,Forums
 HOST-SUFFIX,spacebattles.com,Forums
 HOST-SUFFIX,v2ex.co,Forums
 HOST-SUFFIX,v2ex.com,Forums
+HOST-SUFFIX,v2ex.pro,Forums
 HOST-SUFFIX,xda-cdn.com,Forums
 HOST-SUFFIX,xda-developers.com,Forums
 HOST-SUFFIX,xdaforums.com,Forums

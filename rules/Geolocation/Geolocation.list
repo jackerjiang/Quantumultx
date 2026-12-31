@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # HOST: 139
-# HOST-SUFFIX: 24164
-# URL-REGEX: 157
-# TOTAL: 24460
+# HOST-SUFFIX: 24189
+# URL-REGEX: 158
+# TOTAL: 24486
 # SOURCES: dlc
 
 HOST,1password.drift.click,Geolocation
@@ -1451,6 +1451,7 @@ HOST-SUFFIX,alienware.ro,Geolocation
 HOST-SUFFIX,alienware.se,Geolocation
 HOST-SUFFIX,alienware.us,Geolocation
 HOST-SUFFIX,alive-project.com,Geolocation
+HOST-SUFFIX,alive.bar,Geolocation
 HOST-SUFFIX,aliveipc.com,Geolocation
 HOST-SUFFIX,aliveitsm.com,Geolocation
 HOST-SUFFIX,aliveprofiler.com,Geolocation
@@ -9647,6 +9648,7 @@ HOST-SUFFIX,google-analytics.com,Geolocation
 HOST-SUFFIX,google-syndication.com,Geolocation
 HOST-SUFFIX,google.ad,Geolocation
 HOST-SUFFIX,google.ae,Geolocation
+HOST-SUFFIX,google.ai,Geolocation
 HOST-SUFFIX,google.al,Geolocation
 HOST-SUFFIX,google.am,Geolocation
 HOST-SUFFIX,google.as,Geolocation
@@ -11645,6 +11647,7 @@ HOST-SUFFIX,instawank.com,Geolocation
 HOST-SUFFIX,instgram.com,Geolocation
 HOST-SUFFIX,instituteofwar.org,Geolocation
 HOST-SUFFIX,insuyo.xyz,Geolocation
+HOST-SUFFIX,int-azure-api.net,Geolocation
 HOST-SUFFIX,intagram.com,Geolocation
 HOST-SUFFIX,intagrm.com,Geolocation
 HOST-SUFFIX,intc.com,Geolocation
@@ -15180,6 +15183,7 @@ HOST-SUFFIX,namemybeats.com,Geolocation
 HOST-SUFFIX,namethatporn.com,Geolocation
 HOST-SUFFIX,namethatpornad.com,Geolocation
 HOST-SUFFIX,nan-net.com,Geolocation
+HOST-SUFFIX,nano.org,Geolocation
 HOST-SUFFIX,nantobank.co.jp,Geolocation
 HOST-SUFFIX,naoconto.com,Geolocation
 HOST-SUFFIX,napiszex.com,Geolocation
@@ -18193,6 +18197,7 @@ HOST-SUFFIX,regex101.com,Geolocation
 HOST-SUFFIX,regiongold.com,Geolocation
 HOST-SUFFIX,registerhulu.com,Geolocation
 HOST-SUFFIX,registeridm.com,Geolocation
+HOST-SUFFIX,regprivate.ru,Geolocation
 HOST-SUFFIX,reiporno.com,Geolocation
 HOST-SUFFIX,relateiq.com,Geolocation
 HOST-SUFFIX,remirepo.net,Geolocation
@@ -19909,6 +19914,7 @@ HOST-SUFFIX,starlink.com,Geolocation
 HOST-SUFFIX,starott.com,Geolocation
 HOST-SUFFIX,starp2p.com,Geolocation
 HOST-SUFFIX,starplus.com,Geolocation
+HOST-SUFFIX,starrails.com,Geolocation
 HOST-SUFFIX,starship-ent.com,Geolocation
 HOST-SUFFIX,starsze.icu,Geolocation
 HOST-SUFFIX,start.com,Geolocation
@@ -19978,6 +19984,7 @@ HOST-SUFFIX,steamygamer.com,Geolocation
 HOST-SUFFIX,steelbrick.com,Geolocation
 HOST-SUFFIX,steemit.com,Geolocation
 HOST-SUFFIX,steezylist.com,Geolocation
+HOST-SUFFIX,stel.com,Geolocation
 HOST-SUFFIX,stellasora.global,Geolocation
 HOST-SUFFIX,stellasora.jp,Geolocation
 HOST-SUFFIX,stepdaughter.love,Geolocation
@@ -21424,6 +21431,7 @@ HOST-SUFFIX,usocial.pro,Geolocation
 HOST-SUFFIX,usvimosquito.com,Geolocation
 HOST-SUFFIX,usvimosquitoproject.com,Geolocation
 HOST-SUFFIX,utdstc.com,Geolocation
+HOST-SUFFIX,utopia.cool,Geolocation
 HOST-SUFFIX,uug22.com,Geolocation
 HOST-SUFFIX,uug23.com,Geolocation
 HOST-SUFFIX,uug25.com,Geolocation
@@ -21464,6 +21472,7 @@ HOST-SUFFIX,v0.com,Geolocation
 HOST-SUFFIX,v0.dev,Geolocation
 HOST-SUFFIX,v2ex.co,Geolocation
 HOST-SUFFIX,v2ex.com,Geolocation
+HOST-SUFFIX,v2ex.pro,Geolocation
 HOST-SUFFIX,v2fly.org,Geolocation
 HOST-SUFFIX,v2ph.com,Geolocation
 HOST-SUFFIX,v2ray.com,Geolocation
@@ -22102,6 +22111,7 @@ HOST-SUFFIX,vmwsalesrewards.com,Geolocation
 HOST-SUFFIX,vmwservices.com,Geolocation
 HOST-SUFFIX,vmwxw.com,Geolocation
 HOST-SUFFIX,vnanchoi.ca,Geolocation
+HOST-SUFFIX,vneshtbank.ru,Geolocation
 HOST-SUFFIX,vnware.net,Geolocation
 HOST-SUFFIX,voa.gov,Geolocation
 HOST-SUFFIX,voaafaanoromoo.com,Geolocation
@@ -22764,6 +22774,7 @@ HOST-SUFFIX,willyporn.com,Geolocation
 HOST-SUFFIX,wimpmusic.com,Geolocation
 HOST-SUFFIX,windows,Geolocation
 HOST-SUFFIX,windows-int.net,Geolocation
+HOST-SUFFIX,windows-ppe.net,Geolocation
 HOST-SUFFIX,windows.com,Geolocation
 HOST-SUFFIX,windows.net,Geolocation
 HOST-SUFFIX,windows.nl,Geolocation
@@ -23958,11 +23969,16 @@ HOST-SUFFIX,youtube.co.hu,Geolocation
 HOST-SUFFIX,youtube.co.id,Geolocation
 HOST-SUFFIX,youtube.co.il,Geolocation
 HOST-SUFFIX,youtube.co.in,Geolocation
+HOST-SUFFIX,youtube.co.it,Geolocation
 HOST-SUFFIX,youtube.co.jp,Geolocation
 HOST-SUFFIX,youtube.co.ke,Geolocation
 HOST-SUFFIX,youtube.co.kr,Geolocation
 HOST-SUFFIX,youtube.co.ma,Geolocation
+HOST-SUFFIX,youtube.co.me,Geolocation
+HOST-SUFFIX,youtube.co.ni,Geolocation
+HOST-SUFFIX,youtube.co.nl,Geolocation
 HOST-SUFFIX,youtube.co.nz,Geolocation
+HOST-SUFFIX,youtube.co.rs,Geolocation
 HOST-SUFFIX,youtube.co.th,Geolocation
 HOST-SUFFIX,youtube.co.tz,Geolocation
 HOST-SUFFIX,youtube.co.ug,Geolocation
@@ -23980,6 +23996,7 @@ HOST-SUFFIX,youtube.com.bo,Geolocation
 HOST-SUFFIX,youtube.com.br,Geolocation
 HOST-SUFFIX,youtube.com.by,Geolocation
 HOST-SUFFIX,youtube.com.co,Geolocation
+HOST-SUFFIX,youtube.com.cy,Geolocation
 HOST-SUFFIX,youtube.com.do,Geolocation
 HOST-SUFFIX,youtube.com.ec,Geolocation
 HOST-SUFFIX,youtube.com.ee,Geolocation
@@ -23993,6 +24010,7 @@ HOST-SUFFIX,youtube.com.hn,Geolocation
 HOST-SUFFIX,youtube.com.hr,Geolocation
 HOST-SUFFIX,youtube.com.jm,Geolocation
 HOST-SUFFIX,youtube.com.jo,Geolocation
+HOST-SUFFIX,youtube.com.kh,Geolocation
 HOST-SUFFIX,youtube.com.kw,Geolocation
 HOST-SUFFIX,youtube.com.lb,Geolocation
 HOST-SUFFIX,youtube.com.lv,Geolocation
@@ -24025,6 +24043,7 @@ HOST-SUFFIX,youtube.cr,Geolocation
 HOST-SUFFIX,youtube.cz,Geolocation
 HOST-SUFFIX,youtube.de,Geolocation
 HOST-SUFFIX,youtube.dk,Geolocation
+HOST-SUFFIX,youtube.ec,Geolocation
 HOST-SUFFIX,youtube.ee,Geolocation
 HOST-SUFFIX,youtube.es,Geolocation
 HOST-SUFFIX,youtube.fi,Geolocation
@@ -24033,8 +24052,10 @@ HOST-SUFFIX,youtube.ge,Geolocation
 HOST-SUFFIX,youtube.gr,Geolocation
 HOST-SUFFIX,youtube.gt,Geolocation
 HOST-SUFFIX,youtube.hk,Geolocation
+HOST-SUFFIX,youtube.hn,Geolocation
 HOST-SUFFIX,youtube.hr,Geolocation
 HOST-SUFFIX,youtube.hu,Geolocation
+HOST-SUFFIX,youtube.id,Geolocation
 HOST-SUFFIX,youtube.ie,Geolocation
 HOST-SUFFIX,youtube.in,Geolocation
 HOST-SUFFIX,youtube.iq,Geolocation
@@ -24045,6 +24066,7 @@ HOST-SUFFIX,youtube.jp,Geolocation
 HOST-SUFFIX,youtube.kr,Geolocation
 HOST-SUFFIX,youtube.kz,Geolocation
 HOST-SUFFIX,youtube.la,Geolocation
+HOST-SUFFIX,youtube.li,Geolocation
 HOST-SUFFIX,youtube.lk,Geolocation
 HOST-SUFFIX,youtube.lt,Geolocation
 HOST-SUFFIX,youtube.lu,Geolocation
@@ -24086,6 +24108,7 @@ HOST-SUFFIX,youtube.ua,Geolocation
 HOST-SUFFIX,youtube.ug,Geolocation
 HOST-SUFFIX,youtube.uy,Geolocation
 HOST-SUFFIX,youtube.vn,Geolocation
+HOST-SUFFIX,youtubebrandcast.com,Geolocation
 HOST-SUFFIX,youtubecisco.com,Geolocation
 HOST-SUFFIX,youtubeeducation.com,Geolocation
 HOST-SUFFIX,youtubefanfest.com,Geolocation
@@ -24098,6 +24121,8 @@ HOST-SUFFIX,youtubego.id,Geolocation
 HOST-SUFFIX,youtubego.in,Geolocation
 HOST-SUFFIX,youtubekids.com,Geolocation
 HOST-SUFFIX,youtubemobilesupport.com,Geolocation
+HOST-SUFFIX,youtubemusic.com,Geolocation
+HOST-SUFFIX,youtubetv.com,Geolocation
 HOST-SUFFIX,youwuss.com,Geolocation
 HOST-SUFFIX,youx.xxx,Geolocation
 HOST-SUFFIX,youyu.services,Geolocation
@@ -24468,5 +24493,6 @@ URL-REGEX,^https?://epicgames-download\d-\d+\.file\.myqcloud\.com(?::\d+)?(?:/|$
 URL-REGEX,^https?://epicgames-download\d\.akamaized\.net(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://ewcdn[0-9]+\.nowe\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://hses[1-7]?\.akamaized\.net(?::\d+)?(?:/|$),Geolocation
+URL-REGEX,^https?://productionresultssa\d+\.blob\.core\.windows\.net(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.googlevideo\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://r+[0-9]+(---|\.)sn-(2x3|ni5|j5o)\w{5}\.xn--ngstr-lra8j\.com(?::\d+)?(?:/|$),Geolocation

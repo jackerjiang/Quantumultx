@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名与 IP 规则（不含流媒体）
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # HOST: 6
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 108286
+# HOST-SUFFIX: 108304
 # HOST-WILDCARD: 1
 # IP-CIDR: 8014
 # IP6-CIDR: 7206
 # URL-REGEX: 3
 # USER-AGENT: 27
-# TOTAL: 123548
+# TOTAL: 123566
 # SOURCES: acl4ssr, dlc, fork, geoip, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 
 HOST,api.blipsandchitz.me,ChinaMaxNoMedia
@@ -10536,6 +10536,10 @@ HOST-SUFFIX,allptt.com,ChinaMaxNoMedia
 HOST-SUFFIX,allrace.com,ChinaMaxNoMedia
 HOST-SUFFIX,allred.vip,ChinaMaxNoMedia
 HOST-SUFFIX,allsafeip.com,ChinaMaxNoMedia
+HOST-SUFFIX,allsaints.group,ChinaMaxNoMedia
+HOST-SUFFIX,allsaints.site,ChinaMaxNoMedia
+HOST-SUFFIX,allsaints.tv,ChinaMaxNoMedia
+HOST-SUFFIX,allsaintsm.com,ChinaMaxNoMedia
 HOST-SUFFIX,allsaintsmusic.com,ChinaMaxNoMedia
 HOST-SUFFIX,allschool.com,ChinaMaxNoMedia
 HOST-SUFFIX,allschoolcdn.com,ChinaMaxNoMedia
@@ -11779,6 +11783,9 @@ HOST-SUFFIX,aso100.com,ChinaMaxNoMedia
 HOST-SUFFIX,aso114.com,ChinaMaxNoMedia
 HOST-SUFFIX,aso120.com,ChinaMaxNoMedia
 HOST-SUFFIX,asoasm.com,ChinaMaxNoMedia
+HOST-SUFFIX,asofme.com,ChinaMaxNoMedia
+HOST-SUFFIX,asofone.com,ChinaMaxNoMedia
+HOST-SUFFIX,asofone.xyz,ChinaMaxNoMedia
 HOST-SUFFIX,asosde.com,ChinaMaxNoMedia
 HOST-SUFFIX,asosoaiid.com,ChinaMaxNoMedia
 HOST-SUFFIX,asp168.com,ChinaMaxNoMedia
@@ -12648,6 +12655,7 @@ HOST-SUFFIX,baiduwebgame.com,ChinaMaxNoMedia
 HOST-SUFFIX,baiduxiaodai.com,ChinaMaxNoMedia
 HOST-SUFFIX,baiduxiaoshuo.com,ChinaMaxNoMedia
 HOST-SUFFIX,baiduyangguang.org,ChinaMaxNoMedia
+HOST-SUFFIX,baiduyijian.com,ChinaMaxNoMedia
 HOST-SUFFIX,baiduyun.com,ChinaMaxNoMedia
 HOST-SUFFIX,baiduyun.wiki,ChinaMaxNoMedia
 HOST-SUFFIX,baiduyuncdn.com,ChinaMaxNoMedia
@@ -17992,6 +18000,7 @@ HOST-SUFFIX,cddq120.com,ChinaMaxNoMedia
 HOST-SUFFIX,cddscj.com,ChinaMaxNoMedia
 HOST-SUFFIX,cddsgk.com,ChinaMaxNoMedia
 HOST-SUFFIX,cddwlkj.com,ChinaMaxNoMedia
+HOST-SUFFIX,cddyjy.com,ChinaMaxNoMedia
 HOST-SUFFIX,cdeaa.com,ChinaMaxNoMedia
 HOST-SUFFIX,cdedu.com,ChinaMaxNoMedia
 HOST-SUFFIX,cdeledu.com,ChinaMaxNoMedia
@@ -18726,6 +18735,7 @@ HOST-SUFFIX,cgreentown.com,ChinaMaxNoMedia
 HOST-SUFFIX,cgris.net,ChinaMaxNoMedia
 HOST-SUFFIX,cgrpark.com,ChinaMaxNoMedia
 HOST-SUFFIX,cgrzzl.com,ChinaMaxNoMedia
+HOST-SUFFIX,cgsan.com,ChinaMaxNoMedia
 HOST-SUFFIX,cgsec.com,ChinaMaxNoMedia
 HOST-SUFFIX,cgsfusion.com,ChinaMaxNoMedia
 HOST-SUFFIX,cgsoft.net,ChinaMaxNoMedia
@@ -25166,6 +25176,7 @@ HOST-SUFFIX,cyrx.com,ChinaMaxNoMedia
 HOST-SUFFIX,cys.world,ChinaMaxNoMedia
 HOST-SUFFIX,cysq.com,ChinaMaxNoMedia
 HOST-SUFFIX,cystool.com,ChinaMaxNoMedia
+HOST-SUFFIX,cysuo.com,ChinaMaxNoMedia
 HOST-SUFFIX,cyswkj.com,ChinaMaxNoMedia
 HOST-SUFFIX,cyswxa.com,ChinaMaxNoMedia
 HOST-SUFFIX,cysy-cn.com,ChinaMaxNoMedia
@@ -28326,6 +28337,7 @@ HOST-SUFFIX,doubaninfo.com,ChinaMaxNoMedia
 HOST-SUFFIX,doubanio.com,ChinaMaxNoMedia
 HOST-SUFFIX,doubao-dev.com,ChinaMaxNoMedia
 HOST-SUFFIX,doubao.com,ChinaMaxNoMedia
+HOST-SUFFIX,doubao.link,ChinaMaxNoMedia
 HOST-SUFFIX,doubaoapps.com,ChinaMaxNoMedia
 HOST-SUFFIX,doubaocdn.com,ChinaMaxNoMedia
 HOST-SUFFIX,doubaozhidao.com,ChinaMaxNoMedia
@@ -55102,6 +55114,7 @@ HOST-SUFFIX,kdcloud.com,ChinaMaxNoMedia
 HOST-SUFFIX,kdclub.net,ChinaMaxNoMedia
 HOST-SUFFIX,kdcnu.com,ChinaMaxNoMedia
 HOST-SUFFIX,kdf.ink,ChinaMaxNoMedia
+HOST-SUFFIX,kdgalaxy.com,ChinaMaxNoMedia
 HOST-SUFFIX,kdgcsoft.com,ChinaMaxNoMedia
 HOST-SUFFIX,kdhaf.com,ChinaMaxNoMedia
 HOST-SUFFIX,kdhj-edu.net,ChinaMaxNoMedia
@@ -59852,6 +59865,7 @@ HOST-SUFFIX,loushi.com,ChinaMaxNoMedia
 HOST-SUFFIX,lousj.com,ChinaMaxNoMedia
 HOST-SUFFIX,lousw.com,ChinaMaxNoMedia
 HOST-SUFFIX,louyue.com,ChinaMaxNoMedia
+HOST-SUFFIX,lovart.ai,ChinaMaxNoMedia
 HOST-SUFFIX,lovcuty.com,ChinaMaxNoMedia
 HOST-SUFFIX,love-freedom.com,ChinaMaxNoMedia
 HOST-SUFFIX,love-math-edu.com,ChinaMaxNoMedia
@@ -62477,6 +62491,7 @@ HOST-SUFFIX,mengsang.com,ChinaMaxNoMedia
 HOST-SUFFIX,mengso.com,ChinaMaxNoMedia
 HOST-SUFFIX,mengte.online,ChinaMaxNoMedia
 HOST-SUFFIX,mengtian.com,ChinaMaxNoMedia
+HOST-SUFFIX,mengtuoshi.wang,ChinaMaxNoMedia
 HOST-SUFFIX,mengxiang.com,ChinaMaxNoMedia
 HOST-SUFFIX,mengxiangeka.com,ChinaMaxNoMedia
 HOST-SUFFIX,mengxintianxia.com,ChinaMaxNoMedia
@@ -71631,6 +71646,7 @@ HOST-SUFFIX,qianwa.com,ChinaMaxNoMedia
 HOST-SUFFIX,qianwanku.com,ChinaMaxNoMedia
 HOST-SUFFIX,qianwen.com,ChinaMaxNoMedia
 HOST-SUFFIX,qianwenai.com,ChinaMaxNoMedia
+HOST-SUFFIX,qianwenaiapi.com,ChinaMaxNoMedia
 HOST-SUFFIX,qianxiangbank.com,ChinaMaxNoMedia
 HOST-SUFFIX,qianxibj.net,ChinaMaxNoMedia
 HOST-SUFFIX,qianximiye.com,ChinaMaxNoMedia
@@ -72548,6 +72564,7 @@ HOST-SUFFIX,qq.do,ChinaMaxNoMedia
 HOST-SUFFIX,qq.md,ChinaMaxNoMedia
 HOST-SUFFIX,qq.net,ChinaMaxNoMedia
 HOST-SUFFIX,qq.travel,ChinaMaxNoMedia
+HOST-SUFFIX,qq.wang,ChinaMaxNoMedia
 HOST-SUFFIX,qq.zone,ChinaMaxNoMedia
 HOST-SUFFIX,qq11999.com,ChinaMaxNoMedia
 HOST-SUFFIX,qq123.xin,ChinaMaxNoMedia
@@ -85021,6 +85038,7 @@ HOST-SUFFIX,tencentcloudga030.net,ChinaMaxNoMedia
 HOST-SUFFIX,tencentcloudipv6.com,ChinaMaxNoMedia
 HOST-SUFFIX,tencentcloudlab.com,ChinaMaxNoMedia
 HOST-SUFFIX,tencentcloudlive.com,ChinaMaxNoMedia
+HOST-SUFFIX,tencentcloudmaas.com,ChinaMaxNoMedia
 HOST-SUFFIX,tencentcloudmarket.com,ChinaMaxNoMedia
 HOST-SUFFIX,tencentcloudmq.com,ChinaMaxNoMedia
 HOST-SUFFIX,tencentcloudns.com,ChinaMaxNoMedia
@@ -87999,6 +88017,7 @@ HOST-SUFFIX,txgirl1.com,ChinaMaxNoMedia
 HOST-SUFFIX,txgirl2.com,ChinaMaxNoMedia
 HOST-SUFFIX,txhttpdns.net,ChinaMaxNoMedia
 HOST-SUFFIX,txhy1699.com,ChinaMaxNoMedia
+HOST-SUFFIX,txidc.wang,ChinaMaxNoMedia
 HOST-SUFFIX,txie.club,ChinaMaxNoMedia
 HOST-SUFFIX,txitech.com,ChinaMaxNoMedia
 HOST-SUFFIX,txjhqh.com,ChinaMaxNoMedia
@@ -90684,7 +90703,6 @@ HOST-SUFFIX,wanfucc.com,ChinaMaxNoMedia
 HOST-SUFFIX,wanfudaluye.com,ChinaMaxNoMedia
 HOST-SUFFIX,wanfukang.cc,ChinaMaxNoMedia
 HOST-SUFFIX,wanfuqianqiu.com,ChinaMaxNoMedia
-HOST-SUFFIX,wang,ChinaMaxNoMedia
 HOST-SUFFIX,wang-li.com,ChinaMaxNoMedia
 HOST-SUFFIX,wang-nan.com,ChinaMaxNoMedia
 HOST-SUFFIX,wang-russell.cc,ChinaMaxNoMedia

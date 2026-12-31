@@ -2,14 +2,16 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯论坛类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-19
-# HOST-SUFFIX: 11
-# TOTAL: 11
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# HOST-SUFFIX: 13
+# TOTAL: 13
 # SOURCES: dlc
 
 HOST-SUFFIX,dtf.ru,ForumsRu
 HOST-SUFFIX,joyreactor.cc,ForumsRu
+HOST-SUFFIX,li.ru,ForumsRu
+HOST-SUFFIX,liveinternet.ru,ForumsRu
 HOST-SUFFIX,opennet.dev,ForumsRu
 HOST-SUFFIX,opennet.ru,ForumsRu
 HOST-SUFFIX,pikabu.ru,ForumsRu

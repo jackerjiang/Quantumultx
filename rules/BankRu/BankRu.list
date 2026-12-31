@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯银行类域名
-# UPDATED: 2026-12-15
-# UPSTREAM: 2026-12-15
-# HOST-SUFFIX: 357
-# TOTAL: 357
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# HOST-SUFFIX: 358
+# TOTAL: 358
 # SOURCES: dlc
 
 HOST-SUFFIX,2w.ru,BankRu
@@ -340,6 +340,7 @@ HOST-SUFFIX,venets-bank.ru,BankRu
 HOST-SUFFIX,vfbank.ru,BankRu
 HOST-SUFFIX,vlb100.ru,BankRu
 HOST-SUFFIX,vlbb.ru,BankRu
+HOST-SUFFIX,vneshtbank.ru,BankRu
 HOST-SUFFIX,vtb-direct.com,BankRu
 HOST-SUFFIX,vtb-grants.fut.ru,BankRu
 HOST-SUFFIX,vtb.com,BankRu

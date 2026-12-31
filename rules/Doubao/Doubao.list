@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Doubao 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-01
-# HOST-SUFFIX: 33
-# TOTAL: 33
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# HOST-SUFFIX: 34
+# TOTAL: 34
 # SOURCES: dlc
 
 HOST-SUFFIX,api-building.fun,Doubao
@@ -30,6 +30,7 @@ HOST-SUFFIX,cozetest3.cn,Doubao
 HOST-SUFFIX,dbbuilding.fun,Doubao
 HOST-SUFFIX,doubao-dev.com,Doubao
 HOST-SUFFIX,doubao.com,Doubao
+HOST-SUFFIX,doubao.link,Doubao
 HOST-SUFFIX,doubaoapps.com,Doubao
 HOST-SUFFIX,doubaocdn.com,Doubao
 HOST-SUFFIX,hi-butterfly.cn,Doubao

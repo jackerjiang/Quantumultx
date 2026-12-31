@@ -2,12 +2,13 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: REG.RU域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-06-14
-# HOST-SUFFIX: 3
-# TOTAL: 3
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# HOST-SUFFIX: 4
+# TOTAL: 4
 # SOURCES: dlc
 
 HOST-SUFFIX,reg.cloud,Regru
 HOST-SUFFIX,reg.com,Regru
 HOST-SUFFIX,reg.ru,Regru
+HOST-SUFFIX,regprivate.ru,Regru

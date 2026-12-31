@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Qcloud 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-04
-# HOST-SUFFIX: 287
-# TOTAL: 287
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# HOST-SUFFIX: 289
+# TOTAL: 289
 # SOURCES: dlc
 
 HOST-SUFFIX,acctdns.com,Qcloud
@@ -234,6 +234,7 @@ HOST-SUFFIX,tencentcloud-aiot.com,Qcloud
 HOST-SUFFIX,tencentcloudapi.com,Qcloud
 HOST-SUFFIX,tencentcloudclub.com,Qcloud
 HOST-SUFFIX,tencentcloudcr.com,Qcloud
+HOST-SUFFIX,tencentcloudmaas.com,Qcloud
 HOST-SUFFIX,tencentcloudmarket.com,Qcloud
 HOST-SUFFIX,tencentcloudns.com,Qcloud
 HOST-SUFFIX,tencentcloudsec.com,Qcloud
@@ -252,6 +253,7 @@ HOST-SUFFIX,tencenteiam.com,Qcloud
 HOST-SUFFIX,tencentelasticsearch.com,Qcloud
 HOST-SUFFIX,tencentid.com,Qcloud
 HOST-SUFFIX,tencentidentity.com,Qcloud
+HOST-SUFFIX,tencentmaas.com,Qcloud
 HOST-SUFFIX,tencentproxy.com,Qcloud
 HOST-SUFFIX,tencentrio.com,Qcloud
 HOST-SUFFIX,tencenttid.com,Qcloud

@@ -1,0 +1,21 @@
+# NAME: Roborock
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Roborock 相关域名规则
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# HOST-SUFFIX: 11
+# TOTAL: 11
+# SOURCES: dlc
+
+HOST-SUFFIX,roborock.cn,Roborock
+HOST-SUFFIX,roborock.com,Roborock
+HOST-SUFFIX,roborock.com.ru,Roborock
+HOST-SUFFIX,roborock.com.tw,Roborock
+HOST-SUFFIX,roborock.com.ua,Roborock
+HOST-SUFFIX,roborock.jp,Roborock
+HOST-SUFFIX,roborock.sg,Roborock
+HOST-SUFFIX,roborock.tw,Roborock
+HOST-SUFFIX,rockrobo.cn,Roborock
+HOST-SUFFIX,rockrobo.com,Roborock
+HOST-SUFFIX,rockrobo.net,Roborock

@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Finance 相关域名规则
-# UPDATED: 2026-12-20
-# UPSTREAM: 2026-12-20
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
 # HOST: 3
-# HOST-SUFFIX: 1269
-# TOTAL: 1272
+# HOST-SUFFIX: 1270
+# TOTAL: 1273
 # SOURCES: dlc
 
 HOST,standchartbank.sc.omtrdc.net,Finance
@@ -1231,6 +1231,7 @@ HOST-SUFFIX,visasoutheasteurope.com,Finance
 HOST-SUFFIX,visb.org,Finance
 HOST-SUFFIX,vlb100.ru,Finance
 HOST-SUFFIX,vlbb.ru,Finance
+HOST-SUFFIX,vneshtbank.ru,Finance
 HOST-SUFFIX,vtb-direct.com,Finance
 HOST-SUFFIX,vtb-grants.fut.ru,Finance
 HOST-SUFFIX,vtb.com,Finance

@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 Cryptocurrency 与 CategoryCryptocurrency（加密货币分类）
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # HOST: 9
 # HOST-KEYWORD: 4
-# HOST-SUFFIX: 408
-# TOTAL: 421
+# HOST-SUFFIX: 409
+# TOTAL: 422
 # SOURCES: acl4ssr, dlc, fork, quixoticheart
 
 HOST,bybit-exchange.github.io,Crypto
@@ -313,6 +313,7 @@ HOST-SUFFIX,mexcsensors.com,Crypto
 HOST-SUFFIX,mocortech.com,Crypto
 HOST-SUFFIX,myetherwallet.com,Crypto
 HOST-SUFFIX,mytokenapi.com,Crypto
+HOST-SUFFIX,nano.org,Crypto
 HOST-SUFFIX,nansen.ai,Crypto
 HOST-SUFFIX,nexo.com,Crypto
 HOST-SUFFIX,nexo.io,Crypto

@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: CnExpat 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-12-01
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # HOST: 9
-# HOST-SUFFIX: 374
-# TOTAL: 383
+# HOST-SUFFIX: 376
+# TOTAL: 385
 # SOURCES: dlc
 
 HOST,bytedance.map.fastly.net,CnExpat
@@ -138,7 +138,9 @@ HOST-SUFFIX,c.mi.com,CnExpat
 HOST-SUFFIX,ca-east-201.myhuaweicloud.com,CnExpat
 HOST-SUFFIX,ca.file.myqcloud.com,CnExpat
 HOST-SUFFIX,capcut.com,CnExpat
+HOST-SUFFIX,capcutapi.com,CnExpat
 HOST-SUFFIX,capcutcdn-us.com,CnExpat
+HOST-SUFFIX,capcutstatic.com,CnExpat
 HOST-SUFFIX,ccbintl.com.hk,CnExpat
 HOST-SUFFIX,ccbseoul.com,CnExpat
 HOST-SUFFIX,chinatelecomglobal.com,CnExpat

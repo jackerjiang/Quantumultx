@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
 # HOST: 2
-# HOST-SUFFIX: 905
-# TOTAL: 907
+# HOST-SUFFIX: 907
+# TOTAL: 909
 # SOURCES: dlc
 
 HOST,kp-config-smart-tv.akamaized.net,Russia
@@ -387,6 +387,7 @@ HOST-SUFFIX,mailicq.org,Russia
 HOST-SUFFIX,maritimebank.com,Russia
 HOST-SUFFIX,mcc250.pub.3gppnetwork.org,Russia
 HOST-SUFFIX,mcs.st,Russia
+HOST-SUFFIX,mediascope.net,Russia
 HOST-SUFFIX,medrocket.me,Russia
 HOST-SUFFIX,medsi.com,Russia
 HOST-SUFFIX,medsi.pro,Russia
@@ -840,6 +841,7 @@ HOST-SUFFIX,xn--p1acf,Russia
 HOST-SUFFIX,xn--p1ai,Russia
 HOST-SUFFIX,ya.cc,Russia
 HOST-SUFFIX,yadi.sk,Russia
+HOST-SUFFIX,yadro.com,Russia
 HOST-SUFFIX,yads.tech,Russia
 HOST-SUFFIX,yandex,Russia
 HOST-SUFFIX,yandex-ad.cn,Russia

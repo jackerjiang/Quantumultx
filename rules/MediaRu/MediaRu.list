@@ -2,10 +2,10 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯媒体类域名
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-19
-# HOST-SUFFIX: 148
-# TOTAL: 148
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# HOST-SUFFIX: 149
+# TOTAL: 149
 # SOURCES: dlc
 
 HOST-SUFFIX,1917live.red,MediaRu
@@ -63,6 +63,7 @@ HOST-SUFFIX,jinrieluosi.cn,MediaRu
 HOST-SUFFIX,kanzlerdaddy.ru,MediaRu
 HOST-SUFFIX,khangar.net,MediaRu
 HOST-SUFFIX,ktech.team,MediaRu
+HOST-SUFFIX,mediametrics.ru,MediaRu
 HOST-SUFFIX,noticias-rt.com,MediaRu
 HOST-SUFFIX,notimundo.press,MediaRu
 HOST-SUFFIX,oknovrossiu.ru,MediaRu

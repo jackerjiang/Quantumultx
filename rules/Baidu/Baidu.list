@@ -3,10 +3,10 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 百度
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/e7/ad/75e7ad09-3335-11a5-3587-56bca5792d64/AppIcon-0-0-1x_U007epad-0-1-0-0-sRGB-85-220.png/512x512bb.jpg
-# UPDATED: 2026-12-24
-# UPSTREAM: 2026-12-24
-# HOST-SUFFIX: 291
-# TOTAL: 291
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# HOST-SUFFIX: 294
+# TOTAL: 294
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 HOST-SUFFIX,17swan.com,Baidu
@@ -16,6 +16,7 @@ HOST-SUFFIX,911dns.cn,Baidu
 HOST-SUFFIX,911dns.com.cn,Baidu
 HOST-SUFFIX,91q.com,Baidu
 HOST-SUFFIX,aicdn.work,Baidu
+HOST-SUFFIX,aipage.cn,Baidu
 HOST-SUFFIX,aipage.com,Baidu
 HOST-SUFFIX,aiqicha.cn,Baidu
 HOST-SUFFIX,aiqicha.com,Baidu
@@ -66,6 +67,7 @@ HOST-SUFFIX,baiduwebgame.com,Baidu
 HOST-SUFFIX,baiduxiaodai.cn,Baidu
 HOST-SUFFIX,baiduxiaodai.com,Baidu
 HOST-SUFFIX,baiduyangguang.org,Baidu
+HOST-SUFFIX,baiduyijian.com,Baidu
 HOST-SUFFIX,baiduyuncdn.cn,Baidu
 HOST-SUFFIX,baiduyuncdn.com,Baidu
 HOST-SUFFIX,baiduyuncdn.net,Baidu
@@ -127,6 +129,7 @@ HOST-SUFFIX,clouda.com,Baidu
 HOST-SUFFIX,cloudajs.org,Baidu
 HOST-SUFFIX,combofin.com,Baidu
 HOST-SUFFIX,content4ads.com,Baidu
+HOST-SUFFIX,cysuo.com,Baidu
 HOST-SUFFIX,daoru.in,Baidu
 HOST-SUFFIX,data-schema.org.cn,Baidu
 HOST-SUFFIX,dlnel.com,Baidu

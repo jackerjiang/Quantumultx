@@ -1,0 +1,12 @@
+# NAME: Suno
+# AUTHOR: SynlenceLab
+# REPO: https://github.com/SynlenceLab/SynlenceRule
+# DESC: Suno 相关域名规则
+# UPDATED: 2026-12-29
+# UPSTREAM: 2026-12-29
+# HOST-SUFFIX: 2
+# TOTAL: 2
+# SOURCES: dlc
+
+HOST-SUFFIX,suno.ai,Suno
+HOST-SUFFIX,suno.com,Suno

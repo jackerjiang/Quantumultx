@@ -2,12 +2,12 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-25
-# UPSTREAM: 2026-12-25
-# HOST: 224
-# HOST-SUFFIX: 1896
+# UPDATED: 2026-12-30
+# UPSTREAM: 2026-12-30
+# HOST: 231
+# HOST-SUFFIX: 1908
 # URL-REGEX: 10
-# TOTAL: 2130
+# TOTAL: 2149
 # SOURCES: dlc
 
 HOST,a.ppy.sh,Entertainment
@@ -40,6 +40,7 @@ HOST,d1fijc56o1fzod.cloudfront.net,Entertainment
 HOST,d1g1f25tn8m2e6.cloudfront.net,Entertainment
 HOST,d1k2us671qcoau.cloudfront.net,Entertainment
 HOST,d1m7jfoe9zdc1j.cloudfront.net,Entertainment
+HOST,d1mgq2hv32qvw2.cloudfront.net,Entertainment
 HOST,d1mhjrowxxagfy.cloudfront.net,Entertainment
 HOST,d1ndex63qxojbr.cloudfront.net,Entertainment
 HOST,d1nu566dreq9vj.cloudfront.net,Entertainment
@@ -126,6 +127,7 @@ HOST,images-fe.ssl-images-amazon.com,Entertainment
 HOST,images-na.ssl-images-amazon.com,Entertainment
 HOST,iosapps.itunes.g.aaplimg.com,Entertainment
 HOST,itunesconnect.apple.com,Entertainment
+HOST,jnn-pa.googleapis.com,Entertainment
 HOST,kp-config-smart-tv.akamaized.net,Entertainment
 HOST,kp-configs-smart-tv.s3.eu-central-1.amazonaws.com,Entertainment
 HOST,lastfm-img.freetls.fastly.net,Entertainment
@@ -231,8 +233,13 @@ HOST,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,Entertainment
 HOST,weblive-hamivideo.cdn.hinet.net,Entertainment
 HOST,weblivea-hamivideo.cdn.hinet.net,Entertainment
 HOST,webvodad-hamivideo.cdn.hinet.net,Entertainment
+HOST,wide-youtube.l.google.com,Entertainment
 HOST,ws.audioscrobbler.com,Entertainment
 HOST,xz.pphimalayanrt.com,Entertainment
+HOST,youtube-ui.l.google.com,Entertainment
+HOST,youtube.googleapis.com,Entertainment
+HOST,youtubeembeddedplayer.googleapis.com,Entertainment
+HOST,youtubei.googleapis.com,Entertainment
 HOST,yt3.googleusercontent.com,Entertainment
 HOST-SUFFIX,100classicbooks.com,Entertainment
 HOST-SUFFIX,112263.com,Entertainment
@@ -1646,6 +1653,7 @@ HOST-SUFFIX,starfox.com,Entertainment
 HOST-SUFFIX,stargazer-games.com,Entertainment
 HOST-SUFFIX,starott.com,Entertainment
 HOST-SUFFIX,starplus.com,Entertainment
+HOST-SUFFIX,starrails.com,Entertainment
 HOST-SUFFIX,start.ru,Entertainment
 HOST-SUFFIX,starwars.com,Entertainment
 HOST-SUFFIX,starwarsbattlefront.com,Entertainment
@@ -1687,6 +1695,8 @@ HOST-SUFFIX,stellasora.global,Entertainment
 HOST-SUFFIX,stellasora.jp,Entertainment
 HOST-SUFFIX,streamingdisney.net,Entertainment
 HOST-SUFFIX,subscene.com,Entertainment
+HOST-SUFFIX,suno.ai,Entertainment
+HOST-SUFFIX,suno.com,Entertainment
 HOST-SUFFIX,supercell.com,Entertainment
 HOST-SUFFIX,supercell.net,Entertainment
 HOST-SUFFIX,supercellcreators.com,Entertainment
@@ -1866,7 +1876,6 @@ HOST-SUFFIX,wgcdn.co,Entertainment
 HOST-SUFFIX,wgcrowd.io,Entertainment
 HOST-SUFFIX,wheelpop.com,Entertainment
 HOST-SUFFIX,whvn.cc,Entertainment
-HOST-SUFFIX,wide-youtube.l.google.com,Entertainment
 HOST-SUFFIX,wii-u.com,Entertainment
 HOST-SUFFIX,wiifit.com,Entertainment
 HOST-SUFFIX,wiifitu.com,Entertainment
@@ -1947,7 +1956,6 @@ HOST-SUFFIX,youtu.be,Entertainment
 HOST-SUFFIX,youtube,Entertainment
 HOST-SUFFIX,youtube-3rd-party.com,Entertainment
 HOST-SUFFIX,youtube-nocookie.com,Entertainment
-HOST-SUFFIX,youtube-ui.l.google.com,Entertainment
 HOST-SUFFIX,youtube.ae,Entertainment
 HOST-SUFFIX,youtube.al,Entertainment
 HOST-SUFFIX,youtube.am,Entertainment
@@ -1971,11 +1979,16 @@ HOST-SUFFIX,youtube.co.hu,Entertainment
 HOST-SUFFIX,youtube.co.id,Entertainment
 HOST-SUFFIX,youtube.co.il,Entertainment
 HOST-SUFFIX,youtube.co.in,Entertainment
+HOST-SUFFIX,youtube.co.it,Entertainment
 HOST-SUFFIX,youtube.co.jp,Entertainment
 HOST-SUFFIX,youtube.co.ke,Entertainment
 HOST-SUFFIX,youtube.co.kr,Entertainment
 HOST-SUFFIX,youtube.co.ma,Entertainment
+HOST-SUFFIX,youtube.co.me,Entertainment
+HOST-SUFFIX,youtube.co.ni,Entertainment
+HOST-SUFFIX,youtube.co.nl,Entertainment
 HOST-SUFFIX,youtube.co.nz,Entertainment
+HOST-SUFFIX,youtube.co.rs,Entertainment
 HOST-SUFFIX,youtube.co.th,Entertainment
 HOST-SUFFIX,youtube.co.tz,Entertainment
 HOST-SUFFIX,youtube.co.ug,Entertainment
@@ -1993,6 +2006,7 @@ HOST-SUFFIX,youtube.com.bo,Entertainment
 HOST-SUFFIX,youtube.com.br,Entertainment
 HOST-SUFFIX,youtube.com.by,Entertainment
 HOST-SUFFIX,youtube.com.co,Entertainment
+HOST-SUFFIX,youtube.com.cy,Entertainment
 HOST-SUFFIX,youtube.com.do,Entertainment
 HOST-SUFFIX,youtube.com.ec,Entertainment
 HOST-SUFFIX,youtube.com.ee,Entertainment
@@ -2006,6 +2020,7 @@ HOST-SUFFIX,youtube.com.hn,Entertainment
 HOST-SUFFIX,youtube.com.hr,Entertainment
 HOST-SUFFIX,youtube.com.jm,Entertainment
 HOST-SUFFIX,youtube.com.jo,Entertainment
+HOST-SUFFIX,youtube.com.kh,Entertainment
 HOST-SUFFIX,youtube.com.kw,Entertainment
 HOST-SUFFIX,youtube.com.lb,Entertainment
 HOST-SUFFIX,youtube.com.lv,Entertainment
@@ -2038,17 +2053,19 @@ HOST-SUFFIX,youtube.cr,Entertainment
 HOST-SUFFIX,youtube.cz,Entertainment
 HOST-SUFFIX,youtube.de,Entertainment
 HOST-SUFFIX,youtube.dk,Entertainment
+HOST-SUFFIX,youtube.ec,Entertainment
 HOST-SUFFIX,youtube.ee,Entertainment
 HOST-SUFFIX,youtube.es,Entertainment
 HOST-SUFFIX,youtube.fi,Entertainment
 HOST-SUFFIX,youtube.fr,Entertainment
 HOST-SUFFIX,youtube.ge,Entertainment
-HOST-SUFFIX,youtube.googleapis.com,Entertainment
 HOST-SUFFIX,youtube.gr,Entertainment
 HOST-SUFFIX,youtube.gt,Entertainment
 HOST-SUFFIX,youtube.hk,Entertainment
+HOST-SUFFIX,youtube.hn,Entertainment
 HOST-SUFFIX,youtube.hr,Entertainment
 HOST-SUFFIX,youtube.hu,Entertainment
+HOST-SUFFIX,youtube.id,Entertainment
 HOST-SUFFIX,youtube.ie,Entertainment
 HOST-SUFFIX,youtube.in,Entertainment
 HOST-SUFFIX,youtube.iq,Entertainment
@@ -2059,6 +2076,7 @@ HOST-SUFFIX,youtube.jp,Entertainment
 HOST-SUFFIX,youtube.kr,Entertainment
 HOST-SUFFIX,youtube.kz,Entertainment
 HOST-SUFFIX,youtube.la,Entertainment
+HOST-SUFFIX,youtube.li,Entertainment
 HOST-SUFFIX,youtube.lk,Entertainment
 HOST-SUFFIX,youtube.lt,Entertainment
 HOST-SUFFIX,youtube.lu,Entertainment
@@ -2100,8 +2118,8 @@ HOST-SUFFIX,youtube.ua,Entertainment
 HOST-SUFFIX,youtube.ug,Entertainment
 HOST-SUFFIX,youtube.uy,Entertainment
 HOST-SUFFIX,youtube.vn,Entertainment
+HOST-SUFFIX,youtubebrandcast.com,Entertainment
 HOST-SUFFIX,youtubeeducation.com,Entertainment
-HOST-SUFFIX,youtubeembeddedplayer.googleapis.com,Entertainment
 HOST-SUFFIX,youtubefanfest.com,Entertainment
 HOST-SUFFIX,youtubegaming.com,Entertainment
 HOST-SUFFIX,youtubego.co.id,Entertainment
@@ -2110,9 +2128,10 @@ HOST-SUFFIX,youtubego.com,Entertainment
 HOST-SUFFIX,youtubego.com.br,Entertainment
 HOST-SUFFIX,youtubego.id,Entertainment
 HOST-SUFFIX,youtubego.in,Entertainment
-HOST-SUFFIX,youtubei.googleapis.com,Entertainment
 HOST-SUFFIX,youtubekids.com,Entertainment
 HOST-SUFFIX,youtubemobilesupport.com,Entertainment
+HOST-SUFFIX,youtubemusic.com,Entertainment
+HOST-SUFFIX,youtubetv.com,Entertainment
 HOST-SUFFIX,yt.be,Entertainment
 HOST-SUFFIX,ytimg.com,Entertainment
 HOST-SUFFIX,yucf.top,Entertainment
