@@ -2,17 +2,17 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 中国直连域名与 IP 规则（不含流媒体）
-# UPDATED: 2026-12-31
-# UPSTREAM: 2026-12-31
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST: 6
 # HOST-KEYWORD: 5
-# HOST-SUFFIX: 108317
+# HOST-SUFFIX: 108351
 # HOST-WILDCARD: 1
 # IP-CIDR: 8014
 # IP6-CIDR: 7206
 # URL-REGEX: 3
 # USER-AGENT: 27
-# TOTAL: 123579
+# TOTAL: 123613
 # SOURCES: acl4ssr, dlc, fork, geoip, handmade, loyalsoldier, minus ChinaMedia, quixoticheart
 
 HOST,api.blipsandchitz.me,ChinaMaxNoMedia
@@ -5870,6 +5870,7 @@ HOST-SUFFIX,5ddd.com,ChinaMaxNoMedia
 HOST-SUFFIX,5dfp.com,ChinaMaxNoMedia
 HOST-SUFFIX,5dfsd2.com,ChinaMaxNoMedia
 HOST-SUFFIX,5dgz.com,ChinaMaxNoMedia
+HOST-SUFFIX,5dinc.com,ChinaMaxNoMedia
 HOST-SUFFIX,5ding.com,ChinaMaxNoMedia
 HOST-SUFFIX,5dmail.net,ChinaMaxNoMedia
 HOST-SUFFIX,5dplay.net,ChinaMaxNoMedia
@@ -9039,6 +9040,7 @@ HOST-SUFFIX,adutp.com,ChinaMaxNoMedia
 HOST-SUFFIX,advance.ai,ChinaMaxNoMedia
 HOST-SUFFIX,advanced-microsemi.com,ChinaMaxNoMedia
 HOST-SUFFIX,advanced-pneumatics.com,ChinaMaxNoMedia
+HOST-SUFFIX,advantagex.co,ChinaMaxNoMedia
 HOST-SUFFIX,advertcn.com,ChinaMaxNoMedia
 HOST-SUFFIX,adveteran.com,ChinaMaxNoMedia
 HOST-SUFFIX,advich.com,ChinaMaxNoMedia
@@ -9183,6 +9185,7 @@ HOST-SUFFIX,agel-tech.com,ChinaMaxNoMedia
 HOST-SUFFIX,agelocer.com,ChinaMaxNoMedia
 HOST-SUFFIX,agenge.com,ChinaMaxNoMedia
 HOST-SUFFIX,agenow.com,ChinaMaxNoMedia
+HOST-SUFFIX,agentos-worker.net,ChinaMaxNoMedia
 HOST-SUFFIX,agentscope.io,ChinaMaxNoMedia
 HOST-SUFFIX,agentyun.com,ChinaMaxNoMedia
 HOST-SUFFIX,agentzh.org,ChinaMaxNoMedia
@@ -11913,6 +11916,7 @@ HOST-SUFFIX,attomotion.com,ChinaMaxNoMedia
 HOST-SUFFIX,attop.com,ChinaMaxNoMedia
 HOST-SUFFIX,attri.mobi,ChinaMaxNoMedia
 HOST-SUFFIX,attribuly.com,ChinaMaxNoMedia
+HOST-SUFFIX,attrifytech.com,ChinaMaxNoMedia
 HOST-SUFFIX,atuoyi.com,ChinaMaxNoMedia
 HOST-SUFFIX,atwbz.com,ChinaMaxNoMedia
 HOST-SUFFIX,atyomi.com,ChinaMaxNoMedia
@@ -14342,6 +14346,7 @@ HOST-SUFFIX,bidianbao.com,ChinaMaxNoMedia
 HOST-SUFFIX,bidianer.com,ChinaMaxNoMedia
 HOST-SUFFIX,bidingxing.com,ChinaMaxNoMedia
 HOST-SUFFIX,bidizhaobiao.com,ChinaMaxNoMedia
+HOST-SUFFIX,bidmatrixdsp.com,ChinaMaxNoMedia
 HOST-SUFFIX,bidns.net,ChinaMaxNoMedia
 HOST-SUFFIX,bidtoolads.com,ChinaMaxNoMedia
 HOST-SUFFIX,biduo.cc,ChinaMaxNoMedia
@@ -19473,6 +19478,7 @@ HOST-SUFFIX,chiefmore.com,ChinaMaxNoMedia
 HOST-SUFFIX,chiefpharma.com,ChinaMaxNoMedia
 HOST-SUFFIX,chieftin.org,ChinaMaxNoMedia
 HOST-SUFFIX,chietom.com,ChinaMaxNoMedia
+HOST-SUFFIX,chiffonmai.cloud,ChinaMaxNoMedia
 HOST-SUFFIX,chihao.com,ChinaMaxNoMedia
 HOST-SUFFIX,chihealbio.com,ChinaMaxNoMedia
 HOST-SUFFIX,chiheba.com,ChinaMaxNoMedia
@@ -23167,6 +23173,7 @@ HOST-SUFFIX,comnergy.com,ChinaMaxNoMedia
 HOST-SUFFIX,comocloud.net,ChinaMaxNoMedia
 HOST-SUFFIX,compal.com,ChinaMaxNoMedia
 HOST-SUFFIX,companydns.com,ChinaMaxNoMedia
+HOST-SUFFIX,compass-fit.jp,ChinaMaxNoMedia
 HOST-SUFFIX,compassedu.hk,ChinaMaxNoMedia
 HOST-SUFFIX,compevt.com,ChinaMaxNoMedia
 HOST-SUFFIX,compgoo.com,ChinaMaxNoMedia
@@ -29140,6 +29147,7 @@ HOST-SUFFIX,dwyunparking.com,ChinaMaxNoMedia
 HOST-SUFFIX,dwywood.com,ChinaMaxNoMedia
 HOST-SUFFIX,dwywooden.com,ChinaMaxNoMedia
 HOST-SUFFIX,dwz.lc,ChinaMaxNoMedia
+HOST-SUFFIX,dwz0.cc,ChinaMaxNoMedia
 HOST-SUFFIX,dwzhs.com,ChinaMaxNoMedia
 HOST-SUFFIX,dwzjd.com,ChinaMaxNoMedia
 HOST-SUFFIX,dx-job.com,ChinaMaxNoMedia
@@ -30742,6 +30750,7 @@ HOST-SUFFIX,eoacc2.com,ChinaMaxNoMedia
 HOST-SUFFIX,eoacme-dev.com,ChinaMaxNoMedia
 HOST-SUFFIX,eoaluminium.com,ChinaMaxNoMedia
 HOST-SUFFIX,eobuwieplonline.com,ChinaMaxNoMedia
+HOST-SUFFIX,eodeliver.com,ChinaMaxNoMedia
 HOST-SUFFIX,eoeandroid.com,ChinaMaxNoMedia
 HOST-SUFFIX,eoemarket.com,ChinaMaxNoMedia
 HOST-SUFFIX,eoemarket.net,ChinaMaxNoMedia
@@ -40688,6 +40697,7 @@ HOST-SUFFIX,hainanlecheng.com,ChinaMaxNoMedia
 HOST-SUFFIX,hainanruiyuan.com,ChinaMaxNoMedia
 HOST-SUFFIX,hainanwangdai.com,ChinaMaxNoMedia
 HOST-SUFFIX,hainanyouxi.com,ChinaMaxNoMedia
+HOST-SUFFIX,hainanyuanyu.com,ChinaMaxNoMedia
 HOST-SUFFIX,hainanyuyue.com,ChinaMaxNoMedia
 HOST-SUFFIX,hainanzuojia.com,ChinaMaxNoMedia
 HOST-SUFFIX,hainawater.com,ChinaMaxNoMedia
@@ -42155,6 +42165,7 @@ HOST-SUFFIX,healthcareol.net,ChinaMaxNoMedia
 HOST-SUFFIX,healthcareyun.com,ChinaMaxNoMedia
 HOST-SUFFIX,healthcn.com,ChinaMaxNoMedia
 HOST-SUFFIX,healthjd.com,ChinaMaxNoMedia
+HOST-SUFFIX,healthlinkiot.com,ChinaMaxNoMedia
 HOST-SUFFIX,healthr.com,ChinaMaxNoMedia
 HOST-SUFFIX,healthybaike.com,ChinaMaxNoMedia
 HOST-SUFFIX,healthych.com,ChinaMaxNoMedia
@@ -42708,6 +42719,7 @@ HOST-SUFFIX,heytapdownload.com,ChinaMaxNoMedia
 HOST-SUFFIX,heytapimage.com,ChinaMaxNoMedia
 HOST-SUFFIX,heytapmobi.com,ChinaMaxNoMedia
 HOST-SUFFIX,heytapugc.com,ChinaMaxNoMedia
+HOST-SUFFIX,heytapvideomode.com,ChinaMaxNoMedia
 HOST-SUFFIX,heytea-co.com,ChinaMaxNoMedia
 HOST-SUFFIX,heytea.com,ChinaMaxNoMedia
 HOST-SUFFIX,heythings-iot.com,ChinaMaxNoMedia
@@ -45584,6 +45596,7 @@ HOST-SUFFIX,huayulandmarkhotel.com,ChinaMaxNoMedia
 HOST-SUFFIX,huayun.com,ChinaMaxNoMedia
 HOST-SUFFIX,huayunfl.com,ChinaMaxNoMedia
 HOST-SUFFIX,huayuzj.com,ChinaMaxNoMedia
+HOST-SUFFIX,huazan.com,ChinaMaxNoMedia
 HOST-SUFFIX,huazhangautomation.com,ChinaMaxNoMedia
 HOST-SUFFIX,huazhanggroup.com,ChinaMaxNoMedia
 HOST-SUFFIX,huazhen-gs.com,ChinaMaxNoMedia
@@ -54939,6 +54952,7 @@ HOST-SUFFIX,kanshuge.com,ChinaMaxNoMedia
 HOST-SUFFIX,kanshuhai.com,ChinaMaxNoMedia
 HOST-SUFFIX,kanshushi.com,ChinaMaxNoMedia
 HOST-SUFFIX,kansp.com,ChinaMaxNoMedia
+HOST-SUFFIX,kantai8.com,ChinaMaxNoMedia
 HOST-SUFFIX,kantao.net,ChinaMaxNoMedia
 HOST-SUFFIX,kantianqi.net,ChinaMaxNoMedia
 HOST-SUFFIX,kantsuu.com,ChinaMaxNoMedia
@@ -57840,6 +57854,7 @@ HOST-SUFFIX,leisoon.com,ChinaMaxNoMedia
 HOST-SUFFIX,leisu.com,ChinaMaxNoMedia
 HOST-SUFFIX,leisu123.com,ChinaMaxNoMedia
 HOST-SUFFIX,leisuapi.com,ChinaMaxNoMedia
+HOST-SUFFIX,leisudata.com,ChinaMaxNoMedia
 HOST-SUFFIX,leisurelypanda.com,ChinaMaxNoMedia
 HOST-SUFFIX,leitaibio.com,ChinaMaxNoMedia
 HOST-SUFFIX,leiting.com,ChinaMaxNoMedia
@@ -62860,6 +62875,8 @@ HOST-SUFFIX,micro-bridge.com,ChinaMaxNoMedia
 HOST-SUFFIX,micro-game-client.com,ChinaMaxNoMedia
 HOST-SUFFIX,micro-x.net,ChinaMaxNoMedia
 HOST-SUFFIX,microad-cn.com,ChinaMaxNoMedia
+HOST-SUFFIX,microad.jp,ChinaMaxNoMedia
+HOST-SUFFIX,microad.net,ChinaMaxNoMedia
 HOST-SUFFIX,microaiav.com,ChinaMaxNoMedia
 HOST-SUFFIX,microbeee.com,ChinaMaxNoMedia
 HOST-SUFFIX,microbell.com,ChinaMaxNoMedia
@@ -63235,6 +63252,7 @@ HOST-SUFFIX,minip-service.com,ChinaMaxNoMedia
 HOST-SUFFIX,minipacs.com,ChinaMaxNoMedia
 HOST-SUFFIX,miniprogramadmin.com,ChinaMaxNoMedia
 HOST-SUFFIX,minirizhi.com,ChinaMaxNoMedia
+HOST-SUFFIX,miniscloud.com,ChinaMaxNoMedia
 HOST-SUFFIX,minisforum.com,ChinaMaxNoMedia
 HOST-SUFFIX,minishops.co,ChinaMaxNoMedia
 HOST-SUFFIX,miniso.com,ChinaMaxNoMedia
@@ -64089,6 +64107,7 @@ HOST-SUFFIX,moxiu.net,ChinaMaxNoMedia
 HOST-SUFFIX,moxuangenet.com,ChinaMaxNoMedia
 HOST-SUFFIX,moyangmoyang.com,ChinaMaxNoMedia
 HOST-SUFFIX,moyann.com,ChinaMaxNoMedia
+HOST-SUFFIX,moyincloud.com,ChinaMaxNoMedia
 HOST-SUFFIX,moyoyo.com,ChinaMaxNoMedia
 HOST-SUFFIX,moypk.com,ChinaMaxNoMedia
 HOST-SUFFIX,moyubuluo.com,ChinaMaxNoMedia
@@ -65260,6 +65279,7 @@ HOST-SUFFIX,nasgetinfo.com,ChinaMaxNoMedia
 HOST-SUFFIX,nasimobi.com,ChinaMaxNoMedia
 HOST-SUFFIX,nasinet.com,ChinaMaxNoMedia
 HOST-SUFFIX,naslab.club,ChinaMaxNoMedia
+HOST-SUFFIX,nassch.com,ChinaMaxNoMedia
 HOST-SUFFIX,nastcorp.com,ChinaMaxNoMedia
 HOST-SUFFIX,nasuiyile.com,ChinaMaxNoMedia
 HOST-SUFFIX,nasyeo.com,ChinaMaxNoMedia
@@ -66078,6 +66098,7 @@ HOST-SUFFIX,nightcity.pub,ChinaMaxNoMedia
 HOST-SUFFIX,nightmare.press,ChinaMaxNoMedia
 HOST-SUFFIX,nihao.net,ChinaMaxNoMedia
 HOST-SUFFIX,nihaoafrica.org,ChinaMaxNoMedia
+HOST-SUFFIX,nihaocdn.com,ChinaMaxNoMedia
 HOST-SUFFIX,nihaodd.com,ChinaMaxNoMedia
 HOST-SUFFIX,nihaotv.net,ChinaMaxNoMedia
 HOST-SUFFIX,nihaotw.com,ChinaMaxNoMedia
@@ -68891,6 +68912,7 @@ HOST-SUFFIX,packetmania.net,ChinaMaxNoMedia
 HOST-SUFFIX,packsky.com,ChinaMaxNoMedia
 HOST-SUFFIX,packtom.com,ChinaMaxNoMedia
 HOST-SUFFIX,packty.com,ChinaMaxNoMedia
+HOST-SUFFIX,packyapi.com,ChinaMaxNoMedia
 HOST-SUFFIX,pacmantwo.com,ChinaMaxNoMedia
 HOST-SUFFIX,pacs-plus.com,ChinaMaxNoMedia
 HOST-SUFFIX,pactera.com,ChinaMaxNoMedia
@@ -72101,6 +72123,7 @@ HOST-SUFFIX,qingyun-it.com,ChinaMaxNoMedia
 HOST-SUFFIX,qingyun.com,ChinaMaxNoMedia
 HOST-SUFFIX,qingyuntrip.com,ChinaMaxNoMedia
 HOST-SUFFIX,qingyunzu.com,ChinaMaxNoMedia
+HOST-SUFFIX,qingyxr.com,ChinaMaxNoMedia
 HOST-SUFFIX,qingzhanshi.com,ChinaMaxNoMedia
 HOST-SUFFIX,qingzhicheng.com,ChinaMaxNoMedia
 HOST-SUFFIX,qingzhiwenku.com,ChinaMaxNoMedia
@@ -74620,6 +74643,7 @@ HOST-SUFFIX,roadqu.com,ChinaMaxNoMedia
 HOST-SUFFIX,roadsignads.com,ChinaMaxNoMedia
 HOST-SUFFIX,roadtoempress.com,ChinaMaxNoMedia
 HOST-SUFFIX,roadwaygroup.com,ChinaMaxNoMedia
+HOST-SUFFIX,roai.cloud,ChinaMaxNoMedia
 HOST-SUFFIX,roai.shop,ChinaMaxNoMedia
 HOST-SUFFIX,roaing.com,ChinaMaxNoMedia
 HOST-SUFFIX,robam.com,ChinaMaxNoMedia
@@ -74954,6 +74978,7 @@ HOST-SUFFIX,rtfzfl.com,ChinaMaxNoMedia
 HOST-SUFFIX,rthpc.com,ChinaMaxNoMedia
 HOST-SUFFIX,rtmap.com,ChinaMaxNoMedia
 HOST-SUFFIX,rtmobi.cc,ChinaMaxNoMedia
+HOST-SUFFIX,rtnsvc.com,ChinaMaxNoMedia
 HOST-SUFFIX,rtprc.org,ChinaMaxNoMedia
 HOST-SUFFIX,rtrrx.com,ChinaMaxNoMedia
 HOST-SUFFIX,rtsaas.com,ChinaMaxNoMedia
@@ -77613,6 +77638,7 @@ HOST-SUFFIX,shangluo.co,ChinaMaxNoMedia
 HOST-SUFFIX,shanglushan.com,ChinaMaxNoMedia
 HOST-SUFFIX,shanglv51.com,ChinaMaxNoMedia
 HOST-SUFFIX,shangnaxue.net,ChinaMaxNoMedia
+HOST-SUFFIX,shangou.com,ChinaMaxNoMedia
 HOST-SUFFIX,shangpin.com,ChinaMaxNoMedia
 HOST-SUFFIX,shangpinshou.com,ChinaMaxNoMedia
 HOST-SUFFIX,shangpo.com,ChinaMaxNoMedia
@@ -84802,6 +84828,7 @@ HOST-SUFFIX,tebie6.com,ChinaMaxNoMedia
 HOST-SUFFIX,tebiefuza.cloud,ChinaMaxNoMedia
 HOST-SUFFIX,tebiezhuan.com,ChinaMaxNoMedia
 HOST-SUFFIX,teboncapital.com,ChinaMaxNoMedia
+HOST-SUFFIX,tec-do.com,ChinaMaxNoMedia
 HOST-SUFFIX,tec73.com,ChinaMaxNoMedia
 HOST-SUFFIX,tecbbs.com,ChinaMaxNoMedia
 HOST-SUFFIX,tecenet.com,ChinaMaxNoMedia
@@ -85683,6 +85710,7 @@ HOST-SUFFIX,tianhejiayi.com,ChinaMaxNoMedia
 HOST-SUFFIX,tianheoil.com,ChinaMaxNoMedia
 HOST-SUFFIX,tianhepiano.com,ChinaMaxNoMedia
 HOST-SUFFIX,tianheplaza.com,ChinaMaxNoMedia
+HOST-SUFFIX,tianheshiye.com,ChinaMaxNoMedia
 HOST-SUFFIX,tianhetech.com,ChinaMaxNoMedia
 HOST-SUFFIX,tianhongchina.com,ChinaMaxNoMedia
 HOST-SUFFIX,tianhonglaser.com,ChinaMaxNoMedia
@@ -93033,6 +93061,7 @@ HOST-SUFFIX,wkddkyy.com,ChinaMaxNoMedia
 HOST-SUFFIX,wkdimg.com,ChinaMaxNoMedia
 HOST-SUFFIX,wkdty.com,ChinaMaxNoMedia
 HOST-SUFFIX,wkepu.com,ChinaMaxNoMedia
+HOST-SUFFIX,wkfm.net,ChinaMaxNoMedia
 HOST-SUFFIX,wkhub.com,ChinaMaxNoMedia
 HOST-SUFFIX,wkimg.com,ChinaMaxNoMedia
 HOST-SUFFIX,wklken.me,ChinaMaxNoMedia
@@ -95518,6 +95547,7 @@ HOST-SUFFIX,xianxwzj.com,ChinaMaxNoMedia
 HOST-SUFFIX,xianyang888.com,ChinaMaxNoMedia
 HOST-SUFFIX,xianyongyong.com,ChinaMaxNoMedia
 HOST-SUFFIX,xianyouhe.com,ChinaMaxNoMedia
+HOST-SUFFIX,xianyu.com,ChinaMaxNoMedia
 HOST-SUFFIX,xianyuange.com,ChinaMaxNoMedia
 HOST-SUFFIX,xianyudanji.net,ChinaMaxNoMedia
 HOST-SUFFIX,xianyugame.com,ChinaMaxNoMedia
@@ -95839,6 +95869,7 @@ HOST-SUFFIX,xiaopaitech.com,ChinaMaxNoMedia
 HOST-SUFFIX,xiaopaotec.com,ChinaMaxNoMedia
 HOST-SUFFIX,xiaopeiqing.com,ChinaMaxNoMedia
 HOST-SUFFIX,xiaopeng.com,ChinaMaxNoMedia
+HOST-SUFFIX,xiaopeng.link,ChinaMaxNoMedia
 HOST-SUFFIX,xiaophy.com,ChinaMaxNoMedia
 HOST-SUFFIX,xiaopi.com,ChinaMaxNoMedia
 HOST-SUFFIX,xiaopinchuxing.com,ChinaMaxNoMedia
@@ -102837,6 +102868,7 @@ HOST-SUFFIX,yunmengdata.com,ChinaMaxNoMedia
 HOST-SUFFIX,yunmianqian.com,ChinaMaxNoMedia
 HOST-SUFFIX,yunmoseo.com,ChinaMaxNoMedia
 HOST-SUFFIX,yunmoxing.com,ChinaMaxNoMedia
+HOST-SUFFIX,yunmu.plus,ChinaMaxNoMedia
 HOST-SUFFIX,yunn-tech.com,ChinaMaxNoMedia
 HOST-SUFFIX,yunna.me,ChinaMaxNoMedia
 HOST-SUFFIX,yunnan.vip,ChinaMaxNoMedia
@@ -103310,6 +103342,7 @@ HOST-SUFFIX,yxt.com,ChinaMaxNoMedia
 HOST-SUFFIX,yxtidc.com,ChinaMaxNoMedia
 HOST-SUFFIX,yxtk.xyz,ChinaMaxNoMedia
 HOST-SUFFIX,yxttzb.com,ChinaMaxNoMedia
+HOST-SUFFIX,yxtv.online,ChinaMaxNoMedia
 HOST-SUFFIX,yxtvg.com,ChinaMaxNoMedia
 HOST-SUFFIX,yxuankeji.com,ChinaMaxNoMedia
 HOST-SUFFIX,yxun.net,ChinaMaxNoMedia
@@ -107074,6 +107107,7 @@ HOST-SUFFIX,zmnedu.com,ChinaMaxNoMedia
 HOST-SUFFIX,zmnh.com,ChinaMaxNoMedia
 HOST-SUFFIX,zmnjtwx.com,ChinaMaxNoMedia
 HOST-SUFFIX,zmnoa.com,ChinaMaxNoMedia
+HOST-SUFFIX,zmoyun.com,ChinaMaxNoMedia
 HOST-SUFFIX,zmpal.com,ChinaMaxNoMedia
 HOST-SUFFIX,zmqdez.ru,ChinaMaxNoMedia
 HOST-SUFFIX,zmqh.com,ChinaMaxNoMedia

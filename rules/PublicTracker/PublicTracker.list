@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: PublicTracker 相关域名规则
-# UPDATED: 2026-12-24
-# UPSTREAM: 2026-12-24
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST: 197
-# HOST-SUFFIX: 72
-# TOTAL: 269
+# HOST-SUFFIX: 73
+# TOTAL: 270
 # SOURCES: dlc
 
 HOST,0d.kebhana.mx,PublicTracker
@@ -245,6 +245,7 @@ HOST-SUFFIX,nnm-club.info,PublicTracker
 HOST-SUFFIX,nyaatracker.com,PublicTracker
 HOST-SUFFIX,ohys.net,PublicTracker
 HOST-SUFFIX,ololosh.space,PublicTracker
+HOST-SUFFIX,opentor.org,PublicTracker
 HOST-SUFFIX,opentracker.xyz,PublicTracker
 HOST-SUFFIX,opentrackr.org,PublicTracker
 HOST-SUFFIX,peckservers.com,PublicTracker
