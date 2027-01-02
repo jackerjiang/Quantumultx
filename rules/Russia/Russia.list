@@ -2,11 +2,11 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 俄罗斯相关域名规则
-# UPDATED: 2026-12-29
-# UPSTREAM: 2026-12-29
+# UPDATED: 2027-01-02
+# UPSTREAM: 2027-01-02
 # HOST: 2
-# HOST-SUFFIX: 907
-# TOTAL: 909
+# HOST-SUFFIX: 908
+# TOTAL: 910
 # SOURCES: dlc
 
 HOST,kp-config-smart-tv.akamaized.net,Russia
@@ -232,6 +232,7 @@ HOST-SUFFIX,gismeteo.by,Russia
 HOST-SUFFIX,gismeteo.com,Russia
 HOST-SUFFIX,gismeteo.net,Russia
 HOST-SUFFIX,gismeteo.st,Russia
+HOST-SUFFIX,glinka.app,Russia
 HOST-SUFFIX,gogettaxi.org,Russia
 HOST-SUFFIX,goicq.org,Russia
 HOST-SUFFIX,goodline.info,Russia
