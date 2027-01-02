@@ -108496,9 +108496,9 @@ HOST-KEYWORD,alicdn,ChinaMaxNoIP
 HOST-KEYWORD,aliyun,ChinaMaxNoIP
 HOST-KEYWORD,microsoft,ChinaMaxNoIP
 HOST-KEYWORD,officecdn,ChinaMaxNoIP
-URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),ChinaMaxNoIP
-URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),ChinaMaxNoIP
-URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),ChinaMaxNoIP
+URL-REGEX,^https?://[^/:]+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),ChinaMaxNoIP
+URL-REGEX,^https?://[^/:]+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),ChinaMaxNoIP
+URL-REGEX,^https?://[^/:]+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),ChinaMaxNoIP
 HOST-WILDCARD,windows-*.net,ChinaMaxNoIP
 USER-AGENT,%E4%B8%AD%E5%9B%BD%E5%B7%A5%E5%95%86%E9%93%B6%E8%A1%8C*,ChinaMaxNoIP
 USER-AGENT,%E4%BA%AC%E4%B8%9C%E5%88%B0%E5%AE%B6*,ChinaMaxNoIP

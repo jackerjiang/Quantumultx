@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 原 Geolocation!cn（DLC @cn 属性分类）
-# UPDATED: 2026-12-31
-# UPSTREAM: 2026-12-31
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST: 139
 # HOST-SUFFIX: 24197
 # URL-REGEX: 158
@@ -24381,8 +24381,8 @@ URL-REGEX,^https?://[^/:]*(^|\.)[a-z][1-9][0-9][a-z]\.com(?::\d+)?(?:/|$),Geoloc
 URL-REGEX,^https?://[^/:]*(^|\.)aipa(111|222|333|444|555|666|777|888|999)\.life(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)aisejushi(2|3|5|6)\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)aiwei[1-9]{2}\.buzz(?::\d+)?(?:/|$),Geolocation
-URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com(?::\d+)?(?:/|$),Geolocation
-URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com(?::\d+)?(?:/|$),Geolocation
+URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-device-prod-nlb-[^/:]+\.amazonaws\.com(?::\d+)?(?:/|$),Geolocation
+URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-website-nlb-prod-[^/:]+\.amazonaws\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)aqdk[0-9]{3}\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)avcc1[0-9]\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)avstar0[1-9]\.(com|me)(?::\d+)?(?:/|$),Geolocation
@@ -24402,12 +24402,12 @@ URL-REGEX,^https?://[^/:]*(^|\.)cosaa[a-z]\.cyou(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)doufuru[0-9]?\.cc(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)doufuru[0-9]{2}?\.xyz(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)douyintt[0-9]\.me(?::\d+)?(?:/|$),Geolocation
-URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com(?::\d+)?(?:/|$),Geolocation
-URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com(?::\d+)?(?:/|$),Geolocation
+URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.apiproxy-[^/:]+\.amazonaws\.com(?::\d+)?(?:/|$),Geolocation
+URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.ichnaea-web-[^/:]+\.amazonaws\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)fby[1-9]?[0-9]\.icu(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)fby[1-9]?[0-9]\.one(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)fi11sm([0-9]+)?\.com(?::\d+)?(?:/|$),Geolocation
-URL-REGEX,^https?://[^/:]*(^|\.)fiftymvapi\..+(?::\d+)?(?:/|$),Geolocation
+URL-REGEX,^https?://[^/:]*(^|\.)fiftymvapi\.[^/:]+(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)flsq[0-9]{2}\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)forduck[0-1][0-9]\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)gaogediao\.(com|me|net|org)(?::\d+)?(?:/|$),Geolocation
@@ -24483,7 +24483,7 @@ URL-REGEX,^https?://[^/:]*(^|\.)xomfsp[1-9]?\.buzz(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)xv[0-9]{4}\.top(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)xxxyaom[0-9]{2}\.buzz(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)yiren[1-9][0-9]\.com(?::\d+)?(?:/|$),Geolocation
-URL-REGEX,^https?://[^/:]*(^|\.)youyuapi\..+(?::\d+)?(?:/|$),Geolocation
+URL-REGEX,^https?://[^/:]*(^|\.)youyuapi\.[^/:]+(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)yrrj[1-9]?\.buzz(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)yygc[0-9]?\.xyz(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)zayy([0-9]{0,3})?\.xyz(?::\d+)?(?:/|$),Geolocation
@@ -24491,10 +24491,10 @@ URL-REGEX,^https?://[^/:]*(^|\.)zh9[0-7]\.net(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)zy[0-9]{4}\.top(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)zztt[1-6][0-9]\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://[^/:]*(^|\.)zzz[1-9][0-9]\.top(?::\d+)?(?:/|$),Geolocation
-URL-REGEX,^https?://[^/:]*.+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)(?::\d+)?(?:/|$),Geolocation
-URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),Geolocation
-URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),Geolocation
-URL-REGEX,^https?://[^/:]*.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com(?::\d+)?(?:/|$),Geolocation
+URL-REGEX,^https?://[^/:]+\.awsdns-[0-9][0-9]\.(co\.uk|com|net|org)(?::\d+)?(?:/|$),Geolocation
+URL-REGEX,^https?://[^/:]+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),Geolocation
+URL-REGEX,^https?://[^/:]+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),Geolocation
+URL-REGEX,^https?://[^/:]+\.dkr\.ecr\.[^\.]+\.amazonaws\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://cdn\d-epicgames-\d+\.file\.myqcloud\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://chatgpt-async-webps-prod-\S+-\d+\.webpubsub\.azure\.com(?::\d+)?(?:/|$),Geolocation
 URL-REGEX,^https?://epicgames-download\d-\d+\.file\.myqcloud\.com(?::\d+)?(?:/|$),Geolocation

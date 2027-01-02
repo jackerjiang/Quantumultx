@@ -3,14 +3,13 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 爱奇艺
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/78/91/dd789127-ae72-f44a-e8dd-d96795fbe1b0/AppIcon-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-11-21
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST-KEYWORD: 1
 # HOST-SUFFIX: 34
 # IP-CIDR: 22
-# URL-REGEX: 1
 # USER-AGENT: 6
-# TOTAL: 64
+# TOTAL: 63
 # SOURCES: acl4ssr, dlc, fork, lmfirefly
 
 HOST-SUFFIX,71.am,iQIYI
@@ -48,7 +47,6 @@ HOST-SUFFIX,qy.com,iQIYI
 HOST-SUFFIX,qy.net,iQIYI
 HOST-SUFFIX,suike.cn,iQIYI
 HOST-KEYWORD,qiyi,iQIYI
-URL-REGEX,^https?:\/\/int[\w-\.]+iqiyi\.com,iQIYI
 IP-CIDR,23.40.241.251/32,iQIYI
 IP-CIDR,23.40.242.10/32,iQIYI
 IP-CIDR,23.53.32.88/32,iQIYI

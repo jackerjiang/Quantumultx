@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 容器与云原生
-# UPDATED: 2026-12-30
-# UPSTREAM: 2026-12-30
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST-SUFFIX: 10
 # URL-REGEX: 1
 # TOTAL: 11
@@ -19,4 +19,4 @@ HOST-SUFFIX,mcr.microsoft.com,Container
 HOST-SUFFIX,quay.io,Container
 HOST-SUFFIX,registry.gitlab.com,Container
 HOST-SUFFIX,registry.k8s.io,Container
-URL-REGEX,^https?://[^/:]*.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com(?::\d+)?(?:/|$),Container
+URL-REGEX,^https?://[^/:]+\.dkr\.ecr\.[^\.]+\.amazonaws\.com(?::\d+)?(?:/|$),Container

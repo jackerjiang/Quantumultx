@@ -3,8 +3,8 @@
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryGames（内容相同，仅保留 Game）
 # ICON: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/bb/56/84bb560c-395e-de01-128e-8bd5c1e6806b/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg
-# UPDATED: 2026-12-31
-# UPSTREAM: 2026-12-31
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST: 97
 # HOST-SUFFIX: 1117
 # URL-REGEX: 4
@@ -1225,7 +1225,7 @@ HOST-SUFFIX,zx.com,Game
 HOST-SUFFIX,zynga.com,Game
 HOST-SUFFIX,zyngaplayersupport.com,Game
 HOST-SUFFIX,zyngapoker.com,Game
-URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),Game
+URL-REGEX,^https?://[^/:]+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),Game
 URL-REGEX,^https?://cdn\d-epicgames-\d+\.file\.myqcloud\.com(?::\d+)?(?:/|$),Game
 URL-REGEX,^https?://epicgames-download\d-\d+\.file\.myqcloud\.com(?::\d+)?(?:/|$),Game
 URL-REGEX,^https?://epicgames-download\d\.akamaized\.net(?::\d+)?(?:/|$),Game

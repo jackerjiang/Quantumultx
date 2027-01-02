@@ -108498,9 +108498,9 @@ HOST-KEYWORD,alicdn,China
 HOST-KEYWORD,aliyun,China
 HOST-KEYWORD,microsoft,China
 HOST-KEYWORD,officecdn,China
-URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),China
-URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),China
-URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),China
+URL-REGEX,^https?://[^/:]+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),China
+URL-REGEX,^https?://[^/:]+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),China
+URL-REGEX,^https?://[^/:]+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),China
 HOST-WILDCARD,windows-*.net,China
 IP-CIDR,1.255.62.0/24,China
 IP-CIDR,101.32.96.0/20,China

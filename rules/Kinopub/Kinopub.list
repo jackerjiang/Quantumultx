@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Kinopub 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-22
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST-SUFFIX: 18
 # URL-REGEX: 1
 # TOTAL: 19
@@ -27,4 +27,4 @@ HOST-SUFFIX,srvkp.com,Kinopub
 HOST-SUFFIX,support-kp.com,Kinopub
 HOST-SUFFIX,teleos.club,Kinopub
 HOST-SUFFIX,tsx.ovh,Kinopub
-URL-REGEX,^https?://[^/:]*(\w+)-static-[0-9]+\.cdntogo\.net(?::\d+)?(?:/|$),Kinopub
+URL-REGEX,^https?://(?:[^/:]*[.-])?(\w+)-static-[0-9]+\.cdntogo\.net(?::\d+)?(?:/|$),Kinopub

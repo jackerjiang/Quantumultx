@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: AwsCn 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-05-19
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST-SUFFIX: 26
 # URL-REGEX: 2
 # TOTAL: 28
@@ -35,5 +35,5 @@ HOST-SUFFIX,nwcddns.cn,AwsCn
 HOST-SUFFIX,nwcdinfosec.cn,AwsCn
 HOST-SUFFIX,route53.cn,AwsCn
 HOST-SUFFIX,sagemaker.com.cn,AwsCn
-URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),AwsCn
-URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),AwsCn
+URL-REGEX,^https?://[^/:]+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),AwsCn
+URL-REGEX,^https?://[^/:]+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),AwsCn

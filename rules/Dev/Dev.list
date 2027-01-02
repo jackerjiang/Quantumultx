@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 开发类域名
-# UPDATED: 2026-12-31
-# UPSTREAM: 2026-12-31
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST: 55
 # HOST-SUFFIX: 634
 # URL-REGEX: 2
@@ -699,5 +699,5 @@ HOST-SUFFIX,zeit.sh,Dev
 HOST-SUFFIX,zeitworld.com,Dev
 HOST-SUFFIX,ziglang.org,Dev
 HOST-SUFFIX,zsh.org,Dev
-URL-REGEX,^https?://[^/:]*.+\.dkr\.ecr\.[^\.]+\.amazonaws\.com(?::\d+)?(?:/|$),Dev
+URL-REGEX,^https?://[^/:]+\.dkr\.ecr\.[^\.]+\.amazonaws\.com(?::\d+)?(?:/|$),Dev
 URL-REGEX,^https?://productionresultssa\d+\.blob\.core\.windows\.net(?::\d+)?(?:/|$),Dev

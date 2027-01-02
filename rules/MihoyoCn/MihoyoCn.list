@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: MihoyoCn 相关域名规则
-# UPDATED: 2026-12-01
-# UPSTREAM: 2026-10-26
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST-SUFFIX: 15
 # URL-REGEX: 1
 # TOTAL: 16
@@ -24,4 +24,4 @@ HOST-SUFFIX,mihoyomall.com,MihoyoCn
 HOST-SUFFIX,miyoushe.com,MihoyoCn
 HOST-SUFFIX,themisweeps.com,MihoyoCn
 HOST-SUFFIX,yuanshen.com,MihoyoCn
-URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),MihoyoCn
+URL-REGEX,^https?://[^/:]+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),MihoyoCn

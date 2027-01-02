@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: Mihoyo 相关域名规则
-# UPDATED: 2026-12-02
-# UPSTREAM: 2026-10-10
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST-SUFFIX: 26
 # URL-REGEX: 1
 # TOTAL: 27
@@ -35,4 +35,4 @@ HOST-SUFFIX,starrails.com,Mihoyo
 HOST-SUFFIX,themisweeps.com,Mihoyo
 HOST-SUFFIX,yuanshen.com,Mihoyo
 HOST-SUFFIX,zenlesszonezero.com,Mihoyo
-URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),Mihoyo
+URL-REGEX,^https?://[^/:]+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),Mihoyo

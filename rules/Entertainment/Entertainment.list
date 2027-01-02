@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 娱乐类域名
-# UPDATED: 2026-12-31
-# UPSTREAM: 2026-12-31
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST: 231
 # HOST-SUFFIX: 1909
 # URL-REGEX: 10
@@ -2151,10 +2151,10 @@ HOST-SUFFIX,zynga.com,Entertainment
 HOST-SUFFIX,zyngaplayersupport.com,Entertainment
 HOST-SUFFIX,zyngapoker.com,Entertainment
 URL-REGEX,^https?://[0-9]+vod-adaptive\.akamaized\.net(?::\d+)?(?:/|$),Entertainment
-URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-device-prod-nlb-.+\.amazonaws\.com(?::\d+)?(?:/|$),Entertainment
-URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-website-nlb-prod-.+\.amazonaws\.com(?::\d+)?(?:/|$),Entertainment
-URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.apiproxy-.+\.amazonaws\.com(?::\d+)?(?:/|$),Entertainment
-URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.ichnaea-web-.+\.amazonaws\.com(?::\d+)?(?:/|$),Entertainment
+URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-device-prod-nlb-[^/:]+\.amazonaws\.com(?::\d+)?(?:/|$),Entertainment
+URL-REGEX,^https?://[^/:]*(^|\.)apiproxy-website-nlb-prod-[^/:]+\.amazonaws\.com(?::\d+)?(?:/|$),Entertainment
+URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.apiproxy-[^/:]+\.amazonaws\.com(?::\d+)?(?:/|$),Entertainment
+URL-REGEX,^https?://[^/:]*(^|\.)dualstack\.ichnaea-web-[^/:]+\.amazonaws\.com(?::\d+)?(?:/|$),Entertainment
 URL-REGEX,^https?://cdn\d-epicgames-\d+\.file\.myqcloud\.com(?::\d+)?(?:/|$),Entertainment
 URL-REGEX,^https?://epicgames-download\d-\d+\.file\.myqcloud\.com(?::\d+)?(?:/|$),Entertainment
 URL-REGEX,^https?://epicgames-download\d\.akamaized\.net(?::\d+)?(?:/|$),Entertainment

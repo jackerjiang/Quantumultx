@@ -2,8 +2,8 @@
 # AUTHOR: SynlenceLab
 # REPO: https://github.com/SynlenceLab/SynlenceRule
 # DESC: 合并自 CategoryPorn（完整域名清单）与 Porn（关键词规则）
-# UPDATED: 2026-12-31
-# UPSTREAM: 2026-12-31
+# UPDATED: 2027-01-01
+# UPSTREAM: 2027-01-01
 # HOST: 3
 # HOST-SUFFIX: 6518
 # URL-REGEX: 140
@@ -6587,7 +6587,7 @@ URL-REGEX,^https?://[^/:]*(^|\.)douyintt[0-9]\.me(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)fby[1-9]?[0-9]\.icu(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)fby[1-9]?[0-9]\.one(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)fi11sm([0-9]+)?\.com(?::\d+)?(?:/|$),Porn
-URL-REGEX,^https?://[^/:]*(^|\.)fiftymvapi\..+(?::\d+)?(?:/|$),Porn
+URL-REGEX,^https?://[^/:]*(^|\.)fiftymvapi\.[^/:]+(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)flsq[0-9]{2}\.com(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)forduck[0-1][0-9]\.com(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)gaogediao\.(com|me|net|org)(?::\d+)?(?:/|$),Porn
@@ -6663,7 +6663,7 @@ URL-REGEX,^https?://[^/:]*(^|\.)xomfsp[1-9]?\.buzz(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)xv[0-9]{4}\.top(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)xxxyaom[0-9]{2}\.buzz(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)yiren[1-9][0-9]\.com(?::\d+)?(?:/|$),Porn
-URL-REGEX,^https?://[^/:]*(^|\.)youyuapi\..+(?::\d+)?(?:/|$),Porn
+URL-REGEX,^https?://[^/:]*(^|\.)youyuapi\.[^/:]+(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)yrrj[1-9]?\.buzz(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)yygc[0-9]?\.xyz(?::\d+)?(?:/|$),Porn
 URL-REGEX,^https?://[^/:]*(^|\.)zayy([0-9]{0,3})?\.xyz(?::\d+)?(?:/|$),Porn

@@ -108377,9 +108377,9 @@ HOST-KEYWORD,alicdn,ChinaMaxNoMedia
 HOST-KEYWORD,aliyun,ChinaMaxNoMedia
 HOST-KEYWORD,microsoft,ChinaMaxNoMedia
 HOST-KEYWORD,officecdn,ChinaMaxNoMedia
-URL-REGEX,^https?://.+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),ChinaMaxNoMedia
-URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),ChinaMaxNoMedia
-URL-REGEX,^https?://[^/:]*.+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),ChinaMaxNoMedia
+URL-REGEX,^https?://[^/:]+-mihayo\.akamaized\.net(?::\d+)?(?:/|$),ChinaMaxNoMedia
+URL-REGEX,^https?://[^/:]+\.awsdns-cn-[0-9][0-9]\.(biz|com|net|top)(?::\d+)?(?:/|$),ChinaMaxNoMedia
+URL-REGEX,^https?://[^/:]+\.awsdns-cn-[0-9][a-e0-9]\.cn(?::\d+)?(?:/|$),ChinaMaxNoMedia
 HOST-WILDCARD,windows-*.net,ChinaMaxNoMedia
 IP-CIDR,1.0.1.0/24,ChinaMaxNoMedia
 IP-CIDR,1.0.2.0/23,ChinaMaxNoMedia
